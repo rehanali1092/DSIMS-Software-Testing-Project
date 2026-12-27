@@ -1,6 +1,6 @@
 ## CSC-422 Software Testing Project
 
-**Group:** Rehan Ali and Muhammad Yasir, Namal University. This repository contains the DSIMS application and the CSC-422 testing package. Start with the [single integrated Word report](testing/DSIMS_CSC422_Integrated_Test_Report.docx) or the [testing package index](testing/README.md). The [A-to-Z handoff](testing/COMPLETE_PROJECT_HANDOFF.md) explains what was completed, what remains and where every source record is located.
+**Group:** Rehan Ali and Muhammad Yasir, Namal University. This repository contains the DSIMS application and the CSC-422 testing package. Start with the [testing package index](testing/README.md). The [A-to-Z handoff](testing/COMPLETE_PROJECT_HANDOFF.md) explains what was completed, what remains and where every source record is located.
 
 The current local testing record has 324 designed black-box cases: 259 Pass, 40 Fail, 1 Blocked, 23 Not Executed and 1 Pending. It also contains 48 static findings, two selected-function white-box analyses, two bounded non-functional results, 20 Open incident IDs and actual evidence images. The Test Plan exit criteria have **not** been met. The historic “104 automated tests” claim below describes an earlier application project statement; it is not evidence of a current CSC-422 run. No CSC-422 dynamic test was run against the Azure deployment.
 

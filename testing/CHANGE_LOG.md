@@ -1,5 +1,9 @@
 # DSIMS CSC-422 Testing Change Log
 
+## Word report removal
+
+- Removed `DSIMS_CSC422_Integrated_Test_Report.docx` from the repository at the project owner's request. The underlying Test Plan, Test Specification, environment record, execution CSVs, incident records, completion report and original evidence remain available. Updated the root/testing indexes, handoff and progress record so no current link points to the removed DOCX. The optional read-only generator now writes only to ignored `testing/.local/reports/`; no test result or application source changed.
+
 ## Integrated Word report and quality evaluation
 
 - Replaced the original 615-page Word compilation with a six-page Task 5 package after review. It now contains only the six required document/record sections, concise Task 4 judgement within the completion section, and three selected existing evidence images. Detailed case tables, all case-level execution rows, full incident records and every original screenshot remain in the linked repository files. The generator was simplified accordingly; no result or source application file changed.

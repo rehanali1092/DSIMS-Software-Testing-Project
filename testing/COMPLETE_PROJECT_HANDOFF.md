@@ -7,7 +7,7 @@
 
 This is the single reading guide for a teammate preparing the report. The linked records hold full case inputs, raw observations, screenshots, and exact steps. **The latest result registers and this handoff supersede historical “not started” text left in design-time notes.** Do not interpret a planned case as an executed case.
 
-The [concise Task 5 Word report](DSIMS_CSC422_Integrated_Test_Report.docx) has six required sections, three selected actual evidence images and direct paths to the detailed plan, specification, environment, execution and incident records already in the repository. The [read-only generator](generate_final_report.py) does not run tests. The full screenshot set stays in the linked `results/` folders.
+The previously uploaded Word report was removed from the repository at the project owner's request. The approved plan, consolidated specification, environment record, execution log, incident records and completion report remain in their linked Markdown/CSV files. The optional [read-only generator](generate_final_report.py) remains available locally; it does not run tests. The full screenshot set stays in the linked `results/` folders.
 
 ## 1. What was tested and what controls expected behavior
 

@@ -24,11 +24,7 @@ from docx.oxml import OxmlElement  # noqa: E402
 from docx.oxml.ns import qn  # noqa: E402
 from docx.shared import Inches, Pt, RGBColor  # noqa: E402
 
-OUT = TESTING / (
-    "DSIMS_CSC422_Task5_Concise_Preview.docx"
-    if "--preview" in sys.argv
-    else "DSIMS_CSC422_Integrated_Test_Report.docx"
-)
+OUT = TESTING / ".local" / "reports" / "DSIMS_CSC422_Integrated_Test_Report.docx"
 REPO = "https://github.com/rehanali1092/DSIMS-Software-Testing-Project"
 REVISION = "22bb9da6d4b90c398989d33385b854019c8e219e"
 
@@ -276,6 +272,7 @@ def main() -> None:
     core.title = "DSIMS CSC-422 Concise Test Documentation Package"
     core.subject = "Six Task 5 records, evidence-linked results and SUT completion judgement"
     core.author = "DSIMS CSC-422 project group"
+    OUT.parent.mkdir(parents=True, exist_ok=True)
     doc.save(OUT)
     print(f"report={OUT}")
     print(f"bytes={OUT.stat().st_size}; cases={len(cases)}; incidents={len(incident_rows())}; selected_images=3")

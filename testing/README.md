@@ -9,8 +9,7 @@ This directory holds the shared testing work. **Start with the [complete project
 
 | Artifact | Location |
 | --- | --- |
-| Concise Task 5 Word package with six required sections and selected actual evidence | [DSIMS_CSC422_Integrated_Test_Report.docx](DSIMS_CSC422_Integrated_Test_Report.docx) |
-| Reproducible report generator; reads recorded artifacts only | [generate_final_report.py](generate_final_report.py) |
+| Optional read-only Word report generator; no generated DOCX is stored in this repository | [generate_final_report.py](generate_final_report.py) |
 | One-file current handoff, findings and Git/evidence map | [COMPLETE_PROJECT_HANDOFF.md](COMPLETE_PROJECT_HANDOFF.md) |
 | Project-level Test Plan | [Test-Plan.md](Test-Plan.md) |
 | Completed static review, original evidence, and documented corrections | [Static-Testing-Report.md](static-testing/Static-Testing-Report.md) |
@@ -43,7 +42,7 @@ The static report documents 48 identified findings across requirements, design, 
 
 The approved Test Plan's deliverable table still names the earlier generic `automation/` and `execution/` paths. Following the project owner's later folder instruction, the scripts and result registers now live inside [black-box-testing/](black-box-testing/README.md) and [white-box-testing/](white-box-testing/README.md); the approved Test Plan text is preserved. The `results/` folders now include committed per-case evidence, actual UI screenshots, Jest coverage and NFR measurements for the final single-file Word report. API evidence renderings must be labelled as such; they are not application UI screenshots. Private credentials and local database files remain ignored under `testing/.local/`.
 
-To regenerate the Word report from the recorded files, install the report-only Python packages into the ignored local tool directory and run the generator from the repository root:
+To generate a **private local** Word copy from the recorded files, install the report-only Python packages into the ignored local tool directory and run the generator from the repository root. Output goes to ignored `testing/.local/reports/`, so no DOCX is added to Git automatically:
 
 ```powershell
 python -m pip install --target testing/.local/report-tools python-docx pillow
