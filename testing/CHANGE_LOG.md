@@ -2,8 +2,10 @@
 
 ## Integrated Word report and quality evaluation
 
+- Replaced the original 615-page Word compilation with a six-page Task 5 package after review. It now contains only the six required document/record sections, concise Task 4 judgement within the completion section, and three selected existing evidence images. Detailed case tables, all case-level execution rows, full incident records and every original screenshot remain in the linked repository files. The generator was simplified accordingly; no result or source application file changed.
+
 - Read the supplied six-page CCP description and the relevant document structures in the supplied ISO/IEC/IEEE 29119-3:2013 PDF. Expanded the existing Test Completion Report with a Task 4 evidence-based quality judgement and clearly labelled requirement-to-execution indicator; no missing result was inferred.
-- Added the single [integrated Word report](DSIMS_CSC422_Integrated_Test_Report.docx) and its [read-only generator](generate_final_report.py). The DOCX incorporates the approved plan, consolidated specification/RTM, all black-box exact-input tables, white-box design, synthetic data and environment, full static review, latest execution tables, incident records, completion/quality assessment and 313 existing evidence images. No test or fixture operation was run to create it.
+- The initial Word compilation copied full source records and 313 evidence images; that oversized version was superseded by the concise report above. The current [read-only generator](generate_final_report.py) references the authoritative repository records and does not execute tests or fixture operations.
 - Updated the root and testing indexes, handoff and progress record so the report and underlying evidence are easy to locate. The root README marks the earlier “104 tests” application claim as historical rather than current CSC-422 evidence.
 
 ## Evidence publication correction

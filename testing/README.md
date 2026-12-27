@@ -9,7 +9,7 @@ This directory holds the shared testing work. **Start with the [complete project
 
 | Artifact | Location |
 | --- | --- |
-| Single integrated Word report with actual evidence annex | [DSIMS_CSC422_Integrated_Test_Report.docx](DSIMS_CSC422_Integrated_Test_Report.docx) |
+| Concise Task 5 Word package with six required sections and selected actual evidence | [DSIMS_CSC422_Integrated_Test_Report.docx](DSIMS_CSC422_Integrated_Test_Report.docx) |
 | Reproducible report generator; reads recorded artifacts only | [generate_final_report.py](generate_final_report.py) |
 | One-file current handoff, findings and Git/evidence map | [COMPLETE_PROJECT_HANDOFF.md](COMPLETE_PROJECT_HANDOFF.md) |
 | Project-level Test Plan | [Test-Plan.md](Test-Plan.md) |
