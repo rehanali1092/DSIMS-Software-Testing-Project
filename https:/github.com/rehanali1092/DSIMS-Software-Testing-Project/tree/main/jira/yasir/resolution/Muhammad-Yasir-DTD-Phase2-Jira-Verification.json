@@ -1,0 +1,240 @@
+{
+  "verifiedAtUtc": "2026-12-27T18:38:35.421Z",
+  "count": 21,
+  "status": "In Progress",
+  "workflow": "DTD currently exposes To Do, In Progress and Done. Retest and Ready for Review have not been published.",
+  "independentReview": "Requested in the Jira resolution comments and pending",
+  "records": [
+    {
+      "issue": "DTD-22",
+      "incident": "INC-001",
+      "type": "Bug",
+      "status": "In Progress",
+      "reporter": "Rehan Ali",
+      "assignee": "Muhammad Yasir",
+      "issueUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-22",
+      "commentId": "10001",
+      "commentUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-22?focusedCommentId=10001"
+    },
+    {
+      "issue": "DTD-23",
+      "incident": "INC-006",
+      "type": "Bug",
+      "status": "In Progress",
+      "reporter": "Rehan Ali",
+      "assignee": "Muhammad Yasir",
+      "issueUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-23",
+      "commentId": "10003",
+      "commentUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-23?focusedCommentId=10003"
+    },
+    {
+      "issue": "DTD-24",
+      "incident": "INC-008",
+      "type": "Bug",
+      "status": "In Progress",
+      "reporter": "Rehan Ali",
+      "assignee": "Muhammad Yasir",
+      "issueUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-24",
+      "commentId": "10002",
+      "commentUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-24?focusedCommentId=10002"
+    },
+    {
+      "issue": "DTD-25",
+      "incident": "INC-007",
+      "type": "Bug",
+      "status": "In Progress",
+      "reporter": "Rehan Ali",
+      "assignee": "Muhammad Yasir",
+      "issueUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-25",
+      "commentId": "10000",
+      "commentUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-25?focusedCommentId=10000"
+    },
+    {
+      "issue": "DTD-26",
+      "incident": "INC-009",
+      "type": "Bug",
+      "status": "In Progress",
+      "reporter": "Rehan Ali",
+      "assignee": "Muhammad Yasir",
+      "issueUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-26",
+      "commentId": "10004",
+      "commentUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-26?focusedCommentId=10004"
+    },
+    {
+      "issue": "DTD-27",
+      "incident": "INC-010",
+      "type": "Bug",
+      "status": "In Progress",
+      "reporter": "Rehan Ali",
+      "assignee": "Muhammad Yasir",
+      "issueUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-27",
+      "commentId": "10005",
+      "commentUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-27?focusedCommentId=10005"
+    },
+    {
+      "issue": "DTD-28",
+      "incident": "INC-015",
+      "type": "Bug",
+      "status": "In Progress",
+      "reporter": "Rehan Ali",
+      "assignee": "Muhammad Yasir",
+      "issueUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-28",
+      "commentId": "10006",
+      "commentUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-28?focusedCommentId=10006"
+    },
+    {
+      "issue": "DTD-29",
+      "incident": "INC-017",
+      "type": "Bug",
+      "status": "In Progress",
+      "reporter": "Rehan Ali",
+      "assignee": "Muhammad Yasir",
+      "issueUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-29",
+      "commentId": "10007",
+      "commentUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-29?focusedCommentId=10007"
+    },
+    {
+      "issue": "DTD-30",
+      "incident": "INC-016",
+      "type": "Bug",
+      "status": "In Progress",
+      "reporter": "Rehan Ali",
+      "assignee": "Muhammad Yasir",
+      "issueUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-30",
+      "commentId": "10008",
+      "commentUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-30?focusedCommentId=10008"
+    },
+    {
+      "issue": "DTD-31",
+      "incident": "INC-028",
+      "type": "Task",
+      "status": "In Progress",
+      "reporter": "Rehan Ali",
+      "assignee": "Muhammad Yasir",
+      "issueUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-31",
+      "commentId": "10009",
+      "commentUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-31?focusedCommentId=10009"
+    },
+    {
+      "issue": "DTD-32",
+      "incident": "INC-018",
+      "type": "Bug",
+      "status": "In Progress",
+      "reporter": "Rehan Ali",
+      "assignee": "Muhammad Yasir",
+      "issueUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-32",
+      "commentId": "10010",
+      "commentUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-32?focusedCommentId=10010"
+    },
+    {
+      "issue": "DTD-33",
+      "incident": "INC-021",
+      "type": "Task",
+      "status": "In Progress",
+      "reporter": "Rehan Ali",
+      "assignee": "Muhammad Yasir",
+      "issueUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-33",
+      "commentId": "10011",
+      "commentUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-33?focusedCommentId=10011"
+    },
+    {
+      "issue": "DTD-34",
+      "incident": "INC-022",
+      "type": "Task",
+      "status": "In Progress",
+      "reporter": "Rehan Ali",
+      "assignee": "Muhammad Yasir",
+      "issueUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-34",
+      "commentId": "10012",
+      "commentUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-34?focusedCommentId=10012"
+    },
+    {
+      "issue": "DTD-35",
+      "incident": "INC-029",
+      "type": "Task",
+      "status": "In Progress",
+      "reporter": "Rehan Ali",
+      "assignee": "Muhammad Yasir",
+      "issueUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-35",
+      "commentId": "10013",
+      "commentUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-35?focusedCommentId=10013"
+    },
+    {
+      "issue": "DTD-36",
+      "incident": "INC-030",
+      "type": "Task",
+      "status": "In Progress",
+      "reporter": "Rehan Ali",
+      "assignee": "Muhammad Yasir",
+      "issueUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-36",
+      "commentId": "10014",
+      "commentUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-36?focusedCommentId=10014"
+    },
+    {
+      "issue": "DTD-37",
+      "incident": "INC-032",
+      "type": "Task",
+      "status": "In Progress",
+      "reporter": "Rehan Ali",
+      "assignee": "Muhammad Yasir",
+      "issueUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-37",
+      "commentId": "10015",
+      "commentUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-37?focusedCommentId=10015"
+    },
+    {
+      "issue": "DTD-38",
+      "incident": "INC-031",
+      "type": "Task",
+      "status": "In Progress",
+      "reporter": "Rehan Ali",
+      "assignee": "Muhammad Yasir",
+      "issueUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-38",
+      "commentId": "10018",
+      "commentUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-38?focusedCommentId=10018"
+    },
+    {
+      "issue": "DTD-39",
+      "incident": "INC-037",
+      "type": "Task",
+      "status": "In Progress",
+      "reporter": "Rehan Ali",
+      "assignee": "Muhammad Yasir",
+      "issueUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-39",
+      "commentId": "10019",
+      "commentUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-39?focusedCommentId=10019"
+    },
+    {
+      "issue": "DTD-40",
+      "incident": "INC-033",
+      "type": "Task",
+      "status": "In Progress",
+      "reporter": "Rehan Ali",
+      "assignee": "Muhammad Yasir",
+      "issueUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-40",
+      "commentId": "10017",
+      "commentUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-40?focusedCommentId=10017"
+    },
+    {
+      "issue": "DTD-41",
+      "incident": "INC-036",
+      "type": "Task",
+      "status": "In Progress",
+      "reporter": "Rehan Ali",
+      "assignee": "Muhammad Yasir",
+      "issueUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-41",
+      "commentId": "10016",
+      "commentUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-41?focusedCommentId=10016"
+    },
+    {
+      "issue": "DTD-42",
+      "incident": "INC-034",
+      "type": "Task",
+      "status": "In Progress",
+      "reporter": "Rehan Ali",
+      "assignee": "Muhammad Yasir",
+      "issueUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-42",
+      "commentId": "10020",
+      "commentUrl": "https://namal-testing-team26.atlassian.net/browse/DTD-42?focusedCommentId=10020"
+    }
+  ]
+}

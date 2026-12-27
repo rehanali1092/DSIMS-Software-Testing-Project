@@ -1,0 +1,222 @@
+{
+  "reference": "2026-12-27T12:15:00.000Z",
+  "transport": "loopback HTTP and disposable MongoDB",
+  "results": [
+    {
+      "id": "TC-27",
+      "title": "Management report rejects foreign campus filter",
+      "status": "Pass",
+      "observed": "HTTP 403"
+    },
+    {
+      "id": "TC-23 / regression",
+      "title": "Management report uses its authorized campus",
+      "status": "Pass",
+      "observed": "HTTP 200, 6 own-campus issues"
+    },
+    {
+      "id": "TC-39",
+      "title": "Administrator creation enforces campus and department pairing",
+      "status": "Pass",
+      "observed": "HTTP 400, no inserted admin or notice"
+    },
+    {
+      "id": "TC-36 / regression",
+      "title": "Administrator creation accepts a matching department",
+      "status": "Pass",
+      "observed": "HTTP 201"
+    },
+    {
+      "id": "TC-147",
+      "title": "Review requires escalation",
+      "status": "Pass",
+      "observed": "HTTP 400, stored record and notices unchanged"
+    },
+    {
+      "id": "TC-144 / regression",
+      "title": "Authorized escalated review persists",
+      "status": "Pass",
+      "observed": "HTTP 200"
+    },
+    {
+      "id": "TC-153",
+      "title": "Student decision enforces role and eligibility",
+      "status": "Pass",
+      "observed": "HTTP 403, stored record and notices unchanged"
+    },
+    {
+      "id": "TC-167",
+      "title": "Student decision enforces role and eligibility",
+      "status": "Pass",
+      "observed": "HTTP 403, stored record and notices unchanged"
+    },
+    {
+      "id": "TC-286",
+      "title": "Student decision enforces role and eligibility",
+      "status": "Pass",
+      "observed": "HTTP 400, stored record and notices unchanged"
+    },
+    {
+      "id": "TC-287",
+      "title": "Student decision enforces role and eligibility",
+      "status": "Pass",
+      "observed": "HTTP 400, stored record and notices unchanged"
+    },
+    {
+      "id": "REG-approve",
+      "title": "Scoped decision for a verified pending registration still works",
+      "status": "Pass",
+      "observed": "HTTP 200, expected state and one notice"
+    },
+    {
+      "id": "REG-reject",
+      "title": "Scoped decision for a verified pending registration still works",
+      "status": "Pass",
+      "observed": "HTTP 200, expected state and one notice"
+    },
+    {
+      "id": "TC-60",
+      "title": "Semester input rejected without creating an account",
+      "status": "Pass",
+      "observed": "HTTP 400"
+    },
+    {
+      "id": "TC-98",
+      "title": "Semester input rejected without creating an account",
+      "status": "Pass",
+      "observed": "HTTP 400"
+    },
+    {
+      "id": "REG-register / DTD-42",
+      "title": "Valid integral semester and localhost URL default",
+      "status": "Pass",
+      "observed": "HTTP 201, local verification URL confirmed"
+    },
+    {
+      "id": "REG-verification",
+      "title": "Verification token changes eligibility only once",
+      "status": "Pass",
+      "observed": "HTTP 200 then HTTP 400, verified status persisted"
+    },
+    {
+      "id": "DTD-42",
+      "title": "Configured verification host normalizes trailing slashes",
+      "status": "Pass",
+      "observed": "HTTP 201, configured URL confirmed without making an external request"
+    },
+    {
+      "id": "THROTTLE-2",
+      "title": "Authentication window limit",
+      "status": "Pass",
+      "observed": "HTTP 400"
+    },
+    {
+      "id": "THROTTLE-3",
+      "title": "Authentication window limit",
+      "status": "Pass",
+      "observed": "HTTP 400"
+    },
+    {
+      "id": "THROTTLE-4",
+      "title": "Authentication window limit",
+      "status": "Pass",
+      "observed": "HTTP 400"
+    },
+    {
+      "id": "THROTTLE-5",
+      "title": "Authentication window limit",
+      "status": "Pass",
+      "observed": "HTTP 400"
+    },
+    {
+      "id": "THROTTLE-6",
+      "title": "Authentication window limit",
+      "status": "Pass",
+      "observed": "HTTP 400"
+    },
+    {
+      "id": "THROTTLE-7",
+      "title": "Authentication window limit",
+      "status": "Pass",
+      "observed": "HTTP 400"
+    },
+    {
+      "id": "THROTTLE-8",
+      "title": "Authentication window limit",
+      "status": "Pass",
+      "observed": "HTTP 400"
+    },
+    {
+      "id": "THROTTLE-9",
+      "title": "Authentication window limit",
+      "status": "Pass",
+      "observed": "HTTP 400"
+    },
+    {
+      "id": "THROTTLE-10",
+      "title": "Authentication window limit",
+      "status": "Pass",
+      "observed": "HTTP 400"
+    },
+    {
+      "id": "THROTTLE-11",
+      "title": "Authentication window limit",
+      "status": "Pass",
+      "observed": "HTTP 429"
+    },
+    {
+      "id": "REG-general-limit",
+      "title": "Authentication limiter does not block the general health request",
+      "status": "Pass",
+      "observed": "HTTP 200"
+    },
+    {
+      "id": "TC-51",
+      "title": "Ineligible account cannot start recovery",
+      "status": "Pass",
+      "observed": "HTTP 403, stored record and notices unchanged"
+    },
+    {
+      "id": "TC-52",
+      "title": "Ineligible account cannot start recovery",
+      "status": "Pass",
+      "observed": "HTTP 403, stored record and notices unchanged"
+    },
+    {
+      "id": "DTD-39",
+      "title": "One eligible reset token is consumed once",
+      "status": "Pass",
+      "observed": "One HTTP 200, one HTTP 400. Only the winning password signs in."
+    },
+    {
+      "id": "REG-student-recovery",
+      "title": "Eligible student can recover and sign in",
+      "status": "Pass",
+      "observed": "Recovery, reset and sign-in all returned HTTP 200"
+    },
+    {
+      "id": "DTD-41 / student",
+      "title": "Current account state is enforced for student sessions",
+      "status": "Pass",
+      "observed": "HTTP 403"
+    },
+    {
+      "id": "DTD-41 / administrator",
+      "title": "Current account state is enforced for administrator sessions",
+      "status": "Pass",
+      "observed": "HTTP 403"
+    },
+    {
+      "id": "DTD-41 / scope",
+      "title": "Active sessions use the current administrator campus",
+      "status": "Pass",
+      "observed": "HTTP 200"
+    }
+  ],
+  "failed": 0,
+  "sourceRevision": "618f14ce6c537047102dc2d9219a8447df57340e",
+  "branch": "fix/rehan-phase2-defects",
+  "nodeVersion": "v22.23.4",
+  "recordedAtUtc": "2026-12-27T18:36:56.334631+00:00",
+  "baseline": "Owner-run execution retained at tested application revision 22bb9da6d4b90c398989d33385b854019c8e219e"
+}
