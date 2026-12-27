@@ -1,0 +1,413 @@
+{
+  "verifiedAtUtc": "2026-12-27T19:44:24.661Z",
+  "publishedMain": "523358d7c7e9a78c9c1cc6c3d7af796b568edccc",
+  "queryUrl": "https://namal-testing-team26.atlassian.net/issues?jql=project%20%3D%20DTD%20AND%20reporter%20%3D%20currentUser()%20ORDER%20BY%20key%20ASC",
+  "reviewed": 21,
+  "done": 3,
+  "failed": 3,
+  "blocked": 15,
+  "issues": [
+    {
+      "key": "DTD-1",
+      "incident": "INC-002",
+      "title": "[INC-002] Submitted issue moves to Under Review without self-assignment",
+      "verdict": "Blocked",
+      "note": "The submitted → under_review controller check is mock-only and Rehan’s changed branch is unavailable. Share the fix commit and confirm the direct transition is denied while self-assignment still works.",
+      "checkpoint": "10022",
+      "status": "Ready for Review",
+      "labels": [
+        "CSC422",
+        "DSIMS",
+        "INC-002",
+        "api-testing"
+      ],
+      "reporter": "Muhammad Yasir",
+      "assignee": "Rehan Ali",
+      "jira": "https://namal-testing-team26.atlassian.net/browse/DTD-1",
+      "reviewComment": "https://namal-testing-team26.atlassian.net/browse/DTD-1?focusedCommentId=10048"
+    },
+    {
+      "key": "DTD-2",
+      "incident": "INC-004",
+      "title": "[INC-004] Invalid complaint priority returns HTTP 500",
+      "verdict": "Blocked",
+      "note": "No fixed source revision is available to independently verify invalid-priority handling through the API and persistence layer. Share the commit and the controlled HTTP 400 and no-insert result.",
+      "checkpoint": "10023",
+      "status": "Ready for Review",
+      "labels": [
+        "CSC422",
+        "DSIMS",
+        "INC-004",
+        "api-testing"
+      ],
+      "reporter": "Muhammad Yasir",
+      "assignee": "Rehan Ali",
+      "jira": "https://namal-testing-team26.atlassian.net/browse/DTD-2",
+      "reviewComment": "https://namal-testing-team26.atlassian.net/browse/DTD-2?focusedCommentId=10046"
+    },
+    {
+      "key": "DTD-3",
+      "incident": "INC-003",
+      "title": "[INC-003] Department admin reopens a resolved issue",
+      "verdict": "Blocked",
+      "note": "The proposed department-admin transition change is local-only. Share the commit so closure and student reopening regressions can be checked against the original case.",
+      "checkpoint": "10024",
+      "status": "Ready for Review",
+      "labels": [
+        "CSC422",
+        "DSIMS",
+        "INC-003",
+        "api-testing"
+      ],
+      "reporter": "Muhammad Yasir",
+      "assignee": "Rehan Ali",
+      "jira": "https://namal-testing-team26.atlassian.net/browse/DTD-3",
+      "reviewComment": "https://namal-testing-team26.atlassian.net/browse/DTD-3?focusedCommentId=10047"
+    },
+    {
+      "key": "DTD-4",
+      "incident": "INC-011",
+      "title": "[INC-011] Numeric resolution summary returns HTTP 500",
+      "verdict": "Blocked",
+      "note": "The numeric-summary correction exists only in Rehan’s local checkout. Independent API verification of HTTP 400, unchanged record and valid resolution is pending.",
+      "checkpoint": "10025",
+      "status": "Ready for Review",
+      "labels": [
+        "CSC422",
+        "DSIMS",
+        "INC-011",
+        "api-testing"
+      ],
+      "reporter": "Muhammad Yasir",
+      "assignee": "Rehan Ali",
+      "jira": "https://namal-testing-team26.atlassian.net/browse/DTD-4",
+      "reviewComment": "https://namal-testing-team26.atlassian.net/browse/DTD-4?focusedCommentId=10049"
+    },
+    {
+      "key": "DTD-5",
+      "incident": "INC-005",
+      "title": "[INC-005] Numeric complaint title returns HTTP 500",
+      "verdict": "Blocked",
+      "note": "The type guard is reported as local-only. Independent API verification of HTTP 400 with no insert, plus a valid-submission control, is pending.",
+      "checkpoint": "10026",
+      "status": "Ready for Review",
+      "labels": [
+        "CSC422",
+        "DSIMS",
+        "INC-005",
+        "api-testing"
+      ],
+      "reporter": "Muhammad Yasir",
+      "assignee": "Rehan Ali",
+      "jira": "https://namal-testing-team26.atlassian.net/browse/DTD-5",
+      "reviewComment": "https://namal-testing-team26.atlassian.net/browse/DTD-5?focusedCommentId=10044"
+    },
+    {
+      "key": "DTD-6",
+      "incident": "INC-012",
+      "title": "[INC-012] Unrelated history note consumes reopen allowance",
+      "verdict": "Blocked",
+      "note": "The proposed history counting fix is not available in the shared source. The actual third and fourth reopen results still need independent verification.",
+      "checkpoint": "10027",
+      "status": "Ready for Review",
+      "labels": [
+        "CSC422",
+        "DSIMS",
+        "INC-012",
+        "api-testing"
+      ],
+      "reporter": "Muhammad Yasir",
+      "assignee": "Rehan Ali",
+      "jira": "https://namal-testing-team26.atlassian.net/browse/DTD-6",
+      "reviewComment": "https://namal-testing-team26.atlassian.net/browse/DTD-6?focusedCommentId=10045"
+    },
+    {
+      "key": "DTD-7",
+      "incident": "INC-013",
+      "title": "[INC-013] Escalated feedback notification is sent to incorrect recipient",
+      "verdict": "Blocked",
+      "note": "Mock recipients are reported but no shared testable correction is available. Independent verification must confirm the persisted notifications reach the intended active super administrators.",
+      "checkpoint": "10028",
+      "status": "Ready for Review",
+      "labels": [
+        "CSC422",
+        "DSIMS",
+        "INC-013",
+        "api-testing"
+      ],
+      "reporter": "Muhammad Yasir",
+      "assignee": "Rehan Ali",
+      "jira": "https://namal-testing-team26.atlassian.net/browse/DTD-7",
+      "reviewComment": "https://namal-testing-team26.atlassian.net/browse/DTD-7?focusedCommentId=10043"
+    },
+    {
+      "key": "DTD-8",
+      "incident": "INC-019",
+      "title": "[INC-019] Existing issue assignee can be replaced",
+      "verdict": "Blocked",
+      "note": "The assignment correction has no reviewable commit. The repository does not contain the reported conditional update, and real competing writes have not been independently checked.",
+      "checkpoint": "10029",
+      "status": "Ready for Review",
+      "labels": [
+        "CSC422",
+        "DSIMS",
+        "INC-019",
+        "api-testing"
+      ],
+      "reporter": "Muhammad Yasir",
+      "assignee": "Rehan Ali",
+      "jira": "https://namal-testing-team26.atlassian.net/browse/DTD-8",
+      "reviewComment": "https://namal-testing-team26.atlassian.net/browse/DTD-8?focusedCommentId=10050"
+    },
+    {
+      "key": "DTD-9",
+      "incident": "INC-014",
+      "title": "[INC-014] Flagged feedback incorrectly requires a 30-character comment",
+      "verdict": "Blocked",
+      "note": "The revised optional-comment rule is reported only in mock checks. Share the source revision for independent confirmation of omitted, empty and short comments and existing validation.",
+      "checkpoint": "10030",
+      "status": "Ready for Review",
+      "labels": [
+        "CSC422",
+        "DSIMS",
+        "INC-014",
+        "api-testing"
+      ],
+      "reporter": "Muhammad Yasir",
+      "assignee": "Rehan Ali",
+      "jira": "https://namal-testing-team26.atlassian.net/browse/DTD-9",
+      "reviewComment": "https://namal-testing-team26.atlassian.net/browse/DTD-9?focusedCommentId=10051"
+    },
+    {
+      "key": "DTD-10",
+      "incident": "INC-020",
+      "title": "[INC-020] Later issue update appears to restart feedback eligibility window",
+      "verdict": "Blocked",
+      "note": "The local-only time-anchor change cannot be independently checked. The exact accepted cutoff and expiry after later edits also remain unverified.",
+      "checkpoint": "10031",
+      "status": "Ready for Review",
+      "labels": [
+        "CSC422",
+        "DSIMS",
+        "INC-020",
+        "white-box-testing"
+      ],
+      "reporter": "Muhammad Yasir",
+      "assignee": "Rehan Ali",
+      "jira": "https://namal-testing-team26.atlassian.net/browse/DTD-10",
+      "reviewComment": "https://namal-testing-team26.atlassian.net/browse/DTD-10?focusedCommentId=10056"
+    },
+    {
+      "key": "DTD-11",
+      "incident": "INC-023",
+      "title": "[INC-023] Complaint category and priority domain not fully specified",
+      "verdict": "Pass",
+      "note": "Approved the requirements record in Rehan’s Jira comment, which lists all eight category families and supported priorities, rejects mismatched pairs and states campus scope. The catalog agrees with SR-03 and backend/utils/categories.js. Runtime validation defects remain tracked separately.",
+      "checkpoint": "10032",
+      "status": "Done",
+      "labels": [
+        "CSC422",
+        "DSIMS",
+        "INC-023",
+        "static-testing"
+      ],
+      "reporter": "Muhammad Yasir",
+      "assignee": "Rehan Ali",
+      "jira": "https://namal-testing-team26.atlassian.net/browse/DTD-11",
+      "reviewComment": "https://namal-testing-team26.atlassian.net/browse/DTD-11?focusedCommentId=10052"
+    },
+    {
+      "key": "DTD-12",
+      "incident": "INC-025",
+      "title": "[INC-025] Complaint deletion permissions conflict across documents",
+      "verdict": "Pass",
+      "note": "Approved the documented deletion policy in Rehan’s Jira comment. It matches SR-06 / DE-02 for student ownership, scoped roles, allowed super-admin states, reason length and required independent audit. Implementation and retention of the audit are separate and remain open in DTD-15.",
+      "checkpoint": "10033",
+      "status": "Done",
+      "labels": [
+        "CSC422",
+        "DSIMS",
+        "INC-025",
+        "static-testing"
+      ],
+      "reporter": "Muhammad Yasir",
+      "assignee": "Rehan Ali",
+      "jira": "https://namal-testing-team26.atlassian.net/browse/DTD-12",
+      "reviewComment": "https://namal-testing-team26.atlassian.net/browse/DTD-12?focusedCommentId=10053"
+    },
+    {
+      "key": "DTD-13",
+      "incident": "INC-024",
+      "title": "[INC-024] Complaint retry identity and idempotency are missing",
+      "verdict": "Fail",
+      "note": "The review submission explicitly confirms no fix was applied. The same-operation key lifecycle and replay contract remain undecided. The exactly-once outcome still needs implementation and verification.",
+      "checkpoint": "10034",
+      "status": "Ready for Review",
+      "labels": [
+        "CSC422",
+        "DSIMS",
+        "INC-024",
+        "review-failed",
+        "static-testing"
+      ],
+      "reporter": "Muhammad Yasir",
+      "assignee": "Rehan Ali",
+      "jira": "https://namal-testing-team26.atlassian.net/browse/DTD-13",
+      "reviewComment": "https://namal-testing-team26.atlassian.net/browse/DTD-13?focusedCommentId=10055"
+    },
+    {
+      "key": "DTD-14",
+      "incident": "INC-026",
+      "title": "[INC-026] Administrative editing lacks dedicated SRS requirement",
+      "verdict": "Pass",
+      "note": "Approved the explicit FR-L08 requirement in Rehan’s Jira comment. It matches SR-07 on role, campus and department, eligible states, fields, minimum reason, unchanged status and assignment, and history.",
+      "checkpoint": "10035",
+      "status": "Done",
+      "labels": [
+        "CSC422",
+        "DSIMS",
+        "INC-026",
+        "static-testing"
+      ],
+      "reporter": "Muhammad Yasir",
+      "assignee": "Rehan Ali",
+      "jira": "https://namal-testing-team26.atlassian.net/browse/DTD-14",
+      "reviewComment": "https://namal-testing-team26.atlassian.net/browse/DTD-14?focusedCommentId=10054"
+    },
+    {
+      "key": "DTD-15",
+      "incident": "INC-035",
+      "title": "[INC-035] Deletion removes parent issue without durable audit and referential cleanup",
+      "verdict": "Fail",
+      "note": "The review submission explicitly confirms no implementation. The durable audit, policy for associated records and transactional rollback remain outstanding.",
+      "checkpoint": "10036",
+      "status": "Ready for Review",
+      "labels": [
+        "CSC422",
+        "DSIMS",
+        "INC-035",
+        "review-failed",
+        "static-testing"
+      ],
+      "reporter": "Muhammad Yasir",
+      "assignee": "Rehan Ali",
+      "jira": "https://namal-testing-team26.atlassian.net/browse/DTD-15",
+      "reviewComment": "https://namal-testing-team26.atlassian.net/browse/DTD-15?focusedCommentId=10059"
+    },
+    {
+      "key": "DTD-16",
+      "incident": "INC-027",
+      "title": "[INC-027] Feedback data/privacy and escalation contract is incomplete",
+      "verdict": "Blocked",
+      "note": "The Jira summary matches the FR-F02–04 direction. The closure criteria require consistent updates in both the SRS and logical design. The described local addendum was not shared and neither updated artifact could be verified.",
+      "checkpoint": "10037",
+      "status": "Ready for Review",
+      "labels": [
+        "CSC422",
+        "DSIMS",
+        "INC-027",
+        "static-testing"
+      ],
+      "reporter": "Muhammad Yasir",
+      "assignee": "Rehan Ali",
+      "jira": "https://namal-testing-team26.atlassian.net/browse/DTD-16",
+      "reviewComment": "https://namal-testing-team26.atlassian.net/browse/DTD-16?focusedCommentId=10057"
+    },
+    {
+      "key": "DTD-17",
+      "incident": "INC-038",
+      "title": "[INC-038] Issue update can persist before notification failure",
+      "verdict": "Blocked",
+      "note": "A mock rollback is described but the corrected source is unavailable. A real replica-set rollback under notification failure is still unverified.",
+      "checkpoint": "10038",
+      "status": "Ready for Review",
+      "labels": [
+        "CSC422",
+        "DSIMS",
+        "INC-038",
+        "static-testing"
+      ],
+      "reporter": "Muhammad Yasir",
+      "assignee": "Rehan Ali",
+      "jira": "https://namal-testing-team26.atlassian.net/browse/DTD-17",
+      "reviewComment": "https://namal-testing-team26.atlassian.net/browse/DTD-17?focusedCommentId=10058"
+    },
+    {
+      "key": "DTD-18",
+      "incident": "INC-039",
+      "title": "[INC-039] History actor schema references Admin for student events",
+      "verdict": "Blocked",
+      "note": "The dynamic reference change is local-only. Share the source and verify student and admin history actors populate from the correct collections.",
+      "checkpoint": "10039",
+      "status": "Ready for Review",
+      "labels": [
+        "CSC422",
+        "DSIMS",
+        "INC-039",
+        "static-testing"
+      ],
+      "reporter": "Muhammad Yasir",
+      "assignee": "Rehan Ali",
+      "jira": "https://namal-testing-team26.atlassian.net/browse/DTD-18",
+      "reviewComment": "https://namal-testing-team26.atlassian.net/browse/DTD-18?focusedCommentId=10063"
+    },
+    {
+      "key": "DTD-19",
+      "incident": "INC-041",
+      "title": "[INC-041] Department office-location uniqueness disagrees with schema",
+      "verdict": "Fail",
+      "note": "The review submission confirms no schema alteration. Uniqueness scope, duplicate migration and matching design/index enforcement remain unresolved.",
+      "checkpoint": "10040",
+      "status": "Ready for Review",
+      "labels": [
+        "CSC422",
+        "DSIMS",
+        "INC-041",
+        "review-failed",
+        "static-testing"
+      ],
+      "reporter": "Muhammad Yasir",
+      "assignee": "Rehan Ali",
+      "jira": "https://namal-testing-team26.atlassian.net/browse/DTD-19",
+      "reviewComment": "https://namal-testing-team26.atlassian.net/browse/DTD-19?focusedCommentId=10060"
+    },
+    {
+      "key": "DTD-20",
+      "incident": "INC-040",
+      "title": "[INC-040] Feedback schema lacks integer-only rating constraint",
+      "verdict": "Blocked",
+      "note": "The integer-only schema validator is reported locally but unavailable in the shared source. Independent validation against the actual Mongoose schema remains pending.",
+      "checkpoint": "10041",
+      "status": "Ready for Review",
+      "labels": [
+        "CSC422",
+        "DSIMS",
+        "INC-040",
+        "static-testing"
+      ],
+      "reporter": "Muhammad Yasir",
+      "assignee": "Rehan Ali",
+      "jira": "https://namal-testing-team26.atlassian.net/browse/DTD-20",
+      "reviewComment": "https://namal-testing-team26.atlassian.net/browse/DTD-20?focusedCommentId=10062"
+    },
+    {
+      "key": "DTD-21",
+      "incident": "INC-042",
+      "title": "[INC-042] Logical user role/status enums disagree with stored schema",
+      "verdict": "Blocked",
+      "note": "The enum mapping in the Jira comment agrees with the intended stored values. The corrected logical artifact and consistency with fixtures and API mappings could not be verified from the published repository.",
+      "checkpoint": "10042",
+      "status": "Ready for Review",
+      "labels": [
+        "CSC422",
+        "DSIMS",
+        "INC-042",
+        "static-testing"
+      ],
+      "reporter": "Muhammad Yasir",
+      "assignee": "Rehan Ali",
+      "jira": "https://namal-testing-team26.atlassian.net/browse/DTD-21",
+      "reviewComment": "https://namal-testing-team26.atlassian.net/browse/DTD-21?focusedCommentId=10061"
+    }
+  ]
+}
