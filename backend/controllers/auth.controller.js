@@ -9,6 +9,7 @@ const Department = require("../models/departments.model");
 
 // ✅ Frontend base URL (used for clickable links in emails / dev console)
 const FRONTEND_URL = process.env.FRONTEND_URL || "http://localhost:5173";
+const BACKEND_URL = (process.env.BACKEND_URL || "http://localhost:5000").replace(/\/+$/, "");
 
 /* ==============================
    REGISTER STUDENT
@@ -20,8 +21,12 @@ const registerStudent = async (req, res) => {
       campus_id, department_id, semester, contact_no
     } = req.body;
 
-    if (!student_id || !name || !email || !password || !campus_id || !department_id || !semester || !contact_no) {
+    if (!student_id || !name || !email || !password || !campus_id || !department_id || !contact_no) {
       return res.status(400).json({ message: "All fields are required." });
+    }
+
+    if (!Number.isInteger(semester) || semester < 1 || semester > 12) {
+      return res.status(400).json({ message: "Semester must be an integer from 1 through 12." });
     }
 
     const studentEmailRegex = /^[a-z]{4}\d{2}[abcdef]\d{1,6}@namal\.edu\.pk$/;
@@ -65,7 +70,7 @@ const registerStudent = async (req, res) => {
 
     console.log("\n===== EMAIL SIMULATION =====");
     console.log(`Verification link for ${email}:`);
-    console.log(`http://localhost:5000/auth/verify/${verification_token}`);
+    console.log(`${BACKEND_URL}/auth/verify/${verification_token}`);
     console.log("============================\n");
 
     res.status(201).json({
@@ -85,19 +90,15 @@ const verifyEmail = async (req, res) => {
   try {
     const { token } = req.params;
 
-    const student = await Student.findOne({
-      verification_token: token,
-      verification_token_expires: { $gt: new Date() }
-    });
+    const student = await Student.findOneAndUpdate(
+      { verification_token: token, verification_token_expires: { $gt: new Date() } },
+      { $set: { is_email_verified: true, verification_token: null, verification_token_expires: null } },
+      { returnDocument: "after", runValidators: true }
+    );
 
     if (!student) {
       return res.status(400).json({ message: "Invalid or expired token." });
     }
-
-    student.is_email_verified = true;
-    student.verification_token = null;
-    student.verification_token_expires = null;
-    await student.save();
 
     res.json({ message: "Email verified. Awaiting admin approval." });
   } catch (error) {
@@ -243,16 +244,24 @@ const forgotPassword = async (req, res) => {
       return res.status(404).json({ message: "No account found with this email." });
     }
 
-    if (accountType === "student" && !account.is_email_verified) {
-      return res.status(403).json({ message: "Email not verified." });
+    const eligibility = accountType === "student"
+      ? { status: "active", is_email_verified: true }
+      : { status: "active" };
+    if (account.status !== "active" || (accountType === "student" && !account.is_email_verified)) {
+      return res.status(403).json({ message: "Account is not eligible for password recovery." });
     }
 
     const reset_token = crypto.randomBytes(32).toString("hex");
     const reset_password_expires = new Date(Date.now() + 60 * 60 * 1000);
 
-    account.reset_password_token = reset_token;
-    account.reset_password_expires = reset_password_expires;
-    await account.save();
+    const model = accountType === "student" ? Student : Admin;
+    const issued = await model.updateOne(
+      { _id: account._id, ...eligibility },
+      { $set: { reset_password_token: reset_token, reset_password_expires } }
+    );
+    if (issued.matchedCount !== 1) {
+      return res.status(403).json({ message: "Account is not eligible for password recovery." });
+    }
 
     // ✅ FIXED: link now points to the FRONTEND page, not backend route
     console.log("\n===== PASSWORD RESET SIMULATION =====");
@@ -276,31 +285,31 @@ const resetPassword = async (req, res) => {
     const { token } = req.params;
     const { new_password } = req.body;
 
-    if (!new_password || new_password.length < 8) {
+    if (typeof new_password !== "string" || new_password.length < 8) {
       return res.status(400).json({ message: "Password must be at least 8 characters." });
     }
 
-    // Look in both Student and Admin
-    let account = await Student.findOne({
-      reset_password_token: token,
-      reset_password_expires: { $gt: new Date() }
-    });
-
-    if (!account) {
-      account = await Admin.findOne({
-        reset_password_token: token,
-        reset_password_expires: { $gt: new Date() }
-      });
-    }
-
+    const tokenExpiry = () => ({ reset_password_token: token, reset_password_expires: { $gt: new Date() } });
+    const eligibleStudent = { status: "active", is_email_verified: true };
+    const eligibleAdmin = { status: "active" };
+    const student = await Student.exists({ ...tokenExpiry(), ...eligibleStudent });
+    const admin = student ? null : await Admin.exists({ ...tokenExpiry(), ...eligibleAdmin });
+    const account = student || admin;
     if (!account) {
       return res.status(400).json({ message: "Invalid or expired reset token." });
     }
 
-    account.password_hash = await bcrypt.hash(new_password, 10);
-    account.reset_password_token = null;
-    account.reset_password_expires = null;
-    await account.save();
+    const password_hash = await bcrypt.hash(new_password, 10);
+    const model = student ? Student : Admin;
+    const eligibility = student ? eligibleStudent : eligibleAdmin;
+    const consumed = await model.updateOne(
+      { _id: account._id, ...eligibility, ...tokenExpiry() },
+      { $set: { password_hash, reset_password_token: null, reset_password_expires: null } },
+      { runValidators: true }
+    );
+    if (consumed.matchedCount !== 1) {
+      return res.status(400).json({ message: "Invalid or expired reset token." });
+    }
 
     res.json({ message: "Password reset successfully." });
   } catch (error) {

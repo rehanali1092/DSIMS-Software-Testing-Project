@@ -8,12 +8,18 @@ const buildMatchStage = (req) => {
   const matchStage = {};
   const user = req.user;
 
+  const requestedCampus = req.query.campus_id;
+  if (requestedCampus !== undefined && !mongoose.isObjectIdOrHexString(requestedCampus)) {
+    throw Object.assign(new Error("Invalid campus filter."), { status: 400 });
+  }
+
   if (user.role === "management") {
-    matchStage.campus_id = new mongoose.Types.ObjectId(user.campus_id);
-  } else if (req.query.campus_id) {
-    if (mongoose.Types.ObjectId.isValid(req.query.campus_id)) {
-      matchStage.campus_id = new mongoose.Types.ObjectId(req.query.campus_id);
+    if (requestedCampus && String(requestedCampus).toLowerCase() !== String(user.campus_id)) {
+      throw Object.assign(new Error("Campus filter is outside your assigned scope."), { status: 403 });
     }
+    matchStage.campus_id = new mongoose.Types.ObjectId(user.campus_id);
+  } else if (requestedCampus) {
+    matchStage.campus_id = new mongoose.Types.ObjectId(requestedCampus);
   }
 
   if (req.query.from || req.query.to) {
@@ -38,8 +44,8 @@ const getIssueCountByStatus = async (req, res) => {
     ]);
     res.json(result);
   } catch (error) {
-    console.error("Status count error:", error);
-    res.status(500).json({ message: error.message });
+    if (!error.status) console.error("Status count error:", error);
+    res.status(error.status || 500).json({ message: error.message });
   }
 };
 
@@ -61,8 +67,8 @@ const getIssueCountByCategory = async (req, res) => {
     ]);
     res.json(result);
   } catch (error) {
-    console.error("Category count error:", error);
-    res.status(500).json({ message: error.message });
+    if (!error.status) console.error("Category count error:", error);
+    res.status(error.status || 500).json({ message: error.message });
   }
 };
 
@@ -84,8 +90,8 @@ const getMonthlyIssueTrend = async (req, res) => {
     ]);
     res.json(result);
   } catch (error) {
-    console.error("Monthly trend error:", error);
-    res.status(500).json({ message: error.message });
+    if (!error.status) console.error("Monthly trend error:", error);
+    res.status(error.status || 500).json({ message: error.message });
   }
 };
 
@@ -124,8 +130,8 @@ const getResolutionMetrics = async (req, res) => {
 
     res.json(result);
   } catch (error) {
-    console.error("Resolution metrics error:", error);
-    res.status(500).json({ message: error.message });
+    if (!error.status) console.error("Resolution metrics error:", error);
+    res.status(error.status || 500).json({ message: error.message });
   }
 };
 
@@ -179,8 +185,8 @@ const getDepartmentPerformance = async (req, res) => {
 
     res.json(result);
   } catch (error) {
-    console.error("Department performance error:", error);
-    res.status(500).json({ message: error.message });
+    if (!error.status) console.error("Department performance error:", error);
+    res.status(error.status || 500).json({ message: error.message });
   }
 };
 

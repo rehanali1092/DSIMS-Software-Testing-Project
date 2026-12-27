@@ -20,14 +20,14 @@ router.get(
 router.patch(
   "/approve/:student_id",
   protect,
-  authorizeRoles("department_admin", "management", "super_admin"),
+  authorizeRoles("department_admin"),
   approveStudent
 );
 
 router.patch(
   "/reject/:student_id",                                  // ✅ FIXED: added missing path
   protect,
-  authorizeRoles("department_admin", "management", "super_admin"),
+  authorizeRoles("department_admin"),
   rejectStudent
 );
 

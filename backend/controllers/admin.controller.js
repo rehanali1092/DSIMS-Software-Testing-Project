@@ -49,40 +49,55 @@ const getPendingStudents = async (req, res) => {
   }
 };
 
+const findRegistrationForDecision = async (req, res) => {
+  const { campus_id, department_id, role } = req.user;
+  if (role !== "department_admin" || !campus_id || !department_id) {
+    res.status(403).json({ message: "Only scoped department admins may decide registrations." });
+    return null;
+  }
+
+  const student = await Student.findById(req.params.student_id);
+  if (!student) {
+    res.status(404).json({ message: "Student not found." });
+    return null;
+  }
+
+  if (String(student.campus_id) !== String(campus_id) ||
+      String(student.department_id) !== String(department_id)) {
+    res.status(403).json({ message: "Student is outside your assigned scope." });
+    return null;
+  }
+
+  if (student.status !== "pending" || !student.is_email_verified) {
+    res.status(400).json({ message: "Only verified pending registrations can be processed." });
+    return null;
+  }
+
+  return student;
+};
+
+const applyRegistrationDecision = async (student, status) => Student.findOneAndUpdate(
+  {
+    _id: student._id,
+    campus_id: student.campus_id,
+    department_id: student.department_id,
+    status: "pending",
+    is_email_verified: true,
+  },
+  { $set: { status } },
+  { returnDocument: "after", runValidators: true }
+);
+
 /* ==============================
    APPROVE STUDENT
 ============================== */
 const approveStudent = async (req, res) => {
   try {
-    const { student_id } = req.params;
-    const user = req.user;
+    const registration = await findRegistrationForDecision(req, res);
+    if (!registration) return;
 
-    const student = await Student.findById(student_id);
-    if (!student) return res.status(404).json({ message: "Student not found." });
-
-    if (user.role === "department_admin") {
-      if (
-        student.campus_id.toString() !== String(user.campus_id) ||
-        student.department_id.toString() !== String(user.department_id)
-      ) {
-        return res.status(403).json({ message: "Unauthorized to approve this student." });
-      }
-    } else if (user.role === "management") {
-      if (student.campus_id.toString() !== String(user.campus_id)) {
-        return res.status(403).json({ message: "Unauthorized to approve this student." });
-      }
-    }
-
-    if (student.status === "active") {
-      return res.status(400).json({ message: "Student is already active." });
-    }
-
-    if (!student.is_email_verified) {
-      return res.status(400).json({ message: "Student email not verified yet." });
-    }
-
-    student.status = "active";
-    await student.save();
+    const student = await applyRegistrationDecision(registration, "active");
+    if (!student) return res.status(409).json({ message: "Registration has already changed." });
 
     // ✅ NEW: notify student
     await Notification.create({
@@ -113,34 +128,18 @@ const approveStudent = async (req, res) => {
 ============================== */
 const rejectStudent = async (req, res) => {
   try {
-    const { student_id } = req.params;
     const { reject_reason } = req.body;
-    const user = req.user;
-
-    if (!reject_reason || reject_reason.trim().length < 20) {
+    if (typeof reject_reason !== "string" || reject_reason.trim().length < 20) {
       return res.status(400).json({
         message: "A rejection reason (min 20 characters) is required for accountability."
       });
     }
 
-    const student = await Student.findById(student_id);
-    if (!student) return res.status(404).json({ message: "Student not found." });
+    const registration = await findRegistrationForDecision(req, res);
+    if (!registration) return;
 
-    if (user.role === "department_admin") {
-      if (
-        student.campus_id.toString() !== String(user.campus_id) ||
-        student.department_id.toString() !== String(user.department_id)
-      ) {
-        return res.status(403).json({ message: "Unauthorized." });
-      }
-    } else if (user.role === "management") {
-      if (student.campus_id.toString() !== String(user.campus_id)) {
-        return res.status(403).json({ message: "Unauthorized." });
-      }
-    }
-
-    student.status = "suspended";
-    await student.save();
+    const student = await applyRegistrationDecision(registration, "suspended");
+    if (!student) return res.status(409).json({ message: "Registration has already changed." });
 
     // ✅ NEW: notify student
     await Notification.create({

@@ -1,4 +1,6 @@
 const mongoose = require("mongoose");
+const Campus = require("../models/campuses.model");
+const Department = require("../models/departments.model");
 const Admin = require("../models/admins.model");
 const Issue = require("../models/issues.model");
 const Feedback = require("../models/feedback.model");
@@ -463,6 +465,15 @@ if (role === "super_admin") {
 
     if (department_id && !mongoose.Types.ObjectId.isValid(department_id)) {
       return res.status(400).json({ message: "Invalid department_id." });
+    }
+
+    if (!(await Campus.exists({ _id: campus_id }))) {
+      return res.status(400).json({ message: "Invalid campus selected." });
+    }
+
+    if (role === "department_admin" &&
+        !(await Department.exists({ _id: department_id, campus_id }))) {
+      return res.status(400).json({ message: "Department does not belong to selected campus." });
     }
 
     // Check duplicate email

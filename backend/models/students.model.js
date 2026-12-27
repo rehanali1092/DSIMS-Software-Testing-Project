@@ -47,6 +47,7 @@ const studentSchema = new mongoose.Schema(
       required: true,
       min: 1,
       max: 12,
+      validate: Number.isInteger,
     },
     contact_no: {
       type: String,

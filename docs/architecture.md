@@ -24,7 +24,7 @@ The entire system is deployed on Microsoft Azure with the frontend on Azure Stat
 
 - Express.js REST API running on Node.js v24
 - Deployed on Azure Web Apps in the Southeast Asia region
-- Processes every request through a five-stage middleware pipeline
+- Applies global middleware before routing and adds authorization checks on protected routes
 - Implements 35+ REST endpoints across 11 controllers
 - Handles business logic, request validation, and enforces business constraints
 - Performs authentication using JWT and password hashing using bcrypt
@@ -38,14 +38,16 @@ Core components:
 - Models (Mongoose schemas)
 - Utils (shared helpers like categories map)
 
-Middleware Pipeline (executes in this order):
-1. CORS validation
-2. Helmet security headers
-3. JSON body parser
-4. Rate limiter (200 req/15min general, 10 req/15min for auth)
-5. Authentication middleware (JWT verification and blacklist check)
-6. Role authorization middleware
-7. Controller with data scoping
+Request processing order
+
+1. Express JSON body parser.
+2. CORS for the configured frontend.
+3. Helmet response headers.
+4. Morgan request logging.
+5. General rate limit of 200 requests per client IP per 15 minutes.
+6. The `/auth` router also applies a limit of 10 requests per client IP per 15 minutes.
+7. Protected routes verify the JWT and logout blacklist and load current account eligibility and scope. Routes that restrict roles then check the allowed roles.
+8. The selected controller validates inputs, applies data scope and handles the request. Public endpoints skip the protected-route checks.
 
 ### 2.3 Data Layer (Database)
 
@@ -82,7 +84,7 @@ Sharding is not implemented in the current deployment because the total data siz
 The system implements defense-in-depth security through multiple layers:
 
 - Password hashing using bcrypt with 10 salt rounds
-- JWT-based stateless authentication with 1-hour expiry for students and 8-hour expiry for admins
+- JWT authentication with 1-hour expiry for students and 8-hour expiry for admins. Protected routes check the current account state and scope.
 - Token blacklisting on logout with TTL auto-cleanup preventing token reuse
 - Rate limiting at 200 requests per 15 minutes for general endpoints and 10 requests per 15 minutes for authentication endpoints
 - Helmet.js middleware adding 11 security-related HTTP headers

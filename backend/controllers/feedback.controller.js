@@ -373,7 +373,7 @@ const reviewFeedback = async (req, res) => {
       return res.status(400).json({ message: "Invalid feedback id." });
     }
 
-    if (!super_admin_notes || super_admin_notes.trim().length < 20) {
+    if (typeof super_admin_notes !== "string" || super_admin_notes.trim().length < 20) {
       return res.status(400).json({
         message: "Review notes are required (min 20 characters)."
       });
@@ -381,6 +381,10 @@ const reviewFeedback = async (req, res) => {
 
     const feedback = await Feedback.findById(feedback_id);
     if (!feedback) return res.status(404).json({ message: "Feedback not found." });
+
+    if (!feedback.requires_super_admin_attention) {
+      return res.status(400).json({ message: "Only escalated feedback can be reviewed." });
+    }
 
     feedback.super_admin_reviewed = true;
     feedback.super_admin_reviewed_by = user.user_id;
