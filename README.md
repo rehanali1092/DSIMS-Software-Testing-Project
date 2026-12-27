@@ -1,3 +1,13 @@
+## CSC-422 Software Testing Project
+
+**Group:** Rehan Ali and Muhammad Yasir, Namal University. This repository contains the DSIMS application and the CSC-422 testing package. Start with the [single integrated Word report](testing/DSIMS_CSC422_Integrated_Test_Report.docx) or the [testing package index](testing/README.md). The [A-to-Z handoff](testing/COMPLETE_PROJECT_HANDOFF.md) explains what was completed, what remains and where every source record is located.
+
+The current local testing record has 324 designed black-box cases: 259 Pass, 40 Fail, 1 Blocked, 23 Not Executed and 1 Pending. It also contains 48 static findings, two selected-function white-box analyses, two bounded non-functional results, 20 Open incident IDs and actual evidence images. The Test Plan exit criteria have **not** been met. The historic “104 automated tests” claim below describes an earlier application project statement; it is not evidence of a current CSC-422 run. No CSC-422 dynamic test was run against the Azure deployment.
+
+**How to locate and reproduce testing work:** [Test Plan](testing/Test-Plan.md), [consolidated Test Specification/RTM](testing/specifications/Test-Specification.md), [test data and local readiness](testing/environment/Test-Data-and-Readiness.md), [execution log](testing/execution/Execution-Log.md), [incidents](testing/incidents/), and [completion/quality evaluation](testing/Test-Completion-Report.md). The technique folders hold their own scripts, CSV result indexes and `results/` evidence. The isolated local setup uses Node.js/npm, MongoDB/mongosh, Python Requests/Selenium, Jest/c8, Chrome and JMeter; follow the [environment setup instructions](testing/environment/Test-Data-and-Readiness.md#reproduce-on-windows) before any authorized run. Private credentials and database files remain outside Git under `testing/.local/`.
+
+---
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0078D4,100:06B6D4&height=220&section=header&text=DSIMS&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Distributed%20Student%20Issue%20Management%20System&descAlignY=58&descSize=18" width="100%" />
 </div>

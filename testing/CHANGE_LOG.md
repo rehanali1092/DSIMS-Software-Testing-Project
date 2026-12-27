@@ -1,9 +1,16 @@
 # DSIMS CSC-422 Testing Change Log
 
+## Integrated Word report and quality evaluation
+
+- Read the supplied six-page CCP description and the relevant document structures in the supplied ISO/IEC/IEEE 29119-3:2013 PDF. Expanded the existing Test Completion Report with a Task 4 evidence-based quality judgement and clearly labelled requirement-to-execution indicator; no missing result was inferred.
+- Added the single [integrated Word report](DSIMS_CSC422_Integrated_Test_Report.docx) and its [read-only generator](generate_final_report.py). The DOCX incorporates the approved plan, consolidated specification/RTM, all black-box exact-input tables, white-box design, synthetic data and environment, full static review, latest execution tables, incident records, completion/quality assessment and 313 existing evidence images. No test or fixture operation was run to create it.
+- Updated the root and testing indexes, handoff and progress record so the report and underlying evidence are easy to locate. The root README marks the earlier “104 tests” application claim as historical rather than current CSC-422 evidence.
+
 ## Evidence publication correction
 
 - Removed the `results/` exclusions from `testing/.gitignore` after the project owner clarified that all screenshots and measured output must be pushed with the testing package. Included 665 existing black-box, white-box and non-functional evidence files, including real UI screenshots and raw coverage/measurement output. No test was rerun and no verdict changed.
 - Reviewed the evidence files before staging: all 315 JSON files parsed; detected credential/token fields were redacted values or Boolean state flags. Kept `testing/.local/`, runtime credentials, MongoDB files, caches and bytecode ignored. Updated the current handoff, execution log, package indexes and completion report so their Git evidence claims match the repository.
+- Added a root `.gitignore` exception for future white-box `results/**/coverage/` and `.lcov` evidence while leaving generic application coverage and private `.local/` data ignored.
 
 ## Latest documentation handoff
 

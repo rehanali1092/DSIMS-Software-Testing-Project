@@ -20,7 +20,11 @@ lib-cov
 
 # Coverage directory used by tools like istanbul
 coverage
+# Keep CSC-422 raw white-box coverage with its test evidence.
+!/testing/white-box-testing/results/**/coverage/
+!/testing/white-box-testing/results/**/coverage/**
 *.lcov
+!/testing/white-box-testing/results/**/*.lcov
 
 # nyc test coverage
 .nyc_output

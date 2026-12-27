@@ -9,6 +9,8 @@ This directory holds the shared testing work. **Start with the [complete project
 
 | Artifact | Location |
 | --- | --- |
+| Single integrated Word report with actual evidence annex | [DSIMS_CSC422_Integrated_Test_Report.docx](DSIMS_CSC422_Integrated_Test_Report.docx) |
+| Reproducible report generator; reads recorded artifacts only | [generate_final_report.py](generate_final_report.py) |
 | One-file current handoff, findings and Git/evidence map | [COMPLETE_PROJECT_HANDOFF.md](COMPLETE_PROJECT_HANDOFF.md) |
 | Project-level Test Plan | [Test-Plan.md](Test-Plan.md) |
 | Completed static review, original evidence, and documented corrections | [Static-Testing-Report.md](static-testing/Static-Testing-Report.md) |
@@ -40,6 +42,15 @@ The source Test Plan is `DSIMS_Integrated_Test_Plan_v2 (2).docx` in Rehan's Down
 The static report documents 48 identified findings across requirements, design, source code, and database schema. It contains the review checklist, evidence, and correction definitions, including the 18 proposed JavaScript replacements. Implementation and dynamic confirmation are pending. See the [progress record](PROJECT_PROGRESS.md#static-finding-status) for those separate statuses.
 
 The approved Test Plan's deliverable table still names the earlier generic `automation/` and `execution/` paths. Following the project owner's later folder instruction, the scripts and result registers now live inside [black-box-testing/](black-box-testing/README.md) and [white-box-testing/](white-box-testing/README.md); the approved Test Plan text is preserved. The `results/` folders now include committed per-case evidence, actual UI screenshots, Jest coverage and NFR measurements for the final single-file Word report. API evidence renderings must be labelled as such; they are not application UI screenshots. Private credentials and local database files remain ignored under `testing/.local/`.
+
+To regenerate the Word report from the recorded files, install the report-only Python packages into the ignored local tool directory and run the generator from the repository root:
+
+```powershell
+python -m pip install --target testing/.local/report-tools python-docx pillow
+python -X utf8 testing/generate_final_report.py
+```
+
+The generator reads source documents, CSV/JSON records and existing PNGs. It does not start DSIMS, MongoDB or any test suite.
 
 ## Planned deliverables
 
