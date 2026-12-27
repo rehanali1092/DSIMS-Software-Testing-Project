@@ -1,0 +1,16 @@
+[
+  {
+    "alias": "C-A",
+    "name": "CCP Synthetic Campus A",
+    "location": "Fixture Campus A",
+    "status": "active",
+    "created_at": "T-7776000000ms"
+  },
+  {
+    "alias": "C-B",
+    "name": "CCP Synthetic Campus B",
+    "location": "Fixture Campus B",
+    "status": "active",
+    "created_at": "T-7776000000ms"
+  }
+]

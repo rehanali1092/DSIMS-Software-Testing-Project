@@ -1,0 +1,8 @@
+Pre-readiness pinned revision: 5a7bed38b15f005bcc971c1848d5f8ddbd7f8448
+Pre-readiness checkout: 22bb9da6d4b90c398989d33385b854019c8e219e
+Tracked SUT or workflow differences: none
+testing/Test-Plan.md dcfdfeb9ee9e9b2e1134aa321861f593077db2fbea2365de74b741624791e68a
+testing/static-testing/Static-Testing-Report.md d463426ae2e6a8b840979a8302636aeb8f2a168bc669eef4063276e8e194f972
+.gitignore ca16034ee37180b345c21e75942e01bcc31c40551e982f9aa19e5e221b7fc8a5
+Syntax: testing\environment\scripts\install-tools.py OK
+Syntax: testing\environment\scripts\readiness.py OK

@@ -1,0 +1,255 @@
+{
+  "handler": "updateIssueStatus",
+  "baseline": "5a7bed38b15f005bcc971c1848d5f8ddbd7f8448",
+  "database": "None; all persistence dependencies mocked",
+  "defaults": {
+    "params": {
+      "issue_id": "a5d501060000000000000001"
+    },
+    "body": {
+      "new_status": "closed"
+    },
+    "user": {
+      "user_id": "a5d501040000000000000001",
+      "role": "department_admin",
+      "campus_id": "a5d501010000000000000001",
+      "department_id": "a5d501020000000000000001"
+    },
+    "Issue.findById": {
+      "_id": "a5d501060000000000000001",
+      "status": "resolved",
+      "campus_id": "a5d501010000000000000001",
+      "department_id": "a5d501020000000000000001",
+      "student_id": "a5d501030000000000000001",
+      "assigned_to_admin_id": "a5d501040000000000000001",
+      "updates": []
+    },
+    "issue.save": "resolve",
+    "Notification.create": "resolve"
+  },
+  "vectors": [
+    {
+      "id": "WI-01",
+      "overrides": {},
+      "observation_goal": "Allowed close with default message"
+    },
+    {
+      "id": "WI-02",
+      "overrides": {
+        "omit": [
+          "body.new_status"
+        ]
+      },
+      "observation_goal": "Missing status guard"
+    },
+    {
+      "id": "WI-03",
+      "overrides": {
+        "body.new_status": "unknown"
+      },
+      "observation_goal": "Unsupported status guard"
+    },
+    {
+      "id": "WI-04",
+      "overrides": {
+        "params.issue_id": "invalid"
+      },
+      "observation_goal": "Invalid ID guard"
+    },
+    {
+      "id": "WI-05",
+      "overrides": {
+        "Issue.findById": null
+      },
+      "observation_goal": "Missing issue guard"
+    },
+    {
+      "id": "WI-06A",
+      "overrides": {
+        "user.campus_id": "a5d501010000000000000002"
+      },
+      "observation_goal": "Campus mismatch"
+    },
+    {
+      "id": "WI-06B",
+      "overrides": {
+        "user.department_id": "a5d501020000000000000002"
+      },
+      "observation_goal": "Department mismatch"
+    },
+    {
+      "id": "WI-07",
+      "overrides": {
+        "body.new_status": "resolved"
+      },
+      "observation_goal": "Same state guard"
+    },
+    {
+      "id": "WI-08",
+      "overrides": {
+        "body.new_status": "submitted"
+      },
+      "observation_goal": "Invalid transition guard"
+    },
+    {
+      "id": "WI-09",
+      "overrides": {
+        "Issue.findById.status": "closed",
+        "body.new_status": "in_progress"
+      },
+      "observation_goal": "Earlier transition rejection; terminal true branch is infeasible with current transition map"
+    },
+    {
+      "id": "WI-10A",
+      "overrides": {
+        "Issue.findById.status": "in_progress",
+        "body.new_status": "resolved"
+      },
+      "observation_goal": "Missing summary"
+    },
+    {
+      "id": "WI-10B",
+      "overrides": {
+        "Issue.findById.status": "in_progress",
+        "body.new_status": "resolved",
+        "body.resolution_summary": {
+          "repeat": "x",
+          "count": 29
+        }
+      },
+      "observation_goal": "Short summary"
+    },
+    {
+      "id": "WI-11",
+      "overrides": {
+        "Issue.findById.status": "in_progress",
+        "body.new_status": "resolved",
+        "body.resolution_summary": {
+          "repeat": "x",
+          "count": 30
+        }
+      },
+      "observation_goal": "Resolution accepted"
+    },
+    {
+      "id": "WI-12A",
+      "overrides": {
+        "Issue.findById.status": "under_review",
+        "body.new_status": "rejected"
+      },
+      "observation_goal": "Missing rejection reason"
+    },
+    {
+      "id": "WI-12B",
+      "overrides": {
+        "Issue.findById.status": "under_review",
+        "body.new_status": "rejected",
+        "body.message": {
+          "repeat": "x",
+          "count": 19
+        }
+      },
+      "observation_goal": "Short rejection reason"
+    },
+    {
+      "id": "WI-13",
+      "overrides": {
+        "Issue.findById.status": "under_review",
+        "body.new_status": "rejected",
+        "body.message": {
+          "repeat": "x",
+          "count": 20
+        }
+      },
+      "observation_goal": "Rejection and supplied-message branch"
+    },
+    {
+      "id": "WI-14A",
+      "overrides": {
+        "Issue.findById.status": "under_review",
+        "Issue.findById.assigned_to_admin_id": null,
+        "body.new_status": "in_progress"
+      },
+      "observation_goal": "In Progress without assignee"
+    },
+    {
+      "id": "WI-14B",
+      "overrides": {
+        "Issue.findById.status": "under_review",
+        "body.new_status": "in_progress"
+      },
+      "observation_goal": "In Progress with assignee"
+    },
+    {
+      "id": "WI-15",
+      "overrides": {
+        "body.message": {
+          "repeat": "x",
+          "count": 1001
+        }
+      },
+      "observation_goal": "Excess optional message guard"
+    },
+    {
+      "id": "WI-16",
+      "overrides": {
+        "user.campus_id": "a5d501010000000000000002",
+        "user.department_id": "a5d501020000000000000002"
+      },
+      "observation_goal": "Both scope operands mismatched; campus operand short-circuits department operand"
+    },
+    {
+      "id": "WI-17",
+      "overrides": {
+        "body.message": {
+          "repeat": "x",
+          "count": 1000
+        }
+      },
+      "observation_goal": "Maximum accepted optional status message"
+    },
+    {
+      "id": "WI-18",
+      "overrides": {
+        "body.new_status": "in_progress"
+      },
+      "observation_goal": "Admin Resolved to In Progress: approved actor rule expects denial; current transition map permits this source path"
+    },
+    {
+      "id": "WI-19",
+      "overrides": {
+        "Issue.findById.status": "submitted",
+        "Issue.findById.assigned_to_admin_id": null,
+        "body.new_status": "under_review"
+      },
+      "observation_goal": "Direct Submitted to Under Review without self-assignment: approved rule expects denial"
+    },
+    {
+      "id": "WI-X1",
+      "overrides": {
+        "Issue.findById": {
+          "reject": "fixture lookup error"
+        }
+      },
+      "observation_goal": "Exception before mutation"
+    },
+    {
+      "id": "WI-X2",
+      "overrides": {
+        "issue.save": {
+          "reject": "fixture save error"
+        }
+      },
+      "observation_goal": "Exception at save; notification should not be called"
+    },
+    {
+      "id": "WI-X3",
+      "overrides": {
+        "Notification.create": {
+          "reject": "fixture notification error"
+        }
+      },
+      "observation_goal": "Exception after save; business atomicity must be evaluated separately"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+java: installed/available — Amazon Corretto 17 archive (SHA-256 verified)

@@ -1,0 +1,82 @@
+[
+  {
+    "alias": "N-A1-1",
+    "recipient_id": "S-A1",
+    "recipient_role": "student",
+    "issue_id": "I-SUB",
+    "message": "Synthetic complaint was received.",
+    "is_read": false,
+    "createdAt": "T-86400000ms",
+    "updatedAt": "T-86400000ms"
+  },
+  {
+    "alias": "N-A1-2",
+    "recipient_id": "S-A1",
+    "recipient_role": "student",
+    "issue_id": "I-RES",
+    "message": "Synthetic complaint was resolved.",
+    "is_read": false,
+    "createdAt": "T-86340000ms",
+    "updatedAt": "T-86340000ms"
+  },
+  {
+    "alias": "N-A1-3",
+    "recipient_id": "S-A1",
+    "recipient_role": "student",
+    "issue_id": "I-REVIEW",
+    "message": "Synthetic case entered department review.",
+    "is_read": true,
+    "createdAt": "T-86280000ms",
+    "updatedAt": "T-86280000ms"
+  },
+  {
+    "alias": "N-A2-1",
+    "recipient_id": "S-A2",
+    "recipient_role": "student",
+    "issue_id": "I-OTHER-OWNER",
+    "message": "Synthetic second-account notice.",
+    "is_read": false,
+    "createdAt": "T-86220000ms",
+    "updatedAt": "T-86220000ms"
+  },
+  {
+    "alias": "N-DA-ANON",
+    "recipient_id": "DA-A1",
+    "recipient_role": "department_admin",
+    "issue_id": "I-F-ALREADY",
+    "message": "Anonymous feedback received for a handled issue. Rating: 5/5.",
+    "is_read": false,
+    "createdAt": "T-86160000ms",
+    "updatedAt": "T-86160000ms"
+  },
+  {
+    "alias": "N-DA-REVIEW",
+    "recipient_id": "DA-A1",
+    "recipient_role": "department_admin",
+    "issue_id": "I-F-ESC-REVIEWED",
+    "message": "An escalated feedback review was completed.",
+    "is_read": true,
+    "createdAt": "T-86100000ms",
+    "updatedAt": "T-86100000ms"
+  },
+  {
+    "alias": "N-SA-ESC",
+    "recipient_id": "SA-1",
+    "recipient_role": "super_admin",
+    "issue_id": "I-F-ESC-OPEN",
+    "message": "Synthetic feedback requires review.",
+    "is_read": false,
+    "createdAt": "T-86040000ms",
+    "updatedAt": "T-86040000ms"
+  },
+  {
+    "alias": "N-MA-1",
+    "recipient_id": "M-A",
+    "recipient_role": "management",
+    "issue_id": null,
+    "message": "Synthetic management readiness notice.",
+    "is_read": true,
+    "createdAt": "T-85980000ms",
+    "updatedAt": "T-85980000ms"
+  }
+]

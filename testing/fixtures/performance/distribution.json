@@ -1,0 +1,85 @@
+{
+  "total": 1000,
+  "status_cycle": [
+    "submitted",
+    "under_review",
+    "in_progress",
+    "resolved",
+    "closed",
+    "rejected"
+  ],
+  "groups": [
+    {
+      "student_id": "S-A1",
+      "campus_id": "C-A",
+      "department_id": "A-CS",
+      "count": 400,
+      "expected_status_counts": {
+        "submitted": 67,
+        "under_review": 67,
+        "in_progress": 67,
+        "resolved": 67,
+        "closed": 66,
+        "rejected": 66
+      }
+    },
+    {
+      "student_id": "S-A2",
+      "campus_id": "C-A",
+      "department_id": "A-CS",
+      "count": 200,
+      "expected_status_counts": {
+        "submitted": 34,
+        "under_review": 34,
+        "in_progress": 33,
+        "resolved": 33,
+        "closed": 33,
+        "rejected": 33
+      }
+    },
+    {
+      "student_id": "S-A3",
+      "campus_id": "C-A",
+      "department_id": "A-SVC",
+      "count": 150,
+      "expected_status_counts": {
+        "submitted": 25,
+        "under_review": 25,
+        "in_progress": 25,
+        "resolved": 25,
+        "closed": 25,
+        "rejected": 25
+      }
+    },
+    {
+      "student_id": "S-B1",
+      "campus_id": "C-B",
+      "department_id": "B-CS",
+      "count": 150,
+      "expected_status_counts": {
+        "submitted": 25,
+        "under_review": 25,
+        "in_progress": 25,
+        "resolved": 25,
+        "closed": 25,
+        "rejected": 25
+      }
+    },
+    {
+      "student_id": "S-B2",
+      "campus_id": "C-B",
+      "department_id": "B-SVC",
+      "count": 100,
+      "expected_status_counts": {
+        "submitted": 17,
+        "under_review": 17,
+        "in_progress": 17,
+        "resolved": 17,
+        "closed": 16,
+        "rejected": 16
+      }
+    }
+  ],
+  "first_page_owner": "S-A1",
+  "first_page_size": 20
+}

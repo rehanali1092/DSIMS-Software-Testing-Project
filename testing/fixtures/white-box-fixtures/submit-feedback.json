@@ -1,0 +1,408 @@
+{
+  "handler": "submitFeedback",
+  "baseline": "5a7bed38b15f005bcc971c1848d5f8ddbd7f8448",
+  "database": "None; all persistence dependencies mocked",
+  "defaults": {
+    "clock": "2026-12-26T12:00:00.000Z",
+    "params": {
+      "issue_id": "a5d501060000000000000001"
+    },
+    "body": {
+      "rating": 4,
+      "was_actually_resolved": true,
+      "flag_for_review": false
+    },
+    "user": {
+      "user_id": "a5d501030000000000000001",
+      "role": "student"
+    },
+    "Issue.findById": {
+      "_id": "a5d501060000000000000001",
+      "title": "Synthetic complaint",
+      "student_id": "a5d501030000000000000001",
+      "status": "resolved",
+      "assigned_to_admin_id": "a5d501040000000000000001",
+      "campus_id": "a5d501010000000000000001",
+      "department_id": "a5d501020000000000000001",
+      "updates": [
+        {
+          "updated_by": "a5d501040000000000000001",
+          "updater_role": "department_admin",
+          "message": "Synthetic issue resolved after handling.",
+          "old_status": "in_progress",
+          "new_status": "resolved",
+          "timestamp": "2026-12-25T12:00:00.000Z"
+        }
+      ],
+      "updatedAt": "2026-12-25T12:00:00.000Z"
+    },
+    "Feedback.findOne": null,
+    "Feedback.create": {
+      "resolve": {
+        "_id": "a5d501070000000000000001"
+      },
+      "copy_from_create_argument": [
+        "rating",
+        "was_actually_resolved",
+        "flag_for_review"
+      ]
+    },
+    "Notification.create": "resolve"
+  },
+  "vectors": [
+    {
+      "id": "WF-01",
+      "overrides": {
+        "params.issue_id": "invalid"
+      },
+      "observation_goal": "Invalid ID"
+    },
+    {
+      "id": "WF-02A",
+      "overrides": {
+        "body.rating": null
+      },
+      "observation_goal": "Null rating"
+    },
+    {
+      "id": "WF-02B",
+      "overrides": {
+        "body.rating": "4"
+      },
+      "observation_goal": "Noninteger rating"
+    },
+    {
+      "id": "WF-02C",
+      "overrides": {
+        "body.rating": 0
+      },
+      "observation_goal": "Low rating bound"
+    },
+    {
+      "id": "WF-02D",
+      "overrides": {
+        "body.rating": 6
+      },
+      "observation_goal": "High rating bound"
+    },
+    {
+      "id": "WF-03",
+      "overrides": {
+        "body.was_actually_resolved": "true"
+      },
+      "observation_goal": "Invalid outcome type"
+    },
+    {
+      "id": "WF-04",
+      "overrides": {
+        "body.comment": {
+          "repeat": "x",
+          "count": 2001
+        }
+      },
+      "observation_goal": "Oversized comment"
+    },
+    {
+      "id": "WF-05A",
+      "overrides": {
+        "body.flag_for_review": true
+      },
+      "observation_goal": "Flag with missing comment"
+    },
+    {
+      "id": "WF-05B",
+      "overrides": {
+        "body.flag_for_review": true,
+        "body.comment": {
+          "repeat": "x",
+          "count": 29
+        }
+      },
+      "observation_goal": "Flag with short comment"
+    },
+    {
+      "id": "WF-06",
+      "overrides": {
+        "Issue.findById": null
+      },
+      "observation_goal": "Issue missing"
+    },
+    {
+      "id": "WF-07",
+      "overrides": {
+        "Issue.findById.student_id": "a5d501030000000000000002"
+      },
+      "observation_goal": "Foreign owner"
+    },
+    {
+      "id": "WF-08",
+      "overrides": {
+        "Issue.findById.status": "submitted",
+        "Issue.findById.updates": [
+          {
+            "updated_by": "a5d501030000000000000001",
+            "updater_role": "student",
+            "message": "Synthetic issue submitted.",
+            "old_status": null,
+            "new_status": "submitted",
+            "timestamp": "2026-12-25T12:00:00.000Z"
+          }
+        ]
+      },
+      "observation_goal": "Unhandled state"
+    },
+    {
+      "id": "WF-09",
+      "overrides": {
+        "Issue.findById.assigned_to_admin_id": null
+      },
+      "observation_goal": "No assignee"
+    },
+    {
+      "id": "WF-10A",
+      "overrides": {
+        "Issue.findById.updatedAt": "2026-12-12T11:59:59.999Z",
+        "Issue.findById.updates": [
+          {
+            "updated_by": "a5d501040000000000000001",
+            "updater_role": "department_admin",
+            "message": "Synthetic issue resolved after handling.",
+            "old_status": "in_progress",
+            "new_status": "resolved",
+            "timestamp": "2026-12-12T11:59:59.999Z"
+          }
+        ]
+      },
+      "observation_goal": "One millisecond beyond implemented window"
+    },
+    {
+      "id": "WF-10B",
+      "overrides": {
+        "Issue.findById.updatedAt": "2026-12-12T12:00:00.001Z",
+        "Issue.findById.updates": [
+          {
+            "updated_by": "a5d501040000000000000001",
+            "updater_role": "department_admin",
+            "message": "Synthetic issue resolved after handling.",
+            "old_status": "in_progress",
+            "new_status": "resolved",
+            "timestamp": "2026-12-12T12:00:00.001Z"
+          }
+        ]
+      },
+      "observation_goal": "One millisecond within implemented window"
+    },
+    {
+      "id": "WF-10C",
+      "overrides": {
+        "Issue.findById.updatedAt": "2026-12-12T12:00:00.000Z",
+        "Issue.findById.updates": [
+          {
+            "updated_by": "a5d501040000000000000001",
+            "updater_role": "department_admin",
+            "message": "Synthetic issue resolved after handling.",
+            "old_status": "in_progress",
+            "new_status": "resolved",
+            "timestamp": "2026-12-12T12:00:00.000Z"
+          }
+        ]
+      },
+      "observation_goal": "Exact boundary of implemented window; business oracle separate"
+    },
+    {
+      "id": "WF-11",
+      "overrides": {
+        "Feedback.findOne": {
+          "_id": "a5d501070000000000000001"
+        }
+      },
+      "observation_goal": "Existing feedback"
+    },
+    {
+      "id": "WF-12",
+      "overrides": {},
+      "observation_goal": "Normal success, no escalation"
+    },
+    {
+      "id": "WF-13",
+      "overrides": {
+        "body.flag_for_review": true,
+        "body.comment": {
+          "repeat": "x",
+          "count": 30
+        }
+      },
+      "observation_goal": "Explicit escalation"
+    },
+    {
+      "id": "WF-14",
+      "overrides": {
+        "body.rating": 2
+      },
+      "observation_goal": "Low-rating escalation"
+    },
+    {
+      "id": "WF-15",
+      "overrides": {
+        "body.was_actually_resolved": false
+      },
+      "observation_goal": "Unresolved claim on resolved issue escalates"
+    },
+    {
+      "id": "WF-16",
+      "overrides": {
+        "body.was_actually_resolved": false,
+        "Issue.findById.status": "rejected",
+        "Issue.findById.updates": [
+          {
+            "updated_by": "a5d501040000000000000001",
+            "updater_role": "department_admin",
+            "message": "Synthetic issue rejected after handling.",
+            "old_status": "under_review",
+            "new_status": "rejected",
+            "timestamp": "2026-12-25T12:00:00.000Z"
+          }
+        ]
+      },
+      "observation_goal": "Unresolved claim alone does not escalate rejected issue"
+    },
+    {
+      "id": "WF-17",
+      "overrides": {
+        "Issue.findById.updatedAt": "2026-12-26T11:00:00.000Z",
+        "Issue.findById.updates": [
+          {
+            "updated_by": "a5d501040000000000000001",
+            "updater_role": "department_admin",
+            "message": "Synthetic issue resolved after handling.",
+            "old_status": "in_progress",
+            "new_status": "resolved",
+            "timestamp": "2026-12-11T12:00:00.000Z"
+          },
+          {
+            "updated_by": "a5d501040000000000000001",
+            "updater_role": "department_admin",
+            "message": "Synthetic issue metadata edited.",
+            "timestamp": "2026-12-26T11:00:00.000Z"
+          }
+        ]
+      },
+      "observation_goal": "Later edit does not restart expired handling-event window; current updatedAt guard would accept"
+    },
+    {
+      "id": "WF-18",
+      "overrides": {
+        "Issue.findById.status": "closed",
+        "Issue.findById.updatedAt": "2026-12-26T11:00:00.000Z",
+        "Issue.findById.updates": [
+          {
+            "updated_by": "a5d501040000000000000001",
+            "updater_role": "department_admin",
+            "message": "Synthetic issue resolved after handling.",
+            "old_status": "in_progress",
+            "new_status": "resolved",
+            "timestamp": "2026-12-11T12:00:00.000Z"
+          },
+          {
+            "updated_by": "a5d501040000000000000001",
+            "updater_role": "department_admin",
+            "message": "Synthetic issue closed.",
+            "old_status": "resolved",
+            "new_status": "closed",
+            "timestamp": "2026-12-26T11:00:00.000Z"
+          }
+        ]
+      },
+      "observation_goal": "Later close does not restart expired handling-event window; current updatedAt guard would accept"
+    },
+    {
+      "id": "WF-19",
+      "overrides": {
+        "body.rating": 1
+      },
+      "observation_goal": "Lower valid rating boundary; escalation true"
+    },
+    {
+      "id": "WF-20",
+      "overrides": {
+        "body.rating": 5
+      },
+      "observation_goal": "Upper valid rating boundary; escalation false"
+    },
+    {
+      "id": "WF-21",
+      "overrides": {
+        "body.comment": {
+          "repeat": "x",
+          "count": 2000
+        }
+      },
+      "observation_goal": "Maximum accepted optional comment length"
+    },
+    {
+      "id": "WF-MCC-04",
+      "overrides": {
+        "body.flag_for_review": true,
+        "body.comment": { "repeat": "x", "count": 30 },
+        "body.was_actually_resolved": false
+      },
+      "observation_goal": "Review flag and disputed resolution both true"
+    },
+    {
+      "id": "WF-MCC-06",
+      "overrides": {
+        "body.rating": 2,
+        "body.was_actually_resolved": false
+      },
+      "observation_goal": "Low rating and disputed resolution both true"
+    },
+    {
+      "id": "WF-MCC-07",
+      "overrides": {
+        "body.rating": 2,
+        "body.flag_for_review": true,
+        "body.comment": { "repeat": "x", "count": 30 }
+      },
+      "observation_goal": "Low rating and review flag both true"
+    },
+    {
+      "id": "WF-MCC-08",
+      "overrides": {
+        "body.rating": 2,
+        "body.flag_for_review": true,
+        "body.comment": { "repeat": "x", "count": 30 },
+        "body.was_actually_resolved": false
+      },
+      "observation_goal": "All three escalation inputs true"
+    },
+    {
+      "id": "WF-X1",
+      "overrides": {
+        "Feedback.create": {
+          "reject": {
+            "code": 11000
+          }
+        }
+      },
+      "observation_goal": "Duplicate key catch"
+    },
+    {
+      "id": "WF-X2",
+      "overrides": {
+        "Feedback.create": {
+          "reject": "fixture persistence error"
+        }
+      },
+      "observation_goal": "Generic exception catch"
+    },
+    {
+      "id": "WF-X3",
+      "overrides": {
+        "Notification.create": {
+          "reject": "fixture notification error"
+        }
+      },
+      "observation_goal": "Exception after feedback write"
+    }
+  ]
+}

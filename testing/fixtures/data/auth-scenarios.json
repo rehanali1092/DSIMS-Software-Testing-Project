@@ -1,0 +1,21 @@
+{
+  "private_record": "testing/.local/fixtures/core-*-credentials.json",
+  "seeded_tokens": [
+    {"alias":"S-VERIFY-VALID","field":"verification_token","expires_field":"verification_token_expires","expires_offset_ms":86400000},
+    {"alias":"S-VERIFY-EXPIRED","field":"verification_token","expires_field":"verification_token_expires","expires_offset_ms":-60000},
+    {"alias":"S-RESET-VALID","field":"reset_password_token","expires_field":"reset_password_expires","expires_offset_ms":3600000},
+    {"alias":"S-RESET-EXPIRED","field":"reset_password_token","expires_field":"reset_password_expires","expires_offset_ms":-60000},
+    {"alias":"S-RESET-CONSUMED","field":"reset_password_token","expires_field":"reset_password_expires","expires_offset_ms":3600000},
+    {"alias":"DA-RESET-VALID","field":"reset_password_token","expires_field":"reset_password_expires","expires_offset_ms":3600000}
+  ],
+  "methods": [
+    {"state":"valid JWT","account":"S-A1 or eligible admin","method":"Obtain from successful local login during an authorized run."},
+    {"state":"expired JWT","account":"S-A1","method":"At unit level use a controlled clock; for API coverage, preserve a locally issued token past its expiry while keeping the same service and session configuration."},
+    {"state":"invalid JWT","input":"not-a-dsims-jwt","method":"Use this deliberately malformed noncredential input in the isolated test."},
+    {"state":"logged-out JWT","account":"S-A1","method":"Obtain a local token, perform an authorized logout, then retain only in local memory for the planned rejection check."},
+    {"state":"suspended-account JWT","account":"DA-A2","method":"Obtain a valid local token before a permitted super-admin suspension, then use that same local token for the case whose acceptance status is approved."},
+    {"state":"valid or expired verification token","account":"S-VERIFY-VALID / S-VERIFY-EXPIRED","method":"Use a generated value and its explicit expiry from the ignored credentials file."},
+    {"state":"valid or expired reset token","account":"S-RESET-VALID / S-RESET-EXPIRED / DA-RESET-VALID","method":"Use the generated value and expiry. For exact boundary predicates use a unit-level clock."},
+    {"state":"previously consumed reset token","account":"S-RESET-CONSUMED","method":"Start with its valid token. After an authorized successful reset, reuse the same token to observe actual consumption behavior. The fixture does not pre-label an unused token as consumed."}
+  ]
+}

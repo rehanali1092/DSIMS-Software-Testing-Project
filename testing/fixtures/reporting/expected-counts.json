@@ -1,0 +1,85 @@
+{
+  "total": 10,
+  "by_status": {
+    "submitted": 3,
+    "under_review": 1,
+    "in_progress": 2,
+    "resolved": 2,
+    "closed": 1,
+    "rejected": 1
+  },
+  "by_campus": {
+    "C-A": {
+      "submitted": 1,
+      "under_review": 1,
+      "in_progress": 1,
+      "resolved": 1,
+      "closed": 1,
+      "rejected": 1
+    },
+    "C-B": {
+      "submitted": 2,
+      "in_progress": 1,
+      "resolved": 1
+    }
+  },
+  "by_department": {
+    "A-CS": {
+      "submitted": 1,
+      "under_review": 1,
+      "in_progress": 1
+    },
+    "A-SVC": {
+      "resolved": 1,
+      "closed": 1,
+      "rejected": 1
+    },
+    "B-CS": {
+      "submitted": 1,
+      "in_progress": 1
+    },
+    "B-SVC": {
+      "submitted": 1,
+      "resolved": 1
+    }
+  },
+  "date_filter": {
+    "from_offset_days": -5,
+    "to_offset_days": -1,
+    "expected_aliases": [
+      "R-01",
+      "R-04",
+      "R-07",
+      "R-10"
+    ],
+    "total": 4,
+    "by_status": {
+      "submitted": 2,
+      "resolved": 2
+    },
+    "by_campus": {
+      "C-A": {
+        "submitted": 1,
+        "resolved": 1
+      },
+      "C-B": {
+        "submitted": 1,
+        "resolved": 1
+      }
+    },
+    "by_department": {
+      "A-CS": {
+        "submitted": 1
+      },
+      "A-SVC": {
+        "resolved": 1
+      },
+      "B-CS": {
+        "submitted": 1
+      },
+      "B-SVC": {
+        "resolved": 1
+      }
+    }
+  }
+}

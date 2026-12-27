@@ -1,0 +1,29 @@
+Run time: 2026-12-26T19:09:20+05:00
+OS: Windows-10-10.0.19045-SP0 (AMD64)
+CPU: Intel(R) Core(TM) i5-6300U CPU @ 2.40GHz, 4 logical processors
+RAM: 7.86 GiB total, 0.90 GiB available
+Workspace drive: 65.28 GiB free
+Git: git version 2.53.0.windows.2
+Python: 3.14.4
+MongoDB: db version v8.2.6
+mongosh: 2.8.3
+ENV-01 | Pass | Application and workflows match 5a7bed38b15f005bcc971c1848d5f8ddbd7f8448; checkout 22bb9da6d4b90c398989d33385b854019c8e219e
+ENV-02 | Pass | Node v24.15.0; npm 11.12.1
+ENV-03 | Pass | npm ls --depth=0 --offline succeeded; mongoose 9.5.0 matches lockfile
+ENV-04 | Pass | npm ls --depth=0 --offline succeeded; vite 8.0.13 matches lockfile
+ENV-12 | Pass | Requests 2.32.5
+ENV-14 | Pass | jest CLI 30.1.3
+ENV-15 | Pass | c8 CLI 10.1.3
+ENV-16 | Fail | Java runtime is missing
+ENV-05 | Pass | Dedicated mongod PID 2772 started on 127.0.0.1:27018
+ENV-06 | Pass | 127.0.0.1:27018, private dbPath, writable single-node replica set dsims-csc422-local
+ENV-07 | Pass | Warning: mongosh could not write its local diagnostic log (EPERM).
+dsims_csc422_test ping, synthetic transaction commit and read-back succeeded
+ENV-08 | Pass | Local backend root returned HTTP 200 and logged dsims_csc422_test
+ENV-17 | Pass | Loopback app listeners, process-local JWT, MongoDB target and VITE_API_URL verified
+ENV-11 | Pass | Local preflight HTTP 204; allowed origin http://localhost:5173
+ENV-13 | Fail | InvalidSessionIdException: Message: invalid session id: session deleted as the browser has closed the connection
+ENV-18 | Pass | All readiness traffic and writes targeted loopback test services; no Azure access or deployment action
+ENV-09 | Blocked | An earlier local environment prerequisite was unmet
+ENV-10 | Blocked | An earlier local environment prerequisite was unmet
+Readiness processes started by this command were stopped.

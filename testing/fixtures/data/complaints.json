@@ -1,0 +1,1726 @@
+[
+  {
+    "alias": "I-SUB",
+    "title": "Synthetic complaint I-SUB",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "submitted",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": null,
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": null,
+    "createdAt": "T-345600000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-SUB-EDIT",
+    "title": "Synthetic complaint I-SUB-EDIT",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "submitted",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": null,
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": null,
+    "createdAt": "T-345600000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-SUB-DELETE",
+    "title": "Synthetic complaint I-SUB-DELETE",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "submitted",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": null,
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": null,
+    "createdAt": "T-345600000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-RACE-ASSIGN",
+    "title": "Synthetic complaint I-RACE-ASSIGN",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "submitted",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": null,
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": null,
+    "createdAt": "T-345600000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-REVIEW",
+    "title": "Synthetic complaint I-REVIEW",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "under_review",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-349200000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": null,
+    "createdAt": "T-349200000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-PROGRESS",
+    "title": "Synthetic complaint I-PROGRESS",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "in_progress",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-352800000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-349200000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic work started.",
+        "old_status": "under_review",
+        "new_status": "in_progress",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": null,
+    "createdAt": "T-352800000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-RES",
+    "title": "Synthetic complaint I-RES",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "resolved",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-356400000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-352800000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic work started.",
+        "old_status": "under_review",
+        "new_status": "in_progress",
+        "timestamp": "T-349200000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": "Synthetic service restored and verified with a second check.",
+    "createdAt": "T-356400000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-CLOSED",
+    "title": "Synthetic complaint I-CLOSED",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "closed",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-360000000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-356400000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic work started.",
+        "old_status": "under_review",
+        "new_status": "in_progress",
+        "timestamp": "T-352800000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-345600000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case closed after handling.",
+        "old_status": "resolved",
+        "new_status": "closed",
+        "timestamp": "T-343800000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": "Synthetic service restored and verified with a second check.",
+    "createdAt": "T-360000000ms",
+    "updatedAt": "T-343800000ms"
+  },
+  {
+    "alias": "I-REJ",
+    "title": "Synthetic complaint I-REJ",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "rejected",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-352800000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-349200000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic request does not meet the documented submission criteria.",
+        "old_status": "under_review",
+        "new_status": "rejected",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": null,
+    "createdAt": "T-352800000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-OTHER-OWNER",
+    "title": "Synthetic complaint I-OTHER-OWNER",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "submitted",
+    "campus_id": "C-A",
+    "student_id": "S-A2",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": null,
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A2",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": null,
+    "createdAt": "T-345600000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-A-OTHER-DEPT",
+    "title": "Synthetic complaint I-A-OTHER-DEPT",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "under_review",
+    "campus_id": "C-A",
+    "student_id": "S-A3",
+    "department_id": "A-SVC",
+    "assigned_to_admin_id": "DA-A3",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A3",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-349200000ms"
+      },
+      {
+        "updated_by": "DA-A3",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": null,
+    "createdAt": "T-349200000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-B-CROSS",
+    "title": "Synthetic complaint I-B-CROSS",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "resolved",
+    "campus_id": "C-B",
+    "student_id": "S-B1",
+    "department_id": "B-CS",
+    "assigned_to_admin_id": "DA-B1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-B1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-356400000ms"
+      },
+      {
+        "updated_by": "DA-B1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-352800000ms"
+      },
+      {
+        "updated_by": "DA-B1",
+        "updater_role": "department_admin",
+        "message": "Synthetic work started.",
+        "old_status": "under_review",
+        "new_status": "in_progress",
+        "timestamp": "T-349200000ms"
+      },
+      {
+        "updated_by": "DA-B1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": "Synthetic service restored and verified with a second check.",
+    "createdAt": "T-356400000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-B-OTHER-DEPT",
+    "title": "Synthetic complaint I-B-OTHER-DEPT",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "submitted",
+    "campus_id": "C-B",
+    "student_id": "S-B2",
+    "department_id": "B-SVC",
+    "assigned_to_admin_id": null,
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-B2",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": null,
+    "createdAt": "T-345600000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-F-RES",
+    "title": "Synthetic complaint I-F-RES",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "resolved",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-356400000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-352800000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic work started.",
+        "old_status": "under_review",
+        "new_status": "in_progress",
+        "timestamp": "T-349200000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": "Synthetic service restored and verified with a second check.",
+    "createdAt": "T-356400000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-F-CLOSED",
+    "title": "Synthetic complaint I-F-CLOSED",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "closed",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-360000000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-356400000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic work started.",
+        "old_status": "under_review",
+        "new_status": "in_progress",
+        "timestamp": "T-352800000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-345600000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case closed after handling.",
+        "old_status": "resolved",
+        "new_status": "closed",
+        "timestamp": "T-343800000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": "Synthetic service restored and verified with a second check.",
+    "createdAt": "T-360000000ms",
+    "updatedAt": "T-343800000ms"
+  },
+  {
+    "alias": "I-F-REJ",
+    "title": "Synthetic complaint I-F-REJ",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "rejected",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-352800000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-349200000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic request does not meet the documented submission criteria.",
+        "old_status": "under_review",
+        "new_status": "rejected",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": null,
+    "createdAt": "T-352800000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-F-ALREADY",
+    "title": "Synthetic complaint I-F-ALREADY",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "resolved",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-356400000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-352800000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic work started.",
+        "old_status": "under_review",
+        "new_status": "in_progress",
+        "timestamp": "T-349200000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": "Synthetic service restored and verified with a second check.",
+    "createdAt": "T-356400000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-F-ESC-OPEN",
+    "title": "Synthetic complaint I-F-ESC-OPEN",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "resolved",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-356400000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-352800000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic work started.",
+        "old_status": "under_review",
+        "new_status": "in_progress",
+        "timestamp": "T-349200000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": "Synthetic service restored and verified with a second check.",
+    "createdAt": "T-356400000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-F-ESC-REVIEWED",
+    "title": "Synthetic complaint I-F-ESC-REVIEWED",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "resolved",
+    "campus_id": "C-A",
+    "student_id": "S-A2",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A2",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-356400000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-352800000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic work started.",
+        "old_status": "under_review",
+        "new_status": "in_progress",
+        "timestamp": "T-349200000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": "Synthetic service restored and verified with a second check.",
+    "createdAt": "T-356400000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-F-RACE",
+    "title": "Synthetic complaint I-F-RACE",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "resolved",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-356400000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-352800000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic work started.",
+        "old_status": "under_review",
+        "new_status": "in_progress",
+        "timestamp": "T-349200000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": "Synthetic service restored and verified with a second check.",
+    "createdAt": "T-356400000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-DEL-RES",
+    "title": "Synthetic complaint I-DEL-RES",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "resolved",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-356400000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-352800000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic work started.",
+        "old_status": "under_review",
+        "new_status": "in_progress",
+        "timestamp": "T-349200000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": "Synthetic service restored and verified with a second check.",
+    "createdAt": "T-356400000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-DEL-CLOSED",
+    "title": "Synthetic complaint I-DEL-CLOSED",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "closed",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-360000000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-356400000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic work started.",
+        "old_status": "under_review",
+        "new_status": "in_progress",
+        "timestamp": "T-352800000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-345600000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case closed after handling.",
+        "old_status": "resolved",
+        "new_status": "closed",
+        "timestamp": "T-343800000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": "Synthetic service restored and verified with a second check.",
+    "createdAt": "T-360000000ms",
+    "updatedAt": "T-343800000ms"
+  },
+  {
+    "alias": "I-DEL-INELIGIBLE",
+    "title": "Synthetic complaint I-DEL-INELIGIBLE",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "in_progress",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-352800000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-349200000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic work started.",
+        "old_status": "under_review",
+        "new_status": "in_progress",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": null,
+    "createdAt": "T-352800000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-ADMIN-EDIT",
+    "title": "Synthetic complaint I-ADMIN-EDIT",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "under_review",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-349200000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": null,
+    "createdAt": "T-349200000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-F-UNHANDLED",
+    "title": "Synthetic complaint I-F-UNHANDLED",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "in_progress",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-352800000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-349200000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic work started.",
+        "old_status": "under_review",
+        "new_status": "in_progress",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": null,
+    "createdAt": "T-352800000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-ANON",
+    "title": "Synthetic complaint I-ANON",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "under_review",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-349200000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": true,
+    "resolution_summary": null,
+    "createdAt": "T-349200000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-F-UNASSIGNED",
+    "title": "Synthetic complaint I-F-UNASSIGNED",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "rejected",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": null,
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-349200000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic request does not meet the documented submission criteria.",
+        "old_status": "submitted",
+        "new_status": "rejected",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": null,
+    "createdAt": "T-349200000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-REOPEN-0",
+    "title": "Synthetic complaint I-REOPEN-0",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "resolved",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-356400000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-352800000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic work started.",
+        "old_status": "under_review",
+        "new_status": "in_progress",
+        "timestamp": "T-349200000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": "Synthetic service restored and verified with a second check.",
+    "createdAt": "T-356400000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-REOPEN-1",
+    "title": "Synthetic complaint I-REOPEN-1",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "resolved",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-363600000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-360000000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic work started.",
+        "old_status": "under_review",
+        "new_status": "in_progress",
+        "timestamp": "T-356400000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-352800000ms"
+      },
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Student reopened issue. Reason: Repeated synthetic interruption remains observable after handling.",
+        "old_status": "resolved",
+        "new_status": "in_progress",
+        "timestamp": "T-349200000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": "Synthetic service restored and verified with a second check.",
+    "createdAt": "T-363600000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-REOPEN-2",
+    "title": "Synthetic complaint I-REOPEN-2",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "resolved",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-370800000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-367200000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic work started.",
+        "old_status": "under_review",
+        "new_status": "in_progress",
+        "timestamp": "T-363600000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-360000000ms"
+      },
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Student reopened issue. Reason: Repeated synthetic interruption remains observable after handling.",
+        "old_status": "resolved",
+        "new_status": "in_progress",
+        "timestamp": "T-356400000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-352800000ms"
+      },
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Student reopened issue. Reason: Repeated synthetic interruption remains observable after handling.",
+        "old_status": "resolved",
+        "new_status": "in_progress",
+        "timestamp": "T-349200000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": "Synthetic service restored and verified with a second check.",
+    "createdAt": "T-370800000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-REOPEN-3",
+    "title": "Synthetic complaint I-REOPEN-3",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "resolved",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-378000000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-374400000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic work started.",
+        "old_status": "under_review",
+        "new_status": "in_progress",
+        "timestamp": "T-370800000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-367200000ms"
+      },
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Student reopened issue. Reason: Repeated synthetic interruption remains observable after handling.",
+        "old_status": "resolved",
+        "new_status": "in_progress",
+        "timestamp": "T-363600000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-360000000ms"
+      },
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Student reopened issue. Reason: Repeated synthetic interruption remains observable after handling.",
+        "old_status": "resolved",
+        "new_status": "in_progress",
+        "timestamp": "T-356400000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-352800000ms"
+      },
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Student reopened issue. Reason: Repeated synthetic interruption remains observable after handling.",
+        "old_status": "resolved",
+        "new_status": "in_progress",
+        "timestamp": "T-349200000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-345600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": "Synthetic service restored and verified with a second check.",
+    "createdAt": "T-378000000ms",
+    "updatedAt": "T-345600000ms"
+  },
+  {
+    "alias": "I-REOPEN-WORD",
+    "title": "Synthetic complaint I-REOPEN-WORD",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "resolved",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-374400000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-370800000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic work started.",
+        "old_status": "under_review",
+        "new_status": "in_progress",
+        "timestamp": "T-367200000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-363600000ms"
+      },
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Student reopened issue. Reason: Repeated synthetic interruption remains observable after handling.",
+        "old_status": "resolved",
+        "new_status": "in_progress",
+        "timestamp": "T-360000000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-356400000ms"
+      },
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Student reopened issue. Reason: Repeated synthetic interruption remains observable after handling.",
+        "old_status": "resolved",
+        "new_status": "in_progress",
+        "timestamp": "T-352800000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-345600000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Administrative note: a maintenance ticket was reopened elsewhere.",
+        "old_status": "resolved",
+        "new_status": "resolved",
+        "timestamp": "T-343800000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": "Synthetic service restored and verified with a second check.",
+    "createdAt": "T-374400000ms",
+    "updatedAt": "T-343800000ms"
+  },
+  {
+    "alias": "I-F-BEFORE",
+    "title": "Synthetic complaint I-F-BEFORE",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "resolved",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-1220340000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-1216740000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic work started.",
+        "old_status": "under_review",
+        "new_status": "in_progress",
+        "timestamp": "T-1213140000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-1209540000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": "Synthetic service restored and verified with a second check.",
+    "createdAt": "T-1220340000ms",
+    "updatedAt": "T-1209540000ms"
+  },
+  {
+    "alias": "I-F-AFTER",
+    "title": "Synthetic complaint I-F-AFTER",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "resolved",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-1220460000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-1216860000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic work started.",
+        "old_status": "under_review",
+        "new_status": "in_progress",
+        "timestamp": "T-1213260000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-1209660000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": "Synthetic service restored and verified with a second check.",
+    "createdAt": "T-1220460000ms",
+    "updatedAt": "T-1209660000ms"
+  },
+  {
+    "alias": "I-F-EDITED-EXPIRED",
+    "title": "Synthetic complaint I-F-EDITED-EXPIRED",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "resolved",
+    "campus_id": "C-A",
+    "student_id": "S-A1",
+    "department_id": "A-CS",
+    "assigned_to_admin_id": "DA-A1",
+    "attachments": [],
+    "updates": [
+      {
+        "updated_by": "S-A1",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted",
+        "timestamp": "T-1306800000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic case self-assigned.",
+        "old_status": "submitted",
+        "new_status": "under_review",
+        "timestamp": "T-1303200000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic work started.",
+        "old_status": "under_review",
+        "new_status": "in_progress",
+        "timestamp": "T-1299600000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic service restored and verified with a second check.",
+        "old_status": "in_progress",
+        "new_status": "resolved",
+        "timestamp": "T-1296000000ms"
+      },
+      {
+        "updated_by": "DA-A1",
+        "updater_role": "department_admin",
+        "message": "Synthetic wording edit, handling outcome unchanged.",
+        "old_status": "resolved",
+        "new_status": "resolved",
+        "timestamp": "T-600000ms"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": "Synthetic service restored and verified with a second check.",
+    "createdAt": "T-1306800000ms",
+    "updatedAt": "T-600000ms"
+  }
+]

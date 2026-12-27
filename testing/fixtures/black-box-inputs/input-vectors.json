@@ -1,0 +1,1130 @@
+{
+  "notation": {
+    "base": "Use the valid base body plus one override unless a row specifies a combination. Resolve aliases against the eventual fixture manifest.",
+    "repeat": "An object with repeat and count specifies that exact repeated-character string, not an object to submit.",
+    "literalObjects": "Only repeat/count objects are expanded; objects listed under robustness are literal JSON.",
+    "credentials": "Runtime placeholders are resolved privately. Literal password boundary candidates are inputs only, never seed passwords.",
+    "missing": "Remove the named key entirely; do not replace it with null."
+  },
+  "equivalence_and_boundaries": {
+    "registration": {
+      "endpoint": "POST /auth/register",
+      "base": {
+        "student_id": "CCP-INPUT-UNIQUE",
+        "name": "Synthetic Intake Student",
+        "email": "test26f989999@namal.edu.pk",
+        "password": "@private:registration-password",
+        "campus_id": "C-A",
+        "department_id": "A-CS",
+        "semester": 6,
+        "contact_no": "00000009999"
+      },
+      "variants": [
+        {
+          "field": "email",
+          "value": "test26f989999@namal.edu.pk"
+        },
+        {
+          "field": "email",
+          "value": "test26f980001@namal.edu.pk"
+        },
+        {
+          "field": "email",
+          "value": "test26z989999@namal.edu.pk"
+        },
+        {
+          "field": "email",
+          "value": "test26f989999@example.invalid"
+        },
+        {
+          "field": "student_id",
+          "value": "CCP-INPUT-UNIQUE"
+        },
+        {
+          "field": "student_id",
+          "value": "CCP-SYN-001"
+        },
+        {
+          "field": "semester",
+          "value": 0
+        },
+        {
+          "field": "semester",
+          "value": 1
+        },
+        {
+          "field": "semester",
+          "value": 2
+        },
+        {
+          "field": "semester",
+          "value": 6
+        },
+        {
+          "field": "semester",
+          "value": 11
+        },
+        {
+          "field": "semester",
+          "value": 12
+        },
+        {
+          "field": "semester",
+          "value": 13
+        },
+        {
+          "field": "semester",
+          "value": 1.5
+        },
+        {
+          "field": "password",
+          "value": { "repeat": "x", "count": 7 }
+        },
+        {
+          "field": "password",
+          "value": { "repeat": "x", "count": 8 }
+        },
+        {
+          "field": "password",
+          "value": { "repeat": "x", "count": 9 }
+        }
+      ]
+    },
+    "complaint": {
+      "endpoint": "POST /issues",
+      "base": {
+        "title": "Synthetic Wi-Fi interruption",
+        "description": "Synthetic service interruption in a controlled local environment.",
+        "primary_category": "internet",
+        "subcategory": "wifi",
+        "priority": "medium",
+        "department_id": "A-CS",
+        "is_anonymous": false
+      },
+      "variants": [
+        {
+          "field": "title",
+          "value": {
+            "repeat": "x",
+            "count": 4
+          }
+        },
+        {
+          "field": "title",
+          "value": {
+            "repeat": "x",
+            "count": 5
+          }
+        },
+        {
+          "field": "title",
+          "value": {
+            "repeat": "x",
+            "count": 6
+          }
+        },
+        {
+          "field": "title",
+          "value": {
+            "repeat": "x",
+            "count": 78
+          }
+        },
+        {
+          "field": "title",
+          "value": {
+            "repeat": "x",
+            "count": 149
+          }
+        },
+        {
+          "field": "title",
+          "value": {
+            "repeat": "x",
+            "count": 150
+          }
+        },
+        {
+          "field": "title",
+          "value": {
+            "repeat": "x",
+            "count": 151
+          }
+        },
+        {
+          "field": "title",
+          "value": "     "
+        },
+        {
+          "field": "title",
+          "value": " abcd "
+        },
+        {
+          "field": "description",
+          "value": {
+            "repeat": "x",
+            "count": 19
+          }
+        },
+        {
+          "field": "description",
+          "value": {
+            "repeat": "x",
+            "count": 20
+          }
+        },
+        {
+          "field": "description",
+          "value": {
+            "repeat": "x",
+            "count": 21
+          }
+        },
+        {
+          "field": "description",
+          "value": "                    "
+        },
+        {
+          "field": "primary_category",
+          "value": "internet"
+        },
+        {
+          "field": "primary_category",
+          "value": "unknown_category"
+        },
+        {
+          "field": "subcategory",
+          "value": "wifi"
+        },
+        {
+          "field": "subcategory",
+          "value": "ac"
+        },
+        {
+          "field": "subcategory",
+          "value": "unknown_subcategory"
+        },
+        {
+          "field": "priority",
+          "value": "low"
+        },
+        {
+          "field": "priority",
+          "value": "medium"
+        },
+        {
+          "field": "priority",
+          "value": "high"
+        },
+        {
+          "field": "priority",
+          "value": "urgent"
+        },
+        {
+          "field": "priority",
+          "value": "critical"
+        },
+        {
+          "field": "department_id",
+          "value": "A-CS"
+        },
+        {
+          "field": "department_id",
+          "value": "A-SVC"
+        },
+        {
+          "field": "department_id",
+          "value": "B-CS"
+        },
+        {
+          "field": "department_id",
+          "value": "ffffffffffffffffffffffff"
+        },
+        {
+          "field": "department_id",
+          "value": "bad-id"
+        }
+      ]
+    },
+    "resolution": {
+      "endpoint": "PATCH /issues/:issue_id/status",
+      "target": "I-PROGRESS",
+      "base": {
+        "new_status": "resolved",
+        "resolution_summary": {
+          "repeat": "x",
+          "count": 30
+        }
+      },
+      "variants": [
+        {
+          "field": "resolution_summary",
+          "value": {
+            "repeat": "x",
+            "count": 29
+          }
+        },
+        {
+          "field": "resolution_summary",
+          "value": {
+            "repeat": "x",
+            "count": 30
+          }
+        },
+        {
+          "field": "resolution_summary",
+          "value": {
+            "repeat": "x",
+            "count": 31
+          }
+        },
+        {
+          "field": "resolution_summary",
+          "value": " xxxxxxxxxxxxxxxxxxxxxxxxxxxxx "
+        }
+      ]
+    },
+    "rejection": {
+      "endpoint": "PATCH /issues/:issue_id/status",
+      "target": "I-REVIEW",
+      "base": {
+        "new_status": "rejected",
+        "message": {
+          "repeat": "x",
+          "count": 20
+        }
+      },
+      "variants": [
+        {
+          "field": "message",
+          "value": {
+            "repeat": "x",
+            "count": 19
+          }
+        },
+        {
+          "field": "message",
+          "value": {
+            "repeat": "x",
+            "count": 20
+          }
+        },
+        {
+          "field": "message",
+          "value": {
+            "repeat": "x",
+            "count": 21
+          }
+        },
+        {
+          "field": "message",
+          "value": {
+            "repeat": "x",
+            "count": 1000
+          }
+        },
+        {
+          "field": "message",
+          "value": {
+            "repeat": "x",
+            "count": 1001
+          }
+        },
+        {
+          "field": "message",
+          "value": " xxxxxxxxxxxxxxxxxxx "
+        }
+      ]
+    },
+    "reopen": {
+      "endpoint": "PATCH /issues/:issue_id/reopen",
+      "target": "I-REOPEN-0",
+      "base": {
+        "reason": {
+          "repeat": "x",
+          "count": 20
+        }
+      },
+      "variants": [
+        {
+          "field": "reason",
+          "value": {
+            "repeat": "x",
+            "count": 19
+          }
+        },
+        {
+          "field": "reason",
+          "value": {
+            "repeat": "x",
+            "count": 20
+          }
+        },
+        {
+          "field": "reason",
+          "value": {
+            "repeat": "x",
+            "count": 21
+          }
+        },
+        {
+          "field": "reason",
+          "value": " xxxxxxxxxxxxxxxxxxx "
+        }
+      ]
+    },
+    "admin_edit": {
+      "endpoint": "PATCH /issues/:issue_id/admin-edit",
+      "target": "I-ADMIN-EDIT",
+      "base": {
+        "title": "Synthetic title update",
+        "edit_reason": {
+          "repeat": "x",
+          "count": 15
+        }
+      },
+      "variants": [
+        {
+          "field": "edit_reason",
+          "value": {
+            "repeat": "x",
+            "count": 14
+          }
+        },
+        {
+          "field": "edit_reason",
+          "value": {
+            "repeat": "x",
+            "count": 15
+          }
+        },
+        {
+          "field": "edit_reason",
+          "value": {
+            "repeat": "x",
+            "count": 16
+          }
+        }
+      ]
+    },
+    "super_delete": {
+      "endpoint": "DELETE /issues/:issue_id/super-delete",
+      "targets": [
+        "I-DEL-RES",
+        "I-DEL-CLOSED",
+        "I-DEL-INELIGIBLE"
+      ],
+      "base": {
+        "delete_reason": {
+          "repeat": "x",
+          "count": 20
+        }
+      },
+      "variants": [
+        {
+          "field": "delete_reason",
+          "value": {
+            "repeat": "x",
+            "count": 19
+          }
+        },
+        {
+          "field": "delete_reason",
+          "value": {
+            "repeat": "x",
+            "count": 20
+          }
+        },
+        {
+          "field": "delete_reason",
+          "value": {
+            "repeat": "x",
+            "count": 21
+          }
+        }
+      ]
+    },
+    "feedback": {
+      "endpoint": "POST /feedback/issue/:issue_id",
+      "target": "I-F-RES",
+      "base": {
+        "rating": 4,
+        "was_actually_resolved": true,
+        "comment": "Synthetic feedback for local review.",
+        "flag_for_review": false
+      },
+      "variants": [
+        {
+          "field": "rating",
+          "value": 0
+        },
+        {
+          "field": "rating",
+          "value": 1
+        },
+        {
+          "field": "rating",
+          "value": 2
+        },
+        {
+          "field": "rating",
+          "value": 3
+        },
+        {
+          "field": "rating",
+          "value": 4
+        },
+        {
+          "field": "rating",
+          "value": 5
+        },
+        {
+          "field": "rating",
+          "value": 6
+        },
+        {
+          "field": "rating",
+          "value": 2.5
+        },
+        {
+          "field": "rating",
+          "value": null
+        },
+        {
+          "field": "rating",
+          "value": "5"
+        },
+        {
+          "field": "comment",
+          "value": {
+            "repeat": "x",
+            "count": 1999
+          }
+        },
+        {
+          "field": "comment",
+          "value": {
+            "repeat": "x",
+            "count": 2000
+          }
+        },
+        {
+          "field": "comment",
+          "value": {
+            "repeat": "x",
+            "count": 2001
+          }
+        }
+      ]
+    },
+    "feedback_review": {
+      "endpoint": "PATCH /feedback/:feedback_id/review",
+      "target": "F-ESC-OPEN",
+      "base": {
+        "super_admin_notes": {
+          "repeat": "x",
+          "count": 20
+        }
+      },
+      "variants": [
+        {
+          "field": "super_admin_notes",
+          "value": {
+            "repeat": "x",
+            "count": 19
+          }
+        },
+        {
+          "field": "super_admin_notes",
+          "value": {
+            "repeat": "x",
+            "count": 20
+          }
+        },
+        {
+          "field": "super_admin_notes",
+          "value": {
+            "repeat": "x",
+            "count": 21
+          }
+        }
+      ]
+    },
+    "reset_password": {
+      "endpoint": "PATCH /auth/reset-password/:token",
+      "base": {
+        "new_password": "@private:new-password"
+      },
+      "variants": [
+        {
+          "field": "new_password",
+          "value": {
+            "repeat": "q",
+            "count": 7
+          }
+        },
+        {
+          "field": "new_password",
+          "value": {
+            "repeat": "q",
+            "count": 8
+          }
+        },
+        {
+          "field": "new_password",
+          "value": {
+            "repeat": "q",
+            "count": 9
+          }
+        }
+      ],
+      "expiry_offsets_from_reference_ms": [
+        -1,
+        1
+      ],
+      "expiry_equal_offset_ms": 0
+    },
+    "admin_create": {
+      "endpoint": "POST /admins",
+      "base": {
+        "name": "Synthetic New Admin",
+        "email": "fresh-admin@dsims.invalid",
+        "password": "@private:new-admin-password",
+        "role": "department_admin",
+        "campus_id": "C-A",
+        "department_id": "A-CS"
+      },
+      "variants": [
+        {
+          "field": "password",
+          "value": {
+            "repeat": "q",
+            "count": 7
+          }
+        },
+        {
+          "field": "password",
+          "value": {
+            "repeat": "q",
+            "count": 8
+          }
+        },
+        {
+          "field": "password",
+          "value": {
+            "repeat": "q",
+            "count": 9
+          }
+        },
+        {
+          "field": "role",
+          "value": "department_admin"
+        },
+        {
+          "field": "role",
+          "value": "management"
+        },
+        {
+          "field": "role",
+          "value": "super_admin"
+        },
+        {
+          "field": "role",
+          "value": "observer"
+        },
+        {
+          "field": "campus_id",
+          "value": "C-A"
+        },
+        {
+          "field": "campus_id",
+          "value": "C-B"
+        },
+        {
+          "field": "campus_id",
+          "value": "ffffffffffffffffffffffff"
+        },
+        {
+          "field": "department_id",
+          "value": "A-CS"
+        },
+        {
+          "field": "department_id",
+          "value": "B-CS"
+        },
+        {
+          "field": "department_id",
+          "value": "ffffffffffffffffffffffff"
+        },
+        {
+          "field": "email",
+          "value": "fresh-admin@dsims.invalid"
+        },
+        {
+          "field": "email",
+          "value": "da-a1@dsims.invalid"
+        }
+      ]
+    }
+  },
+  "robustness": [
+    {
+      "use": "registration",
+      "omit": [
+        "email",
+        "semester",
+        "student_id",
+        "department_id"
+      ],
+      "literal_values": {
+        "semester": [
+          "6",
+          null,
+          true,
+          {}
+        ],
+        "email": [
+          null,
+          6,
+          []
+        ]
+      }
+    },
+    {
+      "use": "complaint",
+      "omit": [
+        "title",
+        "description",
+        "department_id",
+        "primary_category",
+        "subcategory",
+        "priority"
+      ],
+      "literal_values": {
+        "title": [
+          null,
+          7,
+          []
+        ],
+        "description": [
+          null,
+          {},
+          false
+        ],
+        "is_anonymous": [
+          "true",
+          null
+        ]
+      }
+    },
+    {
+      "use": "resolution",
+      "omit": [
+        "new_status",
+        "resolution_summary"
+      ],
+      "literal_values": {
+        "new_status": [
+          "unrecognized",
+          5,
+          []
+        ],
+        "resolution_summary": [
+          null,
+          30,
+          {}
+        ]
+      }
+    },
+    {
+      "use": "rejection",
+      "omit": [
+        "message"
+      ],
+      "literal_values": {
+        "message": [
+          null,
+          20,
+          {}
+        ]
+      }
+    },
+    {
+      "use": "reopen",
+      "omit": [
+        "reason"
+      ],
+      "literal_values": {
+        "reason": [
+          null,
+          20,
+          []
+        ]
+      }
+    },
+    {
+      "use": "feedback",
+      "omit": [
+        "rating",
+        "was_actually_resolved",
+        "comment"
+      ],
+      "literal_values": {
+        "rating": [
+          "5",
+          true,
+          {}
+        ],
+        "was_actually_resolved": [
+          null,
+          "true",
+          1
+        ],
+        "flag_for_review": [
+          "true",
+          1,
+          {}
+        ],
+        "comment": [
+          1,
+          false,
+          []
+        ]
+      }
+    },
+    {
+      "use": "admin_create",
+      "omit": [
+        "name",
+        "email",
+        "password",
+        "role",
+        "campus_id",
+        "department_id"
+      ],
+      "literal_values": {
+        "password": [
+          null,
+          12345678,
+          []
+        ]
+      }
+    },
+    {
+      "use": "reset_password",
+      "omit": [
+        "new_password"
+      ],
+      "literal_values": {
+        "new_password": [
+          null,
+          12345678,
+          []
+        ]
+      }
+    }
+  ],
+  "worst_case": {
+    "method": "Cartesian product of the literal choices for each named field, with other fields from that request base.",
+    "complaint_valid_corners": {
+      "title": [
+        {
+          "repeat": "x",
+          "count": 5
+        },
+        {
+          "repeat": "x",
+          "count": 150
+        }
+      ],
+      "description": [
+        {
+          "repeat": "x",
+          "count": 20
+        },
+        {
+          "repeat": "x",
+          "count": 21
+        }
+      ],
+      "priority": [
+        "low",
+        "urgent"
+      ]
+    },
+    "registration_valid_corners": {
+      "semester": [
+        1,
+        12
+      ],
+      "campus_department_pair": [
+        [
+          "C-A",
+          "A-CS"
+        ],
+        [
+          "C-B",
+          "B-CS"
+        ]
+      ]
+    },
+    "feedback_valid_corners": {
+      "rating": [
+        1,
+        5
+      ],
+      "was_actually_resolved": [
+        true,
+        false
+      ],
+      "comment": [
+        {
+          "repeat": "x",
+          "count": 1
+        },
+        {
+          "repeat": "x",
+          "count": 2000
+        }
+      ]
+    }
+  },
+  "decision_tables": {
+    "reopen": [
+      {
+        "actor": "S-A1",
+        "target": "I-REOPEN-0",
+        "reason": {
+          "repeat": "x",
+          "count": 20
+        },
+        "expect": "Accept"
+      },
+      {
+        "actor": "S-A2",
+        "target": "I-REOPEN-0",
+        "reason": {
+          "repeat": "x",
+          "count": 20
+        },
+        "expect": "Deny"
+      },
+      {
+        "actor": "S-A1",
+        "target": "I-REOPEN-2",
+        "reason": {
+          "repeat": "x",
+          "count": 20
+        },
+        "expect": "Accept third"
+      },
+      {
+        "actor": "S-A1",
+        "target": "I-REOPEN-3",
+        "reason": {
+          "repeat": "x",
+          "count": 20
+        },
+        "expect": "Deny fourth"
+      },
+      {
+        "actor": "S-A1",
+        "target": "I-REOPEN-WORD",
+        "reason": {
+          "repeat": "x",
+          "count": 20
+        },
+        "expect": "Accept third actual reopen"
+      },
+      {
+        "actor": "S-A1",
+        "target": "I-CLOSED",
+        "reason": {
+          "repeat": "x",
+          "count": 20
+        },
+        "expect": "Deny"
+      },
+      {
+        "actor": "S-A1",
+        "target": "I-REOPEN-0",
+        "reason": {
+          "repeat": "x",
+          "count": 19
+        },
+        "expect": "Deny"
+      }
+    ],
+    "feedback_escalation": [
+      {
+        "target": "I-F-RES",
+        "rating": 4,
+        "flag_for_review": false,
+        "was_actually_resolved": true,
+        "escalation_expected": false
+      },
+      {
+        "target": "I-F-RES",
+        "rating": 2,
+        "flag_for_review": false,
+        "was_actually_resolved": true,
+        "escalation_expected": true
+      },
+      {
+        "target": "I-F-RES",
+        "rating": 4,
+        "flag_for_review": true,
+        "was_actually_resolved": true,
+        "comment": {
+          "repeat": "x",
+          "count": 30
+        },
+        "escalation_expected": true
+      },
+      {
+        "target": "I-F-RES",
+        "rating": 4,
+        "flag_for_review": false,
+        "was_actually_resolved": false,
+        "escalation_expected": true
+      },
+      {
+        "target": "I-F-REJ",
+        "rating": 4,
+        "flag_for_review": false,
+        "was_actually_resolved": false,
+        "escalation_expected": false
+      }
+    ],
+    "authorization": [
+      [
+        "S-A1",
+        "I-SUB",
+        "read own complaint",
+        "Allow"
+      ],
+      [
+        "S-A2",
+        "I-SUB",
+        "read foreign same-department complaint",
+        "Deny"
+      ],
+      [
+        "DA-A1",
+        "I-SUB",
+        "read same department complaint",
+        "Allow"
+      ],
+      [
+        "DA-A3",
+        "I-SUB",
+        "read foreign department complaint",
+        "Deny"
+      ],
+      [
+        "DA-B1",
+        "I-SUB",
+        "read cross-campus complaint",
+        "Deny"
+      ],
+      [
+        "M-A",
+        "C-A",
+        "campus reports",
+        "Allow scoped counts"
+      ],
+      [
+        "M-A",
+        "C-B",
+        "campus reports",
+        "No cross-campus data"
+      ],
+      [
+        "SA-1",
+        "C-B",
+        "campus reports",
+        "Allow"
+      ],
+      [
+        "S-A1",
+        "N-A2-1",
+        "mark foreign notification read",
+        "Deny"
+      ]
+    ]
+  },
+  "state_transitions": [
+    [
+      "I-SUB",
+      "DA-A1",
+      "self-assign",
+      "under_review"
+    ],
+    [
+      "I-SUB",
+      "DA-A1",
+      "status:under_review",
+      "Deny direct transition"
+    ],
+    [
+      "I-SUB",
+      "DA-A1",
+      "status:rejected",
+      "rejected"
+    ],
+    [
+      "I-REVIEW",
+      "DA-A1",
+      "status:in_progress",
+      "in_progress"
+    ],
+    [
+      "I-REVIEW",
+      "DA-A1",
+      "status:rejected",
+      "rejected"
+    ],
+    [
+      "I-PROGRESS",
+      "DA-A1",
+      "status:resolved",
+      "resolved"
+    ],
+    [
+      "I-PROGRESS",
+      "DA-A1",
+      "status:rejected",
+      "rejected"
+    ],
+    [
+      "I-RES",
+      "DA-A1",
+      "status:closed",
+      "closed"
+    ],
+    [
+      "I-RES",
+      "DA-A1",
+      "status:in_progress",
+      "Deny admin reopen"
+    ],
+    [
+      "I-REOPEN-0",
+      "S-A1",
+      "reopen",
+      "in_progress"
+    ],
+    [
+      "I-CLOSED",
+      "DA-A1",
+      "status:in_progress",
+      "Deny"
+    ],
+    [
+      "I-REJ",
+      "DA-A1",
+      "status:in_progress",
+      "Deny"
+    ]
+  ]
+}

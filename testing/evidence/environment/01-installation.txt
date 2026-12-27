@@ -1,0 +1,7 @@
+backend: installed/available — backend-npm-ci
+frontend: installed/available — frontend-npm-ci
+javascript: installed/available — javascript-tools
+python: installed/available — python-tools
+jmeter: installed/available — Apache JMeter 5.6.3 archive
+java: HTTP Error 403: Forbidden
+browser: installed/available — ChromeDriver 159.0.8154.112 for Chrome 159.0.8154.113

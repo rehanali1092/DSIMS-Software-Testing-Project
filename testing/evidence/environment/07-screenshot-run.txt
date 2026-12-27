@@ -1,0 +1,30 @@
+Run time: 2026-12-26T19:36:58+05:00
+OS: Windows-10-10.0.19045-SP0 (AMD64)
+CPU: Intel(R) Core(TM) i5-6300U CPU @ 2.40GHz, 4 logical processors
+RAM: 7.86 GiB total, 0.59 GiB available
+Workspace drive: 64.43 GiB free
+Git: git version 2.53.0.windows.2
+Python: 3.14.4
+MongoDB: db version v8.2.6
+mongosh: 2.8.3
+ENV-01 | Pass | Application and workflows match 5a7bed38b15f005bcc971c1848d5f8ddbd7f8448; checkout 22bb9da6d4b90c398989d33385b854019c8e219e
+ENV-02 | Pass | Node v24.15.0; npm 11.12.1
+ENV-03 | Pass | npm ls --depth=0 --offline succeeded; mongoose 9.5.0 matches lockfile
+ENV-04 | Pass | npm ls --depth=0 --offline succeeded; vite 8.0.13 matches lockfile
+ENV-12 | Pass | Requests 2.32.5
+ENV-14 | Pass | jest package 30.2.0; CLI reports 30.1.3
+ENV-15 | Pass | c8 package 10.1.3; CLI reports 10.1.3
+ENV-16 | Pass | openjdk version "17.0.21.1" 2026-11-17 LTS; Apache JMeter 5.6.3 version command succeeded
+ENV-05 | Pass | Dedicated mongod PID 6908 started on 127.0.0.1:27018
+ENV-06 | Pass | 127.0.0.1:27018, private dbPath, writable single-node replica set dsims-csc422-local
+ENV-07 | Pass | dsims_csc422_test ping, synthetic transaction commit and read-back succeeded
+ENV-08 | Pass | Local backend root returned HTTP 200 and logged dsims_csc422_test
+ENV-17 | Pass | Loopback app listeners, process-local JWT, MongoDB target and VITE_API_URL verified
+ENV-11 | Pass | Local preflight HTTP 204; allowed origin http://localhost:5173
+ENV-13 | Pass | Selenium 4.39.0; Chrome 159.0.8154.113; ChromeDriver 159.0.8154.112
+ENV-09 | Pass | Local Chrome rendered the React registration form
+ENV-10 | Pass | React registration made a local GET /campuses and Chrome recorded HTTP 200
+Screenshot captured from live local Chrome: phase-1-frontend-registration.png
+Screenshot captured from live local Chrome: phase-1-backend-health.png
+ENV-18 | Pass | All readiness traffic and writes targeted loopback test services; no Azure access or deployment action
+Readiness processes started by this command were stopped.

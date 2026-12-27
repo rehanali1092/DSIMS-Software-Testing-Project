@@ -1,0 +1,38 @@
+[
+  {
+    "alias": "A-CS",
+    "name": "Synthetic A Computing",
+    "type": "academic",
+    "email": "a-cs@dsims.invalid",
+    "office_location": "Fixture room A-CS",
+    "campus_id": "C-A",
+    "created_at": "T-7344000000ms"
+  },
+  {
+    "alias": "A-SVC",
+    "name": "Synthetic A Services",
+    "type": "support",
+    "email": "a-svc@dsims.invalid",
+    "office_location": "Fixture room A-SVC",
+    "campus_id": "C-A",
+    "created_at": "T-7344000000ms"
+  },
+  {
+    "alias": "B-CS",
+    "name": "Synthetic B Computing",
+    "type": "academic",
+    "email": "b-cs@dsims.invalid",
+    "office_location": "Fixture room B-CS",
+    "campus_id": "C-B",
+    "created_at": "T-7344000000ms"
+  },
+  {
+    "alias": "B-SVC",
+    "name": "Synthetic B Services",
+    "type": "administrative",
+    "email": "b-svc@dsims.invalid",
+    "office_location": "Fixture room B-SVC",
+    "campus_id": "C-B",
+    "created_at": "T-7344000000ms"
+  }
+]
