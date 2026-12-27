@@ -1,0 +1,21 @@
+DSIMS · live Jira change history
+Retrieved 2026-12-27T20:16:31.022Z
+Rendered from Jira connector records for the indicated issue keys.
+
+DTD-1
+2026-12-27T23:13:04.787+0500  Muhammad Yasir  issuetype: Task → Bug
+2026-12-28T00:23:39.205+0500  Rehan Ali  status: To Do → In Progress
+2026-12-28T00:35:30.217+0500  Rehan Ali  status: In Progress → retest
+2026-12-28T00:39:20.355+0500  Rehan Ali  status: retest → Ready for Review
+
+DTD-24
+2026-12-27T23:31:52.716+0500  Muhammad Yasir  status: To Do → In Progress
+2026-12-28T00:16:06.026+0500  Muhammad Yasir  status: In Progress → retest
+2026-12-28T00:17:05.975+0500  Muhammad Yasir  status: retest → Ready for Review
+2026-12-28T00:45:34.885+0500  Rehan Ali  status: Ready for Review → Done
+
+DTD-14
+2026-12-28T00:35:56.220+0500  Rehan Ali  status: To Do → In Progress
+2026-12-28T00:36:00.993+0500  Rehan Ali  status: In Progress → retest
+2026-12-28T00:36:02.579+0500  Rehan Ali  status: retest → Ready for Review
+2026-12-28T00:43:54.941+0500  Muhammad Yasir  status: Ready for Review → Done

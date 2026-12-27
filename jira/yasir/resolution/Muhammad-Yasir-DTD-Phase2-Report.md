@@ -2,6 +2,10 @@
 
 Rehan Ali reported all 21 work items. Muhammad Yasir is the Jira assignee. Fixes and document corrections were committed locally on `fix/rehan-phase2-defects` at `618f14ce6c537047102dc2d9219a8447df57340e`. The Jira statuses are In Progress pending independent review and a suitable workflow status.
 
+## Stage screenshots
+
+[Stage-by-stage screenshot index](../Screenshot-Evidence-Index.md) includes the published fix, Jira resolution comments, a fresh 35-pass retest, the review handoff and the closure view. Older notes in this report describe the status at the time of the original handoff.
+
 ## Evidence
 
 - [Verified Jira comments and statuses](Muhammad-Yasir-DTD-Phase2-Jira-Verification.json) records all 21 comments and issue URLs after Jira read-back.

@@ -43,17 +43,6 @@ The pre-create JQL returned zero visible work items. The post-create report chec
 
 On 2026-12-27T18:13:52.098Z, a fresh Jira search returned 21 issues. Nine existing issues were converted to Bug and twelve remained Task. Zero operations failed or stayed blocked. The Bug and Task types use the same To Do status. The comparison checked original issue IDs and keys, reporter, assignee, status, summary, description, priority, labels, creation time, attachments and comments. The nine changes affected only issue type. [Verified Jira list](https://namal-testing-team26.atlassian.net/issues?jql=project%20%3D%20DTD%20AND%20key%20in%20(DTD-1%2CDTD-2%2CDTD-3%2CDTD-4%2CDTD-5%2CDTD-6%2CDTD-7%2CDTD-8%2CDTD-9%2CDTD-10%2CDTD-11%2CDTD-12%2CDTD-13%2CDTD-14%2CDTD-15%2CDTD-16%2CDTD-17%2CDTD-18%2CDTD-19%2CDTD-20%2CDTD-21)%20ORDER%20BY%20key%20ASC).
 
-## Live UI evidence still needed
+## Screenshot evidence
 
-The correction screenshot is pending. The desktop capture opened a different active tab and was excluded. Use the verified Jira list above to capture the corrected Bug and Task classifications.
-
-The desktop capture returned the editor window. It was excluded from the reporting evidence. Capture the following from the signed-in Jira browser for the academic report.
-
-| Filename | Jira view |
-|---|---|
-| Muhammad-Yasir-DTD-Project-Overview.png | [Project summary](https://namal-testing-team26.atlassian.net/jira/core/projects/DTD/summary) |
-| Muhammad-Yasir-DTD-All-Issues.png | [Project list](https://namal-testing-team26.atlassian.net/jira/core/projects/DTD/list/) |
-| Muhammad-Yasir-DTD-Board.png | [Project board](https://namal-testing-team26.atlassian.net/jira/core/projects/DTD/board/) |
-| Muhammad-Yasir-INC-002-Black-Box.png | [DTD-1](https://namal-testing-team26.atlassian.net/browse/DTD-1), including reporter, assignee, priority and evidence |
-| Muhammad-Yasir-INC-023-Static.png | [DTD-11](https://namal-testing-team26.atlassian.net/browse/DTD-11), including static classification, severity and evidence |
-| Muhammad-Yasir-DTD-Individual-Contribution.png | Jira search using `project = DTD AND labels = CSC422 AND reporter = currentUser() ORDER BY key ASC` |
+[Stage-by-stage screenshot index](../Screenshot-Evidence-Index.md) links the live reporting captures, archived workflow boards and resolution evidence. The current captures and original Jira history are identified separately from the missed creation-time screenshots.
