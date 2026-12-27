@@ -1,0 +1,32 @@
+{
+  "check_id": "QP-NFR03",
+  "status": "Pass",
+  "reason": "",
+  "captured_at_utc": "2026-12-27T11:25:46.771787+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_profile": "performance",
+  "fixture_reference": "2026-12-27T11:22:34.353Z",
+  "fixture_run_id": "ca66c3cc-5480-462d-aeb9-47af021d6e6e",
+  "verified_counts": {
+    "campus": 2,
+    "departments": 4,
+    "students": 15,
+    "admins": 11,
+    "issues": 1000,
+    "feedbacks": 0,
+    "notifications": 0
+  },
+  "endpoint": "GET /issues/my?page=1&limit=20",
+  "concurrent_sessions": 20,
+  "completed_requests": 20,
+  "http_or_transport_errors": 0,
+  "scope_or_body_mismatches": 0,
+  "max_duration_ms": 377.6,
+  "runtime": {
+    "platform": "Windows-10-10.0.19045-SP0",
+    "python": "3.14.4",
+    "logical_processors": 4
+  },
+  "raw_measurements": "C:\\Users\\rehan\\OneDrive\\Desktop\\Software Testing\\Project\\DSIMS-distributed-student-issue-management\\testing\\non-functional\\results\\nfr-20261227-162542\\measurements.csv"
+}

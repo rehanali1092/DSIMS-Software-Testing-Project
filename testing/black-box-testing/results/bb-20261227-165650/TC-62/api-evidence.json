@@ -1,0 +1,102 @@
+{
+  "case_id": "TC-62",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "2. Boundary Value Analysis",
+  "function": "createIssue()",
+  "requirements": "FR-I02",
+  "captured_at_utc": "2026-12-27T11:57:02.970133+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "0208107d-46ff-4486-9860-e6bed89591c9",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "POST",
+  "path": "/issues",
+  "request_body": {
+    "title": "xxxxx",
+    "description": "Synthetic service interruption in a controlled local environment.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "department_id": "a5d501020000000000000001",
+    "is_anonymous": false
+  },
+  "query": {},
+  "expected": "Accept; save exactly one Submitted complaint.",
+  "http_status": 201,
+  "actual_response": {
+    "message": "Issue created successfully",
+    "issue": {
+      "title": "xxxxx",
+      "description": "Synthetic service interruption in a controlled local environment.",
+      "primary_category": "internet",
+      "subcategory": "wifi",
+      "priority": "medium",
+      "status": "submitted",
+      "campus_id": "a5d501010000000000000001",
+      "student_id": "a5d501030000000000000001",
+      "department_id": "a5d501020000000000000001",
+      "assigned_to_admin_id": null,
+      "updates": [
+        {
+          "updated_by": "a5d501030000000000000001",
+          "updater_role": "student",
+          "message": "Issue submitted",
+          "old_status": null,
+          "new_status": "submitted",
+          "timestamp": "2026-12-27T11:57:01.342Z"
+        }
+      ],
+      "is_anonymous": false,
+      "resolution_summary": null,
+      "_id": "6b30fd0d74f6746bca8381e3",
+      "attachments": [],
+      "createdAt": "2026-12-27T11:57:01.344Z",
+      "updatedAt": "2026-12-27T11:57:01.344Z",
+      "__v": 0
+    }
+  },
+  "http_precheck": "HTTP precheck matched; needs full oracle review",
+  "state_observation": {
+    "issues_before": 35,
+    "issues_after": 36,
+    "notifications_before": 8,
+    "notifications_after": 9,
+    "created_issue_ids": [
+      "6b30fd0d74f6746bca8381e3"
+    ],
+    "created_notification_ids": [
+      "6b30fd0d74f6746bca8381e4"
+    ],
+    "existing_records_changed": false,
+    "created_issue": {
+      "_id": "6b30fd0d74f6746bca8381e3",
+      "title": "xxxxx",
+      "description": "Synthetic service interruption in a controlled local environment.",
+      "primary_category": "internet",
+      "subcategory": "wifi",
+      "priority": "medium",
+      "status": "submitted",
+      "campus_id": "a5d501010000000000000001",
+      "student_id": "a5d501030000000000000001",
+      "department_id": "a5d501020000000000000001",
+      "assigned_to_admin_id": null,
+      "updates": [
+        {
+          "updated_by": "a5d501030000000000000001",
+          "updater_role": "student",
+          "message": "Issue submitted",
+          "old_status": null,
+          "new_status": "submitted",
+          "timestamp": "2026-12-27T11:57:01.342Z"
+        }
+      ],
+      "is_anonymous": false,
+      "resolution_summary": null,
+      "updatedAt": "2026-12-27T11:57:01.344Z"
+    },
+    "cleanup_allowlist": "C:\\Users\\rehan\\OneDrive\\Desktop\\Software Testing\\Project\\DSIMS-distributed-student-issue-management\\testing\\.local\\fixtures\\cleanup-bb-20261227-165650-TC-62.json"
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

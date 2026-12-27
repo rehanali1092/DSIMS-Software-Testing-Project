@@ -1,0 +1,81 @@
+{
+  "case_id": "TC-174",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "6. State Transition Testing",
+  "function": "updateIssueStatus()",
+  "requirements": "FR-L02, FR-L03, FR-L07, DR-03",
+  "captured_at_utc": "2026-12-27T11:11:29.419447+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "0c926cfa-8bf3-4ddf-b0a4-0249006c7ff0",
+  "profile": "core",
+  "reference": "2026-12-27T10:38:27.052Z",
+  "method": "PATCH",
+  "path": "/issues/a5d501050000000000000001/status",
+  "request_body": {
+    "new_status": "under_review"
+  },
+  "query": {},
+  "expected": "Reject direct status change; self-assignment is the designated route.",
+  "http_status": 200,
+  "actual_response": {
+    "message": "Issue status updated successfully",
+    "issue": {
+      "_id": "a5d501050000000000000001",
+      "title": "Synthetic complaint I-SUB",
+      "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+      "primary_category": "internet",
+      "subcategory": "wifi",
+      "priority": "medium",
+      "status": "under_review",
+      "campus_id": "a5d501010000000000000001",
+      "student_id": "a5d501030000000000000001",
+      "department_id": "a5d501020000000000000001",
+      "assigned_to_admin_id": null,
+      "attachments": [],
+      "updates": [
+        {
+          "timestamp": "2026-12-23T10:38:27.052Z",
+          "updated_by": "a5d501030000000000000001",
+          "updater_role": "student",
+          "message": "Synthetic complaint submitted.",
+          "old_status": null,
+          "new_status": "submitted"
+        },
+        {
+          "updated_by": "a5d501040000000000000001",
+          "updater_role": "department_admin",
+          "message": "Status changed from submitted to under_review",
+          "old_status": "submitted",
+          "new_status": "under_review",
+          "timestamp": "2026-12-27T11:11:27.369Z"
+        }
+      ],
+      "is_anonymous": false,
+      "resolution_summary": null,
+      "createdAt": "2026-12-23T10:38:27.052Z",
+      "updatedAt": "2026-12-27T11:11:27.375Z",
+      "__v": 1
+    }
+  },
+  "http_precheck": "Mismatch",
+  "state_observation": {
+    "issue_id": "a5d501050000000000000001",
+    "status_before": "submitted",
+    "status_after": "under_review",
+    "history_events_before": 1,
+    "history_events_after": 2,
+    "issues_before": 35,
+    "issues_after": 35,
+    "notifications_before": 8,
+    "notifications_after": 9,
+    "created_issue_ids": [],
+    "created_notification_ids": [
+      "6b30f25f97ba359cd29f81d6"
+    ],
+    "existing_records_changed": true,
+    "cleanup_allowlist": "C:\\Users\\rehan\\OneDrive\\Desktop\\Software Testing\\Project\\DSIMS-distributed-student-issue-management\\testing\\.local\\fixtures\\cleanup-bb-20261227-161123-TC-174.json"
+  },
+  "status": "Fail",
+  "failure_or_block_reason": "Expected denied transition with unchanged issue/history/notifications; observed HTTP 200, status submitted -> under_review, history 1 -> 2, 1 new notifications"
+}

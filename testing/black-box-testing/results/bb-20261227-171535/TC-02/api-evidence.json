@@ -1,0 +1,42 @@
+{
+  "case_id": "TC-02",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "1. Equivalence Partitioning",
+  "function": "registerStudent()",
+  "requirements": "FR-A06, FR-A08, DR-04",
+  "captured_at_utc": "2026-12-27T12:16:36.148313+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "e52e382c-7e2f-454e-870e-5e9fcaff02a4",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "POST",
+  "path": "/auth/register",
+  "request_body": {
+    "email": "test26f989999@example.invalid",
+    "student_id": "CCP-INPUT-UNIQUE",
+    "name": "Synthetic Intake Student",
+    "password": "[REDACTED]",
+    "campus_id": "a5d501010000000000000001",
+    "department_id": "a5d501020000000000000001",
+    "semester": 6,
+    "contact_no": "00000009999"
+  },
+  "query": {},
+  "expected": "Invalid — Reject. Create no account.",
+  "http_status": 400,
+  "actual_response": {
+    "message": "Invalid student email format. Example: bscs23a123@namal.edu.pk"
+  },
+  "http_precheck": "HTTP precheck matched; needs full oracle review",
+  "state_observation": {
+    "students_before": 15,
+    "students_after": 15,
+    "created_student_ids": [],
+    "existing_records_changed": false,
+    "created_student": null,
+    "cleanup_allowlist": null
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

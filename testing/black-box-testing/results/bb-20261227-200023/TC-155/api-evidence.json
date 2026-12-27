@@ -1,0 +1,47 @@
+{
+  "case_id": "TC-155",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "5. Decision Table Testing",
+  "function": "superAdminDeleteIssue()",
+  "requirements": "FR-L06, Test Plan §4 Deletion",
+  "captured_at_utc": "2026-12-27T15:00:36.711611+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "74526f57-179d-4796-b1bc-17a40cafab49",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "DELETE",
+  "path": "/issues/a5d501050000000000000016/super-delete",
+  "request_body": {
+    "delete_reason": "xxxxxxxxxxxxxxxxxxxx"
+  },
+  "query": {},
+  "expected": "Delete Closed issue and preserve audit evidence.",
+  "http_status": 200,
+  "actual_response": {
+    "message": "Issue deleted successfully by super admin.",
+    "audit": {
+      "title": "Synthetic complaint I-DEL-CLOSED",
+      "student_id": "a5d501030000000000000001",
+      "department_id": "a5d501020000000000000001",
+      "campus_id": "a5d501010000000000000001",
+      "final_status": "closed",
+      "deleted_by": "a5d501040000000000000008",
+      "deleted_by_role": "super_admin",
+      "delete_reason": "xxxxxxxxxxxxxxxxxxxx",
+      "deleted_at": "2026-12-27T15:00:35.249Z"
+    }
+  },
+  "http_precheck": "No generic HTTP oracle; full review needed",
+  "state_observation": {
+    "issue_id": "a5d501050000000000000016",
+    "created_issue_ids": [],
+    "created_notification_ids": [
+      "6b312813231110593d48c76f"
+    ],
+    "removed_notification_ids": [],
+    "cleanup_allowlist": "C:\\Users\\rehan\\OneDrive\\Desktop\\Software Testing\\Project\\DSIMS-distributed-student-issue-management\\testing\\.local\\fixtures\\cleanup-bb-20261227-200023-TC-155.json"
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

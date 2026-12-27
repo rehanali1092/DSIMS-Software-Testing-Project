@@ -1,0 +1,23 @@
+{
+  "scenario_id": "AC-TRACK-01",
+  "level": "system and team-run acceptance observation",
+  "basis": "P-UI; TC-14; FR-I03",
+  "status": "Pass",
+  "reason": "",
+  "captured_at_utc": "2026-12-27T11:32:07.946213+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "1baa7ada-227e-421a-ab64-c8bb6f8f50f1",
+  "fixture_reference": "2026-12-27T11:31:42.515Z",
+  "actor_email": "test26f980001@namal.edu.pk",
+  "selected_issue_id": "a5d501050000000000000001",
+  "expected_title": "Synthetic complaint I-SUB",
+  "actual_ui_title": "Synthetic complaint I-SUB",
+  "expected_status_label": "Submitted",
+  "actual_ui_status_label": "Submitted",
+  "issue_and_notification_state_unchanged": true,
+  "screenshots": [
+    "own-issue-detail.png",
+    "own-issues-list.png"
+  ]
+}

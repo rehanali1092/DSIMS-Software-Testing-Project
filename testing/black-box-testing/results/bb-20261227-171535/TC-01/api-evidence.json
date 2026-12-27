@@ -1,0 +1,55 @@
+{
+  "case_id": "TC-01",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "1. Equivalence Partitioning",
+  "function": "registerStudent()",
+  "requirements": "FR-A06, FR-A08, DR-04",
+  "captured_at_utc": "2026-12-27T12:15:53.369082+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "cac446e5-8cfb-4172-a077-13716a862ab0",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "POST",
+  "path": "/auth/register",
+  "request_body": {
+    "email": "test26f989999@namal.edu.pk",
+    "student_id": "CCP-INPUT-UNIQUE",
+    "name": "Synthetic Intake Student",
+    "password": "[REDACTED]",
+    "campus_id": "a5d501010000000000000001",
+    "department_id": "a5d501020000000000000001",
+    "semester": 6,
+    "contact_no": "00000009999"
+  },
+  "query": {},
+  "expected": "Valid — Create one pending, unverified student.",
+  "http_status": 201,
+  "actual_response": {
+    "message": "Registration successful. Verify email and wait for admin approval."
+  },
+  "http_precheck": "HTTP precheck matched; needs full oracle review",
+  "state_observation": {
+    "students_before": 15,
+    "students_after": 16,
+    "created_student_ids": [
+      "6b310177231110593d48c712"
+    ],
+    "existing_records_changed": false,
+    "created_student": {
+      "_id": "6b310177231110593d48c712",
+      "student_id": "CCP-INPUT-UNIQUE",
+      "name": "Synthetic Intake Student",
+      "email": "test26f989999@namal.edu.pk",
+      "campus_id": "a5d501010000000000000001",
+      "department_id": "a5d501020000000000000001",
+      "semester": 6,
+      "contact_no": "00000009999",
+      "status": "pending",
+      "is_email_verified": false
+    },
+    "cleanup_allowlist": "C:\\Users\\rehan\\OneDrive\\Desktop\\Software Testing\\Project\\DSIMS-distributed-student-issue-management\\testing\\.local\\fixtures\\cleanup-bb-20261227-171535-TC-01.json"
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

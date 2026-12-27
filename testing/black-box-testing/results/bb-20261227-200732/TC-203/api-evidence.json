@@ -1,0 +1,32 @@
+{
+  "case_id": "TC-203",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "6. State Transition Testing",
+  "function": "markAllAsRead()",
+  "requirements": "FR-N01",
+  "captured_at_utc": "2026-12-27T15:07:44.276652+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "231535f1-fe4a-41b2-925d-cc1eca51c991",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "PATCH",
+  "path": "/notifications/read-all",
+  "request_body": {},
+  "query": {},
+  "expected": "S-A1 unread count becomes 0. S-A2 unread count remains 1.",
+  "http_status": 200,
+  "actual_response": {
+    "message": "All marked as read.",
+    "modified_count": 2
+  },
+  "http_precheck": "No generic HTTP oracle; full review needed",
+  "state_observation": {
+    "created_issue_ids": [],
+    "created_notification_ids": [],
+    "own_unread_before": 2,
+    "own_unread_after": 0
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

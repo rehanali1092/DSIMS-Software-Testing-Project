@@ -1,0 +1,60 @@
+{
+  "case_id": "TC-39",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "1. Equivalence Partitioning",
+  "function": "createAdmin()",
+  "requirements": "Test Plan §4 Administrator creation, DR-01, DR-04",
+  "captured_at_utc": "2026-12-27T12:32:36.776597+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "aba35e1b-54a7-470f-993b-ff9ded0b501b",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "POST",
+  "path": "/admins",
+  "request_body": {
+    "name": "Synthetic New Admin",
+    "email": "fresh-admin@dsims.invalid",
+    "password": "[REDACTED]",
+    "role": "department_admin",
+    "campus_id": "a5d501010000000000000001",
+    "department_id": "a5d501020000000000000003"
+  },
+  "query": {},
+  "expected": "Invalid — Reject mismatched department. Create no admin.",
+  "http_status": 201,
+  "actual_response": {
+    "message": "Admin created successfully.",
+    "admin": {
+      "_id": "6b310561231110593d48c721",
+      "name": "Synthetic New Admin",
+      "email": "fresh-admin@dsims.invalid",
+      "role": "department_admin",
+      "status": "active"
+    }
+  },
+  "http_precheck": "Mismatch",
+  "state_observation": {
+    "admins_before": 11,
+    "admins_after": 12,
+    "created_admin_ids": [
+      "6b310561231110593d48c721"
+    ],
+    "created_notification_ids": [
+      "6b310561231110593d48c722"
+    ],
+    "existing_records_changed": false,
+    "created_admin": {
+      "_id": "6b310561231110593d48c721",
+      "name": "Synthetic New Admin",
+      "email": "fresh-admin@dsims.invalid",
+      "role": "department_admin",
+      "campus_id": "a5d501010000000000000001",
+      "department_id": "a5d501020000000000000003",
+      "status": "active"
+    },
+    "cleanup_allowlist": "C:\\Users\\rehan\\OneDrive\\Desktop\\Software Testing\\Project\\DSIMS-distributed-student-issue-management\\testing\\.local\\fixtures\\cleanup-bb-20261227-173112-TC-39.json"
+  },
+  "status": "Fail",
+  "failure_or_block_reason": "Expected 4xx and no admin/notification mutation; HTTP 201, new admins=1, new notices=1, existing changed=False"
+}

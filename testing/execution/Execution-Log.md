@@ -24,7 +24,7 @@ The black-box execution rate is **300/324 = 92.6%**. Pass/Fail is determined by 
 | DEV-04 | The planned full browser system and representative-user acceptance workflows were not completed. AC-TRACK-01 covers tracking only. | Report partial level coverage. No representative-user usability result is claimed. |
 | DEV-05 | QP-NFR01 and the 20-read portion of QP-NFR03 were measured, but competing writes, recovery, full authorization matrix and usability were not completed. | Report the two narrow measured checks and leave other planned quality procedures unmeasured. |
 | DEV-06 | Static report corrections are documented but not implemented in the application. | No correction-confirmation or regression result is claimed. All incident records remain Open. |
-| DEV-07 | Raw run evidence and actual screenshots live in ignored local `results/` directories, not in Git. API PNGs are renderings of API responses, not application UI screenshots. | Preserve exact evidence paths and copy only sanitized evidence into a later submission package; never include private credential/token files. |
+| DEV-07 | The initial Git push omitted raw evidence; a later evidence push added sanitized `results/` directories, including actual UI screenshots. API PNGs are renderings of API responses, not application UI screenshots. | Cite the committed paths and keep private credential/token files in ignored `testing/.local/`. |
 
 ## Defect workflow and retest status
 

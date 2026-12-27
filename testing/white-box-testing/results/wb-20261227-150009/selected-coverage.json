@@ -1,0 +1,36 @@
+{
+  "run_id": "wb-20261227-150009",
+  "captured_at_utc": "2026-12-27T10:00:22.834737+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "num_total_tests": 60,
+  "num_passed_tests": 54,
+  "num_failed_tests": 6,
+  "selected_functions": {
+    "updateIssueStatus()": {
+      "statements_covered": 41,
+      "statements_total": 42,
+      "statement_coverage_pct": 97.62,
+      "branches_covered": 46,
+      "branches_total": 48,
+      "branch_coverage_pct": 95.83,
+      "decision_outcomes_covered": 27,
+      "decision_outcomes_total": 28,
+      "decision_coverage_pct": 96.43,
+      "unmapped_decision_lines": []
+    },
+    "submitFeedback()": {
+      "statements_covered": 42,
+      "statements_total": 42,
+      "statement_coverage_pct": 100.0,
+      "branches_covered": 42,
+      "branches_total": 42,
+      "branch_coverage_pct": 100.0,
+      "decision_outcomes_covered": 26,
+      "decision_outcomes_total": 26,
+      "decision_coverage_pct": 100.0,
+      "unmapped_decision_lines": []
+    }
+  },
+  "method": "Istanbul statement/branch counters within selected handler lines; decision coverage counts both outcomes of the 14 U or 13 F if nodes when each source line maps uniquely. U8 true is infeasible and remains in the theoretical denominator. Unmapped lines produce no decision percentage."
+}

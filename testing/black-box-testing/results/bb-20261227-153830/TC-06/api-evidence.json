@@ -1,0 +1,43 @@
+{
+  "case_id": "TC-06",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "1. Equivalence Partitioning",
+  "function": "loginUser()",
+  "requirements": "FR-A06",
+  "captured_at_utc": "2026-12-27T10:38:35.867307+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "94c42281-8f92-4cc4-a570-e6ded0a29626",
+  "profile": "core",
+  "reference": "2026-12-27T10:38:27.052Z",
+  "method": "POST",
+  "path": "/auth/login",
+  "request_body": {
+    "email": "da-a1@dsims.invalid",
+    "password": "[REDACTED]"
+  },
+  "query": {},
+  "expected": "Valid — Allow login as department admin.",
+  "http_status": 200,
+  "actual_response": {
+    "message": "Login successful",
+    "token": "[REDACTED]",
+    "user": {
+      "_id": "a5d501040000000000000001",
+      "name": "Synthetic Administrator DA-A1",
+      "email": "da-a1@dsims.invalid",
+      "role": "department_admin",
+      "campus": {
+        "_id": "a5d501010000000000000001",
+        "name": "CCP Synthetic Campus A"
+      },
+      "department": {
+        "_id": "a5d501020000000000000001",
+        "name": "Synthetic A Computing"
+      }
+    }
+  },
+  "http_precheck": "HTTP precheck matched; needs full oracle review",
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

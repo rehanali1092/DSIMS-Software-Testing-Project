@@ -1,0 +1,405 @@
+{
+  "case_id": "TC-44",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "1. Equivalence Partitioning",
+  "function": "protect()",
+  "requirements": "FR-A09, NFR-04",
+  "captured_at_utc": "2026-12-27T10:11:42.564315+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "2cc177b0-ca99-42fa-ae10-f1b1d2d749f7",
+  "profile": "core",
+  "reference": "2026-12-27T09:45:00.872Z",
+  "method": "GET",
+  "path": "/issues/my",
+  "request_body": {},
+  "query": {},
+  "expected": "Valid — Return authorized own list.",
+  "http_status": 200,
+  "actual_response": {
+    "page": 1,
+    "limit": 10,
+    "total": 30,
+    "totalPages": 3,
+    "count": 10,
+    "issues": [
+      {
+        "_id": "a5d501050000000000000001",
+        "title": "Synthetic complaint I-SUB",
+        "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+        "primary_category": "internet",
+        "subcategory": "wifi",
+        "priority": "medium",
+        "status": "submitted",
+        "campus_id": "a5d501010000000000000001",
+        "student_id": "a5d501030000000000000001",
+        "department_id": {
+          "_id": "a5d501020000000000000001",
+          "name": "Synthetic A Computing"
+        },
+        "assigned_to_admin_id": null,
+        "attachments": [],
+        "updates": [
+          {
+            "timestamp": "2026-12-23T09:45:00.872Z",
+            "updated_by": "a5d501030000000000000001",
+            "updater_role": "student",
+            "message": "Synthetic complaint submitted.",
+            "old_status": null,
+            "new_status": "submitted"
+          }
+        ],
+        "is_anonymous": false,
+        "resolution_summary": null,
+        "createdAt": "2026-12-23T09:45:00.872Z",
+        "updatedAt": "2026-12-23T09:45:00.872Z"
+      },
+      {
+        "_id": "a5d501050000000000000002",
+        "title": "Synthetic complaint I-SUB-EDIT",
+        "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+        "primary_category": "internet",
+        "subcategory": "wifi",
+        "priority": "medium",
+        "status": "submitted",
+        "campus_id": "a5d501010000000000000001",
+        "student_id": "a5d501030000000000000001",
+        "department_id": {
+          "_id": "a5d501020000000000000001",
+          "name": "Synthetic A Computing"
+        },
+        "assigned_to_admin_id": null,
+        "attachments": [],
+        "updates": [
+          {
+            "timestamp": "2026-12-23T09:45:00.872Z",
+            "updated_by": "a5d501030000000000000001",
+            "updater_role": "student",
+            "message": "Synthetic complaint submitted.",
+            "old_status": null,
+            "new_status": "submitted"
+          }
+        ],
+        "is_anonymous": false,
+        "resolution_summary": null,
+        "createdAt": "2026-12-23T09:45:00.872Z",
+        "updatedAt": "2026-12-23T09:45:00.872Z"
+      },
+      {
+        "_id": "a5d501050000000000000003",
+        "title": "Synthetic complaint I-SUB-DELETE",
+        "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+        "primary_category": "internet",
+        "subcategory": "wifi",
+        "priority": "medium",
+        "status": "submitted",
+        "campus_id": "a5d501010000000000000001",
+        "student_id": "a5d501030000000000000001",
+        "department_id": {
+          "_id": "a5d501020000000000000001",
+          "name": "Synthetic A Computing"
+        },
+        "assigned_to_admin_id": null,
+        "attachments": [],
+        "updates": [
+          {
+            "timestamp": "2026-12-23T09:45:00.872Z",
+            "updated_by": "a5d501030000000000000001",
+            "updater_role": "student",
+            "message": "Synthetic complaint submitted.",
+            "old_status": null,
+            "new_status": "submitted"
+          }
+        ],
+        "is_anonymous": false,
+        "resolution_summary": null,
+        "createdAt": "2026-12-23T09:45:00.872Z",
+        "updatedAt": "2026-12-23T09:45:00.872Z"
+      },
+      {
+        "_id": "a5d501050000000000000004",
+        "title": "Synthetic complaint I-RACE-ASSIGN",
+        "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+        "primary_category": "internet",
+        "subcategory": "wifi",
+        "priority": "medium",
+        "status": "submitted",
+        "campus_id": "a5d501010000000000000001",
+        "student_id": "a5d501030000000000000001",
+        "department_id": {
+          "_id": "a5d501020000000000000001",
+          "name": "Synthetic A Computing"
+        },
+        "assigned_to_admin_id": null,
+        "attachments": [],
+        "updates": [
+          {
+            "timestamp": "2026-12-23T09:45:00.872Z",
+            "updated_by": "a5d501030000000000000001",
+            "updater_role": "student",
+            "message": "Synthetic complaint submitted.",
+            "old_status": null,
+            "new_status": "submitted"
+          }
+        ],
+        "is_anonymous": false,
+        "resolution_summary": null,
+        "createdAt": "2026-12-23T09:45:00.872Z",
+        "updatedAt": "2026-12-23T09:45:00.872Z"
+      },
+      {
+        "_id": "a5d501050000000000000005",
+        "title": "Synthetic complaint I-REVIEW",
+        "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+        "primary_category": "internet",
+        "subcategory": "wifi",
+        "priority": "medium",
+        "status": "under_review",
+        "campus_id": "a5d501010000000000000001",
+        "student_id": "a5d501030000000000000001",
+        "department_id": {
+          "_id": "a5d501020000000000000001",
+          "name": "Synthetic A Computing"
+        },
+        "assigned_to_admin_id": "a5d501040000000000000001",
+        "attachments": [],
+        "updates": [
+          {
+            "timestamp": "2026-12-23T08:45:00.872Z",
+            "updated_by": "a5d501030000000000000001",
+            "updater_role": "student",
+            "message": "Synthetic complaint submitted.",
+            "old_status": null,
+            "new_status": "submitted"
+          },
+          {
+            "timestamp": "2026-12-23T09:45:00.872Z",
+            "updated_by": "a5d501040000000000000001",
+            "updater_role": "department_admin",
+            "message": "Synthetic case self-assigned.",
+            "old_status": "submitted",
+            "new_status": "under_review"
+          }
+        ],
+        "is_anonymous": false,
+        "resolution_summary": null,
+        "createdAt": "2026-12-23T08:45:00.872Z",
+        "updatedAt": "2026-12-23T09:45:00.872Z"
+      },
+      {
+        "_id": "a5d501050000000000000018",
+        "title": "Synthetic complaint I-ADMIN-EDIT",
+        "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+        "primary_category": "internet",
+        "subcategory": "wifi",
+        "priority": "medium",
+        "status": "under_review",
+        "campus_id": "a5d501010000000000000001",
+        "student_id": "a5d501030000000000000001",
+        "department_id": {
+          "_id": "a5d501020000000000000001",
+          "name": "Synthetic A Computing"
+        },
+        "assigned_to_admin_id": "a5d501040000000000000001",
+        "attachments": [],
+        "updates": [
+          {
+            "timestamp": "2026-12-23T08:45:00.872Z",
+            "updated_by": "a5d501030000000000000001",
+            "updater_role": "student",
+            "message": "Synthetic complaint submitted.",
+            "old_status": null,
+            "new_status": "submitted"
+          },
+          {
+            "timestamp": "2026-12-23T09:45:00.872Z",
+            "updated_by": "a5d501040000000000000001",
+            "updater_role": "department_admin",
+            "message": "Synthetic case self-assigned.",
+            "old_status": "submitted",
+            "new_status": "under_review"
+          }
+        ],
+        "is_anonymous": false,
+        "resolution_summary": null,
+        "createdAt": "2026-12-23T08:45:00.872Z",
+        "updatedAt": "2026-12-23T09:45:00.872Z"
+      },
+      {
+        "_id": "a5d50105000000000000001a",
+        "title": "Synthetic complaint I-ANON",
+        "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+        "primary_category": "internet",
+        "subcategory": "wifi",
+        "priority": "medium",
+        "status": "under_review",
+        "campus_id": "a5d501010000000000000001",
+        "student_id": "a5d501030000000000000001",
+        "department_id": {
+          "_id": "a5d501020000000000000001",
+          "name": "Synthetic A Computing"
+        },
+        "assigned_to_admin_id": "a5d501040000000000000001",
+        "attachments": [],
+        "updates": [
+          {
+            "timestamp": "2026-12-23T08:45:00.872Z",
+            "updated_by": "a5d501030000000000000001",
+            "updater_role": "student",
+            "message": "Synthetic complaint submitted.",
+            "old_status": null,
+            "new_status": "submitted"
+          },
+          {
+            "timestamp": "2026-12-23T09:45:00.872Z",
+            "updated_by": "a5d501040000000000000001",
+            "updater_role": "department_admin",
+            "message": "Synthetic case self-assigned.",
+            "old_status": "submitted",
+            "new_status": "under_review"
+          }
+        ],
+        "is_anonymous": true,
+        "resolution_summary": null,
+        "createdAt": "2026-12-23T08:45:00.872Z",
+        "updatedAt": "2026-12-23T09:45:00.872Z"
+      },
+      {
+        "_id": "a5d50105000000000000001b",
+        "title": "Synthetic complaint I-F-UNASSIGNED",
+        "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+        "primary_category": "internet",
+        "subcategory": "wifi",
+        "priority": "medium",
+        "status": "rejected",
+        "campus_id": "a5d501010000000000000001",
+        "student_id": "a5d501030000000000000001",
+        "department_id": {
+          "_id": "a5d501020000000000000001",
+          "name": "Synthetic A Computing"
+        },
+        "assigned_to_admin_id": null,
+        "attachments": [],
+        "updates": [
+          {
+            "timestamp": "2026-12-23T08:45:00.872Z",
+            "updated_by": "a5d501030000000000000001",
+            "updater_role": "student",
+            "message": "Synthetic complaint submitted.",
+            "old_status": null,
+            "new_status": "submitted"
+          },
+          {
+            "timestamp": "2026-12-23T09:45:00.872Z",
+            "updated_by": "a5d501040000000000000001",
+            "updater_role": "department_admin",
+            "message": "Synthetic request does not meet the documented submission criteria.",
+            "old_status": "submitted",
+            "new_status": "rejected"
+          }
+        ],
+        "is_anonymous": false,
+        "resolution_summary": null,
+        "createdAt": "2026-12-23T08:45:00.872Z",
+        "updatedAt": "2026-12-23T09:45:00.872Z"
+      },
+      {
+        "_id": "a5d501050000000000000006",
+        "title": "Synthetic complaint I-PROGRESS",
+        "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+        "primary_category": "internet",
+        "subcategory": "wifi",
+        "priority": "medium",
+        "status": "in_progress",
+        "campus_id": "a5d501010000000000000001",
+        "student_id": "a5d501030000000000000001",
+        "department_id": {
+          "_id": "a5d501020000000000000001",
+          "name": "Synthetic A Computing"
+        },
+        "assigned_to_admin_id": "a5d501040000000000000001",
+        "attachments": [],
+        "updates": [
+          {
+            "timestamp": "2026-12-23T07:45:00.872Z",
+            "updated_by": "a5d501030000000000000001",
+            "updater_role": "student",
+            "message": "Synthetic complaint submitted.",
+            "old_status": null,
+            "new_status": "submitted"
+          },
+          {
+            "timestamp": "2026-12-23T08:45:00.872Z",
+            "updated_by": "a5d501040000000000000001",
+            "updater_role": "department_admin",
+            "message": "Synthetic case self-assigned.",
+            "old_status": "submitted",
+            "new_status": "under_review"
+          },
+          {
+            "timestamp": "2026-12-23T09:45:00.872Z",
+            "updated_by": "a5d501040000000000000001",
+            "updater_role": "department_admin",
+            "message": "Synthetic work started.",
+            "old_status": "under_review",
+            "new_status": "in_progress"
+          }
+        ],
+        "is_anonymous": false,
+        "resolution_summary": null,
+        "createdAt": "2026-12-23T07:45:00.872Z",
+        "updatedAt": "2026-12-23T09:45:00.872Z"
+      },
+      {
+        "_id": "a5d501050000000000000009",
+        "title": "Synthetic complaint I-REJ",
+        "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+        "primary_category": "internet",
+        "subcategory": "wifi",
+        "priority": "medium",
+        "status": "rejected",
+        "campus_id": "a5d501010000000000000001",
+        "student_id": "a5d501030000000000000001",
+        "department_id": {
+          "_id": "a5d501020000000000000001",
+          "name": "Synthetic A Computing"
+        },
+        "assigned_to_admin_id": "a5d501040000000000000001",
+        "attachments": [],
+        "updates": [
+          {
+            "timestamp": "2026-12-23T07:45:00.872Z",
+            "updated_by": "a5d501030000000000000001",
+            "updater_role": "student",
+            "message": "Synthetic complaint submitted.",
+            "old_status": null,
+            "new_status": "submitted"
+          },
+          {
+            "timestamp": "2026-12-23T08:45:00.872Z",
+            "updated_by": "a5d501040000000000000001",
+            "updater_role": "department_admin",
+            "message": "Synthetic case self-assigned.",
+            "old_status": "submitted",
+            "new_status": "under_review"
+          },
+          {
+            "timestamp": "2026-12-23T09:45:00.872Z",
+            "updated_by": "a5d501040000000000000001",
+            "updater_role": "department_admin",
+            "message": "Synthetic request does not meet the documented submission criteria.",
+            "old_status": "under_review",
+            "new_status": "rejected"
+          }
+        ],
+        "is_anonymous": false,
+        "resolution_summary": null,
+        "createdAt": "2026-12-23T07:45:00.872Z",
+        "updatedAt": "2026-12-23T09:45:00.872Z"
+      }
+    ]
+  },
+  "http_precheck": "HTTP precheck matched; needs full oracle review",
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

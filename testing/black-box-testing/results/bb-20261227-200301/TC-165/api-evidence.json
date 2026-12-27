@@ -1,0 +1,39 @@
+{
+  "case_id": "TC-165",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "5. Decision Table Testing",
+  "function": "rejectStudent()",
+  "requirements": "FR-M01",
+  "captured_at_utc": "2026-12-27T15:03:18.399676+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "c473f729-0c8c-4ee3-b55a-4d7ce0598920",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "PATCH",
+  "path": "/admin/reject/a5d501030000000000000007",
+  "request_body": {
+    "reject_reason": "xxxxxxxxxxxxxxxxxxxx"
+  },
+  "query": {},
+  "expected": "Reject the in-scope registration and record its non-active outcome.",
+  "http_status": 200,
+  "actual_response": {
+    "message": "Student rejected.",
+    "student_id": "a5d501030000000000000007",
+    "reason": "xxxxxxxxxxxxxxxxxxxx"
+  },
+  "http_precheck": "Mismatch",
+  "state_observation": {
+    "student_id": "a5d501030000000000000007",
+    "status_before": "pending",
+    "status_after": "suspended",
+    "created_notification_ids": [
+      "6b3128b3231110593d48c770"
+    ],
+    "created_issue_ids": [],
+    "cleanup_allowlist": "C:\\Users\\rehan\\OneDrive\\Desktop\\Software Testing\\Project\\DSIMS-distributed-student-issue-management\\testing\\.local\\fixtures\\cleanup-bb-20261227-200301-TC-165.json"
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

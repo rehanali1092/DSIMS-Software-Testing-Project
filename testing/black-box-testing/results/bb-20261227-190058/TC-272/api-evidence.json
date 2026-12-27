@@ -1,0 +1,91 @@
+{
+  "case_id": "TC-272",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "4. Worst-Case Testing",
+  "function": "adminEditIssue()",
+  "requirements": "Test Plan §4 Administrative editing, FR-I02",
+  "captured_at_utc": "2026-12-27T14:01:09.610889+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "1ae08500-6a02-4b6f-b87f-c54f64ef760b",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "PATCH",
+  "path": "/issues/a5d501050000000000000018/admin-edit",
+  "request_body": {
+    "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "edit_reason": "xxxxxxxxxxxxxxxx"
+  },
+  "query": {},
+  "expected": "Save title, preserve status and record edit history.",
+  "http_status": 200,
+  "actual_response": {
+    "message": "Issue updated by admin successfully.",
+    "updated_fields": [
+      "title"
+    ],
+    "edit_reason": "xxxxxxxxxxxxxxxx",
+    "issue": {
+      "_id": "a5d501050000000000000018",
+      "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+      "primary_category": "internet",
+      "subcategory": "wifi",
+      "priority": "medium",
+      "status": "under_review",
+      "campus_id": "a5d501010000000000000001",
+      "student_id": "a5d501030000000000000001",
+      "department_id": "a5d501020000000000000001",
+      "assigned_to_admin_id": "a5d501040000000000000001",
+      "attachments": [],
+      "updates": [
+        {
+          "timestamp": "2026-12-23T10:31:42.515Z",
+          "updated_by": "a5d501030000000000000001",
+          "updater_role": "student",
+          "message": "Synthetic complaint submitted.",
+          "old_status": null,
+          "new_status": "submitted"
+        },
+        {
+          "timestamp": "2026-12-23T11:31:42.515Z",
+          "updated_by": "a5d501040000000000000001",
+          "updater_role": "department_admin",
+          "message": "Synthetic case self-assigned.",
+          "old_status": "submitted",
+          "new_status": "under_review"
+        },
+        {
+          "updated_by": "a5d501040000000000000001",
+          "updater_role": "department_admin",
+          "message": "Admin edited fields [title]. Reason: xxxxxxxxxxxxxxxx",
+          "old_status": "under_review",
+          "new_status": "under_review",
+          "timestamp": "2026-12-27T14:01:08.213Z"
+        }
+      ],
+      "is_anonymous": false,
+      "resolution_summary": null,
+      "createdAt": "2026-12-23T10:31:42.515Z",
+      "updatedAt": "2026-12-27T14:01:08.213Z",
+      "__v": 1
+    }
+  },
+  "http_precheck": "No generic HTTP oracle; full review needed",
+  "state_observation": {
+    "issue_id": "a5d501050000000000000018",
+    "status_before": "under_review",
+    "status_after": "under_review",
+    "history_before": 2,
+    "history_after": 3,
+    "created_issue_ids": [],
+    "created_notification_ids": [
+      "6b311a24231110593d48c740"
+    ],
+    "other_records_unchanged": true,
+    "existing_records_changed": true,
+    "cleanup_allowlist": "C:\\Users\\rehan\\OneDrive\\Desktop\\Software Testing\\Project\\DSIMS-distributed-student-issue-management\\testing\\.local\\fixtures\\cleanup-bb-20261227-190058-TC-272.json"
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

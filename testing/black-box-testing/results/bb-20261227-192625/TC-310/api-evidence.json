@@ -1,0 +1,36 @@
+{
+  "case_id": "TC-310",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "6. State Transition Testing",
+  "function": "updateIssueStatus()",
+  "requirements": "FR-L02, FR-L03, FR-L07, DR-03",
+  "captured_at_utc": "2026-12-27T14:26:37.226359+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "104ec340-7888-4729-9085-dcad31a091d6",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "PATCH",
+  "path": "/issues/a5d501050000000000000007/status",
+  "request_body": {
+    "new_status": "under_review"
+  },
+  "query": {},
+  "expected": "Reject; status, assignment, reopen count and history remain unchanged.",
+  "http_status": 400,
+  "actual_response": {
+    "message": "Invalid status transition. Cannot move from 'resolved' to 'under_review'. Allowed next: [closed, in_progress]."
+  },
+  "http_precheck": "HTTP precheck matched; needs full oracle review",
+  "state_observation": {
+    "issue_id": "a5d501050000000000000007",
+    "created_issue_ids": [],
+    "created_notification_ids": [],
+    "removed_notification_ids": [],
+    "status_before": "resolved",
+    "status_after": "resolved",
+    "cleanup_allowlist": null
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

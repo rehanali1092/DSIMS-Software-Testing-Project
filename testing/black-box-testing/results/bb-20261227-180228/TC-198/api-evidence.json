@@ -1,0 +1,40 @@
+{
+  "case_id": "TC-198",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "6. State Transition Testing",
+  "function": "updateOwnIssue()",
+  "requirements": "FR-I04",
+  "captured_at_utc": "2026-12-27T13:03:09.584058+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "b9dd3139-1c8a-480d-803d-e73c61e52040",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "PATCH",
+  "path": "/issues/a5d501050000000000000005",
+  "request_body": {
+    "title": "Synthetic title update"
+  },
+  "query": {},
+  "expected": "Reject owner edit outside Submitted.",
+  "http_status": 403,
+  "actual_response": {
+    "message": "This issue can no longer be edited because it is already under review by the admin."
+  },
+  "http_precheck": "HTTP precheck matched; needs full oracle review",
+  "state_observation": {
+    "issue_id": "a5d501050000000000000005",
+    "status_before": "under_review",
+    "status_after": "under_review",
+    "history_before": 2,
+    "history_after": 2,
+    "created_issue_ids": [],
+    "created_notification_ids": [],
+    "other_issues_unchanged": true,
+    "notifications_unchanged": true,
+    "existing_records_changed": false,
+    "cleanup_allowlist": null
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

@@ -1,0 +1,36 @@
+{
+  "case_id": "TC-51",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "1. Equivalence Partitioning",
+  "function": "forgotPassword()",
+  "requirements": "Test Plan §4 Password recovery",
+  "captured_at_utc": "2026-12-27T12:48:25.918648+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "54985acb-144b-4d78-8602-c4d70da00568",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "POST",
+  "path": "/auth/forgot-password",
+  "request_body": {
+    "email": "test26f980006@namal.edu.pk"
+  },
+  "query": {},
+  "expected": "Invalid — Issue no usable reset link.",
+  "http_status": 200,
+  "actual_response": {
+    "message": "Password reset link generated. Check console."
+  },
+  "http_precheck": "Mismatch",
+  "state_observation": {
+    "account_kind": "student",
+    "account_id": "a5d501030000000000000006",
+    "reset_token_rotated": true,
+    "reset_expiry_future": true,
+    "all_accounts_unchanged": false,
+    "other_accounts_unchanged": true,
+    "existing_records_changed": true
+  },
+  "status": "Fail",
+  "failure_or_block_reason": "Expected controlled rejection with no reset token change; HTTP 200, token rotated=True, expiry future=True, accounts unchanged=False"
+}

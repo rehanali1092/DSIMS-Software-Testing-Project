@@ -1,0 +1,105 @@
+{
+  "case_id": "TC-182",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "6. State Transition Testing",
+  "function": "updateIssueStatus()",
+  "requirements": "FR-L02, FR-L03, FR-L07, DR-03",
+  "captured_at_utc": "2026-12-27T11:13:39.950207+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "92c53cac-cd5c-4dec-bde5-cd1d8d04d396",
+  "profile": "core",
+  "reference": "2026-12-27T10:38:27.052Z",
+  "method": "PATCH",
+  "path": "/issues/a5d501050000000000000007/status",
+  "request_body": {
+    "new_status": "in_progress"
+  },
+  "query": {},
+  "expected": "Reject admin reopening; keep Resolved.",
+  "http_status": 200,
+  "actual_response": {
+    "message": "Issue status updated successfully",
+    "issue": {
+      "_id": "a5d501050000000000000007",
+      "title": "Synthetic complaint I-RES",
+      "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+      "primary_category": "internet",
+      "subcategory": "wifi",
+      "priority": "medium",
+      "status": "in_progress",
+      "campus_id": "a5d501010000000000000001",
+      "student_id": "a5d501030000000000000001",
+      "department_id": "a5d501020000000000000001",
+      "assigned_to_admin_id": "a5d501040000000000000001",
+      "attachments": [],
+      "updates": [
+        {
+          "timestamp": "2026-12-23T07:38:27.052Z",
+          "updated_by": "a5d501030000000000000001",
+          "updater_role": "student",
+          "message": "Synthetic complaint submitted.",
+          "old_status": null,
+          "new_status": "submitted"
+        },
+        {
+          "timestamp": "2026-12-23T08:38:27.052Z",
+          "updated_by": "a5d501040000000000000001",
+          "updater_role": "department_admin",
+          "message": "Synthetic case self-assigned.",
+          "old_status": "submitted",
+          "new_status": "under_review"
+        },
+        {
+          "timestamp": "2026-12-23T09:38:27.052Z",
+          "updated_by": "a5d501040000000000000001",
+          "updater_role": "department_admin",
+          "message": "Synthetic work started.",
+          "old_status": "under_review",
+          "new_status": "in_progress"
+        },
+        {
+          "timestamp": "2026-12-23T10:38:27.052Z",
+          "updated_by": "a5d501040000000000000001",
+          "updater_role": "department_admin",
+          "message": "Synthetic service restored and verified with a second check.",
+          "old_status": "in_progress",
+          "new_status": "resolved"
+        },
+        {
+          "updated_by": "a5d501040000000000000001",
+          "updater_role": "department_admin",
+          "message": "Status changed from resolved to in_progress",
+          "old_status": "resolved",
+          "new_status": "in_progress",
+          "timestamp": "2026-12-27T11:13:38.487Z"
+        }
+      ],
+      "is_anonymous": false,
+      "resolution_summary": "Synthetic service restored and verified with a second check.",
+      "createdAt": "2026-12-23T07:38:27.052Z",
+      "updatedAt": "2026-12-27T11:13:38.491Z",
+      "__v": 1
+    }
+  },
+  "http_precheck": "Mismatch",
+  "state_observation": {
+    "issue_id": "a5d501050000000000000007",
+    "status_before": "resolved",
+    "status_after": "in_progress",
+    "history_events_before": 4,
+    "history_events_after": 5,
+    "issues_before": 35,
+    "issues_after": 35,
+    "notifications_before": 8,
+    "notifications_after": 9,
+    "created_issue_ids": [],
+    "created_notification_ids": [
+      "6b30f2e297ba359cd29f81d7"
+    ],
+    "existing_records_changed": true,
+    "cleanup_allowlist": "C:\\Users\\rehan\\OneDrive\\Desktop\\Software Testing\\Project\\DSIMS-distributed-student-issue-management\\testing\\.local\\fixtures\\cleanup-bb-20261227-161335-TC-182.json"
+  },
+  "status": "Fail",
+  "failure_or_block_reason": "Expected denied transition with unchanged issue/history/notifications; observed HTTP 200, status resolved -> in_progress, history 4 -> 5, 1 new notifications"
+}

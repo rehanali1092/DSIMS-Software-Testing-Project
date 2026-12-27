@@ -1,0 +1,41 @@
+{
+  "case_id": "TC-159",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "5. Decision Table Testing",
+  "function": "markAsRead()",
+  "requirements": "FR-N01, NFR-04",
+  "captured_at_utc": "2026-12-27T15:02:24.811978+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "6b9e2219-d542-4f16-bb8d-551cf46ac398",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "PATCH",
+  "path": "/notifications/a5d501070000000000000001/read",
+  "request_body": {},
+  "query": {},
+  "expected": "Mark read; own unread count changes from 2 to 1.",
+  "http_status": 200,
+  "actual_response": {
+    "message": "Marked as read.",
+    "notification": {
+      "_id": "a5d501070000000000000001",
+      "recipient_id": "a5d501030000000000000001",
+      "recipient_role": "student",
+      "issue_id": "a5d501050000000000000001",
+      "message": "Synthetic complaint was received.",
+      "is_read": true,
+      "createdAt": "2026-12-26T11:31:42.515Z",
+      "updatedAt": "2026-12-27T15:02:23.247Z"
+    }
+  },
+  "http_precheck": "HTTP precheck matched; needs full oracle review",
+  "state_observation": {
+    "created_issue_ids": [],
+    "created_notification_ids": [],
+    "own_unread_before": 2,
+    "own_unread_after": 1
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

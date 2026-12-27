@@ -1,0 +1,69 @@
+{
+  "case_id": "TC-137",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "5. Decision Table Testing",
+  "function": "submitFeedback()",
+  "requirements": "FR-F01, FR-F03, FR-F05",
+  "captured_at_utc": "2026-12-27T14:53:47.461160+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "1458b609-b8c7-460d-b2c5-9eb9f0844fb7",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "POST",
+  "path": "/feedback/issue/a5d50105000000000000000f",
+  "request_body": {
+    "rating": 4,
+    "flag_for_review": false,
+    "was_actually_resolved": true
+  },
+  "query": {},
+  "expected": "Accept; eligible assigned Closed issue.",
+  "http_status": 201,
+  "actual_response": {
+    "message": "Feedback submitted successfully. Thank you for helping improve the system.",
+    "escalated": false,
+    "feedback": {
+      "_id": "6b312678231110593d48c768",
+      "rating": 4,
+      "was_actually_resolved": true,
+      "flagged": false,
+      "escalated_to_super_admin": false
+    }
+  },
+  "http_precheck": "HTTP precheck matched; needs full oracle review",
+  "state_observation": {
+    "issue_id": "a5d50105000000000000000f",
+    "feedback_before": 4,
+    "feedback_after": 5,
+    "notifications_before": 8,
+    "notifications_after": 9,
+    "created_feedback_ids": [
+      "6b312678231110593d48c768"
+    ],
+    "created_notification_ids": [
+      "6b312678231110593d48c769"
+    ],
+    "existing_records_changed": false,
+    "created_feedback": {
+      "_id": "6b312678231110593d48c768",
+      "issue_id": "a5d50105000000000000000f",
+      "student_id": "a5d501030000000000000001",
+      "admin_id": "a5d501040000000000000001",
+      "issue_final_status": "closed",
+      "rating": 4,
+      "was_actually_resolved": true,
+      "comment": null,
+      "flag_for_review": false,
+      "requires_super_admin_attention": false,
+      "super_admin_reviewed": false,
+      "super_admin_reviewed_by": null,
+      "super_admin_notes": null,
+      "campus_id": "a5d501010000000000000001",
+      "department_id": "a5d501020000000000000001"
+    },
+    "cleanup_allowlist": "C:\\Users\\rehan\\OneDrive\\Desktop\\Software Testing\\Project\\DSIMS-distributed-student-issue-management\\testing\\.local\\fixtures\\cleanup-bb-20261227-195334-TC-137.json"
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

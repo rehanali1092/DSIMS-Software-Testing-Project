@@ -1,0 +1,39 @@
+{
+  "case_id": "TC-287",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "5. Decision Table Testing",
+  "function": "rejectStudent()",
+  "requirements": "FR-M01",
+  "captured_at_utc": "2026-12-27T15:22:48.011586+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "31214965-d2d3-4f3a-8dc9-2f84190d4650",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "PATCH",
+  "path": "/admin/reject/a5d501030000000000000001",
+  "request_body": {
+    "reject_reason": "xxxxxxxxxxxxxxxxxxxx"
+  },
+  "query": {},
+  "expected": "Reject the action on an already processed account; active state unchanged.",
+  "http_status": 200,
+  "actual_response": {
+    "message": "Student rejected.",
+    "student_id": "a5d501030000000000000001",
+    "reason": "xxxxxxxxxxxxxxxxxxxx"
+  },
+  "http_precheck": "Mismatch",
+  "state_observation": {
+    "student_id": "a5d501030000000000000001",
+    "status_before": "active",
+    "status_after": "suspended",
+    "created_notification_ids": [
+      "6b312d45231110593d48c7be"
+    ],
+    "created_issue_ids": [],
+    "cleanup_allowlist": "C:\\Users\\rehan\\OneDrive\\Desktop\\Software Testing\\Project\\DSIMS-distributed-student-issue-management\\testing\\.local\\fixtures\\cleanup-bb-20261227-202233-TC-287.json"
+  },
+  "status": "Fail",
+  "failure_or_block_reason": "Expected denied student decision and unchanged students/notices; HTTP 200, students unchanged=False, notices unchanged=False"
+}

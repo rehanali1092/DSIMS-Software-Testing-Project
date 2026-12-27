@@ -1,0 +1,41 @@
+{
+  "case_id": "TC-41",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "1. Equivalence Partitioning",
+  "function": "createAdmin()",
+  "requirements": "Test Plan §4 Administrator creation, DR-01, DR-04",
+  "captured_at_utc": "2026-12-27T12:33:27.613137+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "8e53cec7-26fe-4d1a-8f9e-5a00699d9829",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "POST",
+  "path": "/admins",
+  "request_body": {
+    "name": "Synthetic New Admin",
+    "email": "fresh-admin@dsims.invalid",
+    "password": "[REDACTED]",
+    "role": "department_admin",
+    "campus_id": "a5d501010000000000000001",
+    "department_id": "a5d501020000000000000001"
+  },
+  "query": {},
+  "expected": "Invalid — Deny creation by department admin.",
+  "http_status": 403,
+  "actual_response": {
+    "message": "Access denied."
+  },
+  "http_precheck": "HTTP precheck matched; needs full oracle review",
+  "state_observation": {
+    "admins_before": 11,
+    "admins_after": 11,
+    "created_admin_ids": [],
+    "created_notification_ids": [],
+    "existing_records_changed": false,
+    "created_admin": null,
+    "cleanup_allowlist": null
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

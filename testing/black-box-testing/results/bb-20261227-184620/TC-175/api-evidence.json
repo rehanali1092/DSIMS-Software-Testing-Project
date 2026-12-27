@@ -1,0 +1,76 @@
+{
+  "case_id": "TC-175",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "6. State Transition Testing",
+  "function": "updateIssueStatus()",
+  "requirements": "FR-L02, FR-L03, FR-L07, DR-03",
+  "captured_at_utc": "2026-12-27T13:46:30.198122+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "cf12cae9-a112-4814-bda5-398315a83248",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "PATCH",
+  "path": "/issues/a5d501050000000000000001/status",
+  "request_body": {
+    "new_status": "rejected",
+    "message": "xxxxxxxxxxxxxxxxxxxx"
+  },
+  "query": {},
+  "expected": "Save Rejected and append one event.",
+  "http_status": 200,
+  "actual_response": {
+    "message": "Issue status updated successfully",
+    "issue": {
+      "_id": "a5d501050000000000000001",
+      "title": "Synthetic complaint I-SUB",
+      "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+      "primary_category": "internet",
+      "subcategory": "wifi",
+      "priority": "medium",
+      "status": "rejected",
+      "campus_id": "a5d501010000000000000001",
+      "student_id": "a5d501030000000000000001",
+      "department_id": "a5d501020000000000000001",
+      "assigned_to_admin_id": null,
+      "attachments": [],
+      "updates": [
+        {
+          "timestamp": "2026-12-23T11:31:42.515Z",
+          "updated_by": "a5d501030000000000000001",
+          "updater_role": "student",
+          "message": "Synthetic complaint submitted.",
+          "old_status": null,
+          "new_status": "submitted"
+        },
+        {
+          "updated_by": "a5d501040000000000000001",
+          "updater_role": "department_admin",
+          "message": "xxxxxxxxxxxxxxxxxxxx",
+          "old_status": "submitted",
+          "new_status": "rejected",
+          "timestamp": "2026-12-27T13:46:28.508Z"
+        }
+      ],
+      "is_anonymous": false,
+      "resolution_summary": null,
+      "createdAt": "2026-12-23T11:31:42.515Z",
+      "updatedAt": "2026-12-27T13:46:28.508Z",
+      "__v": 1
+    }
+  },
+  "http_precheck": "No generic HTTP oracle; full review needed",
+  "state_observation": {
+    "issue_id": "a5d501050000000000000001",
+    "created_issue_ids": [],
+    "created_notification_ids": [
+      "6b3116b4231110593d48c731"
+    ],
+    "removed_notification_ids": [],
+    "status_before": "submitted",
+    "status_after": "rejected",
+    "cleanup_allowlist": "C:\\Users\\rehan\\OneDrive\\Desktop\\Software Testing\\Project\\DSIMS-distributed-student-issue-management\\testing\\.local\\fixtures\\cleanup-bb-20261227-184620-TC-175.json"
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

@@ -1,6 +1,3 @@
 /.local/
 __pycache__/
 *.py[cod]
-/black-box-testing/results/
-/white-box-testing/results/
-/non-functional/results/

@@ -1,0 +1,54 @@
+{
+  "case_id": "TC-144",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "5. Decision Table Testing",
+  "function": "reviewFeedback()",
+  "requirements": "Test Plan §4 Feedback review",
+  "captured_at_utc": "2026-12-27T14:55:05.336434+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "f931eac1-250e-4545-bce1-feb32e12961c",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "PATCH",
+  "path": "/feedback/a5d501060000000000000002/review",
+  "request_body": {
+    "super_admin_notes": "xxxxxxxxxxxxxxxxxxxx"
+  },
+  "query": {},
+  "expected": "Record reviewed state and issue anonymous notification to handling admin.",
+  "http_status": 200,
+  "actual_response": {
+    "message": "Feedback reviewed successfully.",
+    "feedback": {
+      "_id": "a5d501060000000000000002",
+      "issue_id": "a5d501050000000000000012",
+      "student_id": "a5d501030000000000000001",
+      "admin_id": "a5d501040000000000000001",
+      "issue_final_status": "resolved",
+      "rating": 2,
+      "was_actually_resolved": true,
+      "comment": "Synthetic feedback for the readiness-independent fixture.",
+      "flag_for_review": false,
+      "requires_super_admin_attention": true,
+      "super_admin_reviewed": true,
+      "super_admin_reviewed_by": "a5d501040000000000000008",
+      "super_admin_notes": "xxxxxxxxxxxxxxxxxxxx",
+      "campus_id": "a5d501010000000000000001",
+      "department_id": "a5d501020000000000000001",
+      "createdAt": "2026-12-24T11:31:42.515Z",
+      "updatedAt": "2026-12-27T14:55:02.148Z"
+    }
+  },
+  "http_precheck": "No generic HTTP oracle; full review needed",
+  "state_observation": {
+    "feedback_id": "a5d501060000000000000002",
+    "created_issue_ids": [],
+    "created_notification_ids": [
+      "6b3126c6231110593d48c76a"
+    ],
+    "cleanup_allowlist": "C:\\Users\\rehan\\OneDrive\\Desktop\\Software Testing\\Project\\DSIMS-distributed-student-issue-management\\testing\\.local\\fixtures\\cleanup-bb-20261227-195450-TC-144.json"
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

@@ -1,0 +1,36 @@
+{
+  "case_id": "TC-201",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "6. State Transition Testing",
+  "function": "deleteOwnIssue()",
+  "requirements": "FR-I04, FR-L06",
+  "captured_at_utc": "2026-12-27T12:58:06.811345+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "f09d0b19-7605-47ff-806f-a0dd5935ec5a",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "DELETE",
+  "path": "/issues/a5d501050000000000000005",
+  "request_body": {},
+  "query": {},
+  "expected": "Reject; issue remains stored.",
+  "http_status": 403,
+  "actual_response": {
+    "message": "This issue can no longer be deleted because it is already under review by the admin."
+  },
+  "http_precheck": "HTTP precheck matched; needs full oracle review",
+  "state_observation": {
+    "issue_id": "a5d501050000000000000005",
+    "removed_issue_ids": [],
+    "removed_notification_ids": [],
+    "created_issue_ids": [],
+    "created_notification_ids": [],
+    "other_issues_unchanged": true,
+    "other_notifications_unchanged": true,
+    "existing_records_changed": false,
+    "cleanup_allowlist": null
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

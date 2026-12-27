@@ -1,0 +1,46 @@
+{
+  "case_id": "TC-194",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "6. State Transition Testing",
+  "function": "updateAdminStatus()",
+  "requirements": "FR-M02",
+  "captured_at_utc": "2026-12-27T15:06:58.077942+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "e022a1b9-0f50-49e0-938d-c180deaf9259",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "PATCH",
+  "path": "/admins/a5d50104000000000000000a/status",
+  "request_body": {
+    "new_status": "active",
+    "reason": "xxxxxxxxxxxxxxxxxxxx"
+  },
+  "query": {},
+  "expected": "Persist reactivation.",
+  "http_status": 200,
+  "actual_response": {
+    "message": "Admin status changed from 'inactive' to 'active'.",
+    "admin": {
+      "_id": "a5d50104000000000000000a",
+      "name": "Synthetic Administrator DA-INACTIVE",
+      "email": "da-inactive@dsims.invalid",
+      "role": "department_admin",
+      "status": "active"
+    },
+    "reason": "xxxxxxxxxxxxxxxxxxxx"
+  },
+  "http_precheck": "No generic HTTP oracle; full review needed",
+  "state_observation": {
+    "admin_id": "a5d50104000000000000000a",
+    "status_before": "inactive",
+    "status_after": "active",
+    "created_issue_ids": [],
+    "created_notification_ids": [
+      "6b31298f231110593d48c775"
+    ],
+    "cleanup_allowlist": "C:\\Users\\rehan\\OneDrive\\Desktop\\Software Testing\\Project\\DSIMS-distributed-student-issue-management\\testing\\.local\\fixtures\\cleanup-bb-20261227-200643-TC-194.json"
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

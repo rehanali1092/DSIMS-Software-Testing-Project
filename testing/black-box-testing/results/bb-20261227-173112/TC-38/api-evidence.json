@@ -1,0 +1,40 @@
+{
+  "case_id": "TC-38",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "1. Equivalence Partitioning",
+  "function": "createAdmin()",
+  "requirements": "Test Plan §4 Administrator creation, DR-01, DR-04",
+  "captured_at_utc": "2026-12-27T12:32:12.507663+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "9cc4ec40-21ff-4389-8a28-faa29c4ce2d4",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "POST",
+  "path": "/admins",
+  "request_body": {
+    "name": "Synthetic New Admin",
+    "email": "fresh-admin@dsims.invalid",
+    "password": "[REDACTED]",
+    "role": "super_admin",
+    "campus_id": "a5d501010000000000000001"
+  },
+  "query": {},
+  "expected": "Invalid — Reject API creation of super admin.",
+  "http_status": 403,
+  "actual_response": {
+    "message": "Super admin accounts cannot be created via the system."
+  },
+  "http_precheck": "HTTP precheck matched; needs full oracle review",
+  "state_observation": {
+    "admins_before": 11,
+    "admins_after": 11,
+    "created_admin_ids": [],
+    "created_notification_ids": [],
+    "existing_records_changed": false,
+    "created_admin": null,
+    "cleanup_allowlist": null
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

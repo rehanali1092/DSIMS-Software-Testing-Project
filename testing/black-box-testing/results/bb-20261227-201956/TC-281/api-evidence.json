@@ -1,0 +1,70 @@
+{
+  "case_id": "TC-281",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "5. Decision Table Testing",
+  "function": "submitFeedback()",
+  "requirements": "FR-F01, FR-F03, FR-F05",
+  "captured_at_utc": "2026-12-27T15:20:12.347241+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "c9c34a71-678a-477a-9a9e-37c088a95da4",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "POST",
+  "path": "/feedback/issue/a5d50105000000000000000e",
+  "request_body": {
+    "rating": 2,
+    "flag_for_review": false,
+    "was_actually_resolved": false
+  },
+  "query": {},
+  "expected": "Accept and escalate: low rating and disputed resolution.",
+  "http_status": 201,
+  "actual_response": {
+    "message": "Feedback submitted successfully. Thank you for helping improve the system.",
+    "escalated": true,
+    "feedback": {
+      "_id": "6b312ca9231110593d48c7b7",
+      "rating": 2,
+      "was_actually_resolved": false,
+      "flagged": false,
+      "escalated_to_super_admin": true
+    }
+  },
+  "http_precheck": "HTTP precheck matched; needs full oracle review",
+  "state_observation": {
+    "issue_id": "a5d50105000000000000000e",
+    "feedback_before": 4,
+    "feedback_after": 5,
+    "notifications_before": 8,
+    "notifications_after": 10,
+    "created_feedback_ids": [
+      "6b312ca9231110593d48c7b7"
+    ],
+    "created_notification_ids": [
+      "6b312ca9231110593d48c7b8",
+      "6b312ca9231110593d48c7b9"
+    ],
+    "existing_records_changed": false,
+    "created_feedback": {
+      "_id": "6b312ca9231110593d48c7b7",
+      "issue_id": "a5d50105000000000000000e",
+      "student_id": "a5d501030000000000000001",
+      "admin_id": "a5d501040000000000000001",
+      "issue_final_status": "resolved",
+      "rating": 2,
+      "was_actually_resolved": false,
+      "comment": null,
+      "flag_for_review": false,
+      "requires_super_admin_attention": true,
+      "super_admin_reviewed": false,
+      "super_admin_reviewed_by": null,
+      "super_admin_notes": null,
+      "campus_id": "a5d501010000000000000001",
+      "department_id": "a5d501020000000000000001"
+    },
+    "cleanup_allowlist": "C:\\Users\\rehan\\OneDrive\\Desktop\\Software Testing\\Project\\DSIMS-distributed-student-issue-management\\testing\\.local\\fixtures\\cleanup-bb-20261227-201956-TC-281.json"
+  },
+  "status": "Fail",
+  "failure_or_block_reason": "Expected one correctly scoped feedback with approved escalation and notices; HTTP 201, new feedback=1, fields match=True, notices match=False, response match=True, existing records preserved=True"
+}

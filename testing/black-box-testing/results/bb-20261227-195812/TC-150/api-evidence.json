@@ -1,0 +1,33 @@
+{
+  "case_id": "TC-150",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "5. Decision Table Testing",
+  "function": "approveStudent()",
+  "requirements": "FR-A06, FR-M01",
+  "captured_at_utc": "2026-12-27T14:58:25.788469+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "e256c872-b456-4201-a529-3b7e43f04d05",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "PATCH",
+  "path": "/admin/approve/a5d50103000000000000000e",
+  "request_body": {},
+  "query": {},
+  "expected": "Deny cross-campus approval.",
+  "http_status": 403,
+  "actual_response": {
+    "message": "Unauthorized to approve this student."
+  },
+  "http_precheck": "HTTP precheck matched; needs full oracle review",
+  "state_observation": {
+    "student_id": "a5d50103000000000000000e",
+    "status_before": "pending",
+    "status_after": "pending",
+    "created_notification_ids": [],
+    "created_issue_ids": [],
+    "cleanup_allowlist": null
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

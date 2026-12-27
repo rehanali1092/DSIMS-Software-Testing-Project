@@ -1,0 +1,25 @@
+{
+  "case_id": "TC-33",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "1. Equivalence Partitioning",
+  "function": "getMyAdminFeedback()",
+  "requirements": "FR-F04, NFR-04",
+  "captured_at_utc": "2026-12-27T10:09:05.844478+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "2cc177b0-ca99-42fa-ae10-f1b1d2d749f7",
+  "profile": "core",
+  "reference": "2026-12-27T09:45:00.872Z",
+  "method": "GET",
+  "path": "/feedback/my-admin-feedback",
+  "request_body": {},
+  "query": {},
+  "expected": "Invalid — Deny access. Return no feedback data.",
+  "http_status": 403,
+  "actual_response": {
+    "message": "Access denied."
+  },
+  "http_precheck": "HTTP precheck matched; needs full oracle review",
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

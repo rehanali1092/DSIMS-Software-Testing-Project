@@ -1,0 +1,60 @@
+{
+  "case_id": "TC-212",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "2. Boundary Value Analysis",
+  "function": "createAdmin()",
+  "requirements": "Test Plan §4 Administrator creation, SR-12",
+  "captured_at_utc": "2026-12-27T12:35:10.246954+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "b5734cf4-4fde-4e01-8749-3af94bbe1d9c",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "POST",
+  "path": "/admins",
+  "request_body": {
+    "name": "Synthetic New Admin",
+    "email": "fresh-admin@dsims.invalid",
+    "password": "[REDACTED]",
+    "role": "department_admin",
+    "campus_id": "a5d501010000000000000001",
+    "department_id": "a5d501020000000000000001"
+  },
+  "query": {},
+  "expected": "Create one scoped administrator.",
+  "http_status": 201,
+  "actual_response": {
+    "message": "Admin created successfully.",
+    "admin": {
+      "_id": "6b3105fb231110593d48c725",
+      "name": "Synthetic New Admin",
+      "email": "fresh-admin@dsims.invalid",
+      "role": "department_admin",
+      "status": "active"
+    }
+  },
+  "http_precheck": "HTTP precheck matched; needs full oracle review",
+  "state_observation": {
+    "admins_before": 11,
+    "admins_after": 12,
+    "created_admin_ids": [
+      "6b3105fb231110593d48c725"
+    ],
+    "created_notification_ids": [
+      "6b3105fb231110593d48c726"
+    ],
+    "existing_records_changed": false,
+    "created_admin": {
+      "_id": "6b3105fb231110593d48c725",
+      "name": "Synthetic New Admin",
+      "email": "fresh-admin@dsims.invalid",
+      "role": "department_admin",
+      "campus_id": "a5d501010000000000000001",
+      "department_id": "a5d501020000000000000001",
+      "status": "active"
+    },
+    "cleanup_allowlist": "C:\\Users\\rehan\\OneDrive\\Desktop\\Software Testing\\Project\\DSIMS-distributed-student-issue-management\\testing\\.local\\fixtures\\cleanup-bb-20261227-173415-TC-212.json"
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

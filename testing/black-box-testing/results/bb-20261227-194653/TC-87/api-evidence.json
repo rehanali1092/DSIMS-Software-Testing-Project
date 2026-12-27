@@ -1,0 +1,41 @@
+{
+  "case_id": "TC-87",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "2. Boundary Value Analysis",
+  "function": "submitFeedback()",
+  "requirements": "FR-F01, FR-F02",
+  "captured_at_utc": "2026-12-27T14:47:07.425056+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "ee41559b-19e3-4c6d-9c35-8d4726d29974",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "POST",
+  "path": "/feedback/issue/a5d50105000000000000000e",
+  "request_body": {
+    "rating": 6,
+    "flag_for_review": false,
+    "was_actually_resolved": true
+  },
+  "query": {},
+  "expected": "Reject; no feedback.",
+  "http_status": 400,
+  "actual_response": {
+    "message": "Rating is required and must be an integer between 1 and 5."
+  },
+  "http_precheck": "HTTP precheck matched; needs full oracle review",
+  "state_observation": {
+    "issue_id": "a5d50105000000000000000e",
+    "feedback_before": 4,
+    "feedback_after": 4,
+    "notifications_before": 8,
+    "notifications_after": 8,
+    "created_feedback_ids": [],
+    "created_notification_ids": [],
+    "existing_records_changed": false,
+    "created_feedback": null,
+    "cleanup_allowlist": null
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

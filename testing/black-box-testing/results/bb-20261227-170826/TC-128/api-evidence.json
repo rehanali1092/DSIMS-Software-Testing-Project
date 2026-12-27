@@ -1,0 +1,102 @@
+{
+  "case_id": "TC-128",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "4. Worst-Case Testing",
+  "function": "createIssue()",
+  "requirements": "FR-I01, FR-I02",
+  "captured_at_utc": "2026-12-27T12:08:46.913333+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "8a74f81c-0c46-441e-b8a4-d4e9c045bac3",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "POST",
+  "path": "/issues",
+  "request_body": {
+    "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "description": "xxxxxxxxxxxxxxxxxxxxx",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "department_id": "a5d501020000000000000001",
+    "is_anonymous": false
+  },
+  "query": {},
+  "expected": "Save one Submitted complaint with exact chosen text lengths and correct scope.",
+  "http_status": 201,
+  "actual_response": {
+    "message": "Issue created successfully",
+    "issue": {
+      "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "description": "xxxxxxxxxxxxxxxxxxxxx",
+      "primary_category": "internet",
+      "subcategory": "wifi",
+      "priority": "medium",
+      "status": "submitted",
+      "campus_id": "a5d501010000000000000001",
+      "student_id": "a5d501030000000000000001",
+      "department_id": "a5d501020000000000000001",
+      "assigned_to_admin_id": null,
+      "updates": [
+        {
+          "updated_by": "a5d501030000000000000001",
+          "updater_role": "student",
+          "message": "Issue submitted",
+          "old_status": null,
+          "new_status": "submitted",
+          "timestamp": "2026-12-27T12:08:44.258Z"
+        }
+      ],
+      "is_anonymous": false,
+      "resolution_summary": null,
+      "_id": "6b30ffcc231110593d48c70e",
+      "attachments": [],
+      "createdAt": "2026-12-27T12:08:44.262Z",
+      "updatedAt": "2026-12-27T12:08:44.262Z",
+      "__v": 0
+    }
+  },
+  "http_precheck": "No generic HTTP oracle; full review needed",
+  "state_observation": {
+    "issues_before": 35,
+    "issues_after": 36,
+    "notifications_before": 8,
+    "notifications_after": 9,
+    "created_issue_ids": [
+      "6b30ffcc231110593d48c70e"
+    ],
+    "created_notification_ids": [
+      "6b30ffcc231110593d48c70f"
+    ],
+    "existing_records_changed": false,
+    "created_issue": {
+      "_id": "6b30ffcc231110593d48c70e",
+      "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "description": "xxxxxxxxxxxxxxxxxxxxx",
+      "primary_category": "internet",
+      "subcategory": "wifi",
+      "priority": "medium",
+      "status": "submitted",
+      "campus_id": "a5d501010000000000000001",
+      "student_id": "a5d501030000000000000001",
+      "department_id": "a5d501020000000000000001",
+      "assigned_to_admin_id": null,
+      "updates": [
+        {
+          "updated_by": "a5d501030000000000000001",
+          "updater_role": "student",
+          "message": "Issue submitted",
+          "old_status": null,
+          "new_status": "submitted",
+          "timestamp": "2026-12-27T12:08:44.258Z"
+        }
+      ],
+      "is_anonymous": false,
+      "resolution_summary": null,
+      "updatedAt": "2026-12-27T12:08:44.262Z"
+    },
+    "cleanup_allowlist": "C:\\Users\\rehan\\OneDrive\\Desktop\\Software Testing\\Project\\DSIMS-distributed-student-issue-management\\testing\\.local\\fixtures\\cleanup-bb-20261227-170826-TC-128.json"
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

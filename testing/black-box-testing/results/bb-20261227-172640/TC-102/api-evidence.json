@@ -1,0 +1,44 @@
+{
+  "case_id": "TC-102",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "3. Robustness Testing",
+  "function": "createIssue()",
+  "requirements": "FR-I01, FR-I02, DR-01",
+  "captured_at_utc": "2026-12-27T12:26:56.728963+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "b67fae8d-5022-4867-b76d-850e93cf72dc",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "POST",
+  "path": "/issues",
+  "request_body": {
+    "title": 7,
+    "description": "Synthetic service interruption in a controlled local environment.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "department_id": "a5d501020000000000000001",
+    "is_anonymous": false
+  },
+  "query": {},
+  "expected": "Reject wrong title type without creating an issue.",
+  "http_status": 500,
+  "actual_response": {
+    "message": "title.trim is not a function"
+  },
+  "http_precheck": "Mismatch",
+  "state_observation": {
+    "issues_before": 35,
+    "issues_after": 35,
+    "notifications_before": 8,
+    "notifications_after": 8,
+    "created_issue_ids": [],
+    "created_notification_ids": [],
+    "existing_records_changed": false,
+    "created_issue": null,
+    "cleanup_allowlist": null
+  },
+  "status": "Fail",
+  "failure_or_block_reason": "Expected 4xx rejection and no database changes; observed HTTP 500, 0 new issues, 0 new notifications, existing records changed=False"
+}

@@ -1,0 +1,59 @@
+{
+  "case_id": "TC-37",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "1. Equivalence Partitioning",
+  "function": "createAdmin()",
+  "requirements": "Test Plan §4 Administrator creation, DR-01, DR-04",
+  "captured_at_utc": "2026-12-27T12:31:51.330069+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "a1fbab12-1208-4f09-aa3e-5480ae3535a1",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "POST",
+  "path": "/admins",
+  "request_body": {
+    "name": "Synthetic New Admin",
+    "email": "fresh-admin@dsims.invalid",
+    "password": "[REDACTED]",
+    "role": "management",
+    "campus_id": "a5d501010000000000000001"
+  },
+  "query": {},
+  "expected": "Valid — Create one campus management account.",
+  "http_status": 201,
+  "actual_response": {
+    "message": "Admin created successfully.",
+    "admin": {
+      "_id": "6b310534231110593d48c71f",
+      "name": "Synthetic New Admin",
+      "email": "fresh-admin@dsims.invalid",
+      "role": "management",
+      "status": "active"
+    }
+  },
+  "http_precheck": "HTTP precheck matched; needs full oracle review",
+  "state_observation": {
+    "admins_before": 11,
+    "admins_after": 12,
+    "created_admin_ids": [
+      "6b310534231110593d48c71f"
+    ],
+    "created_notification_ids": [
+      "6b310534231110593d48c720"
+    ],
+    "existing_records_changed": false,
+    "created_admin": {
+      "_id": "6b310534231110593d48c71f",
+      "name": "Synthetic New Admin",
+      "email": "fresh-admin@dsims.invalid",
+      "role": "management",
+      "campus_id": "a5d501010000000000000001",
+      "department_id": null,
+      "status": "active"
+    },
+    "cleanup_allowlist": "C:\\Users\\rehan\\OneDrive\\Desktop\\Software Testing\\Project\\DSIMS-distributed-student-issue-management\\testing\\.local\\fixtures\\cleanup-bb-20261227-173112-TC-37.json"
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

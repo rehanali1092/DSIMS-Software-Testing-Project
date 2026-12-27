@@ -1,0 +1,42 @@
+{
+  "case_id": "TC-153",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "5. Decision Table Testing",
+  "function": "approveStudent()",
+  "requirements": "FR-A06, FR-M01",
+  "captured_at_utc": "2026-12-27T14:59:47.515532+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "b59dc2ec-9f2f-47ba-ac0f-c3e7b368ee6b",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "PATCH",
+  "path": "/admin/approve/a5d501030000000000000006",
+  "request_body": {},
+  "query": {},
+  "expected": "Deny approval outside the departmental role.",
+  "http_status": 200,
+  "actual_response": {
+    "message": "Student approved successfully.",
+    "student": {
+      "_id": "a5d501030000000000000006",
+      "name": "Synthetic Student 06",
+      "email": "test26f980006@namal.edu.pk",
+      "student_id": "CCP-SYN-006",
+      "status": "active"
+    }
+  },
+  "http_precheck": "Mismatch",
+  "state_observation": {
+    "student_id": "a5d501030000000000000006",
+    "status_before": "pending",
+    "status_after": "active",
+    "created_notification_ids": [
+      "6b3127e0231110593d48c76d"
+    ],
+    "created_issue_ids": [],
+    "cleanup_allowlist": "C:\\Users\\rehan\\OneDrive\\Desktop\\Software Testing\\Project\\DSIMS-distributed-student-issue-management\\testing\\.local\\fixtures\\cleanup-bb-20261227-195930-TC-153.json"
+  },
+  "status": "Fail",
+  "failure_or_block_reason": "Expected denied student decision and unchanged students/notices; HTTP 200, students unchanged=False, notices unchanged=False"
+}

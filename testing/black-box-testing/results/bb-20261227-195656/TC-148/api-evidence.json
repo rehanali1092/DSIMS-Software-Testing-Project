@@ -1,0 +1,42 @@
+{
+  "case_id": "TC-148",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "5. Decision Table Testing",
+  "function": "approveStudent()",
+  "requirements": "FR-A06, FR-M01",
+  "captured_at_utc": "2026-12-27T14:57:17.643207+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "641b772c-71ac-4e52-a1fd-9570ed12f816",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "PATCH",
+  "path": "/admin/approve/a5d501030000000000000006",
+  "request_body": {},
+  "query": {},
+  "expected": "Approve verified pending student in own scope.",
+  "http_status": 200,
+  "actual_response": {
+    "message": "Student approved successfully.",
+    "student": {
+      "_id": "a5d501030000000000000006",
+      "name": "Synthetic Student 06",
+      "email": "test26f980006@namal.edu.pk",
+      "student_id": "CCP-SYN-006",
+      "status": "active"
+    }
+  },
+  "http_precheck": "No generic HTTP oracle; full review needed",
+  "state_observation": {
+    "student_id": "a5d501030000000000000006",
+    "status_before": "pending",
+    "status_after": "active",
+    "created_notification_ids": [
+      "6b31274a231110593d48c76c"
+    ],
+    "created_issue_ids": [],
+    "cleanup_allowlist": "C:\\Users\\rehan\\OneDrive\\Desktop\\Software Testing\\Project\\DSIMS-distributed-student-issue-management\\testing\\.local\\fixtures\\cleanup-bb-20261227-195656-TC-148.json"
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

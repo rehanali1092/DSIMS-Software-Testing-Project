@@ -1,0 +1,31 @@
+{
+  "case_id": "TC-168",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "5. Decision Table Testing",
+  "function": "createIssue()",
+  "requirements": "FR-I05, NFR-03",
+  "captured_at_utc": "2026-12-27T11:04:01.977807+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "0c926cfa-8bf3-4ddf-b0a4-0249006c7ff0",
+  "reference": "2026-12-27T10:38:27.052Z",
+  "before_count": 30,
+  "after_count": 30,
+  "new_matching_issue_ids": [],
+  "state_observation": {
+    "issues_before": 35,
+    "issues_after": 35,
+    "notifications_before": 8,
+    "notifications_after": 8,
+    "created_issue_ids": [],
+    "created_notification_ids": [],
+    "cleanup_allowlist": null
+  },
+  "action_error": "TimeoutException while waiting for submission 1 result; current path=/student/issues/new",
+  "status": "Blocked",
+  "failure_or_block_reason": "Browser action or setup did not complete: TimeoutException while waiting for submission 1 result; current path=/student/issues/new",
+  "screenshots": [
+    "before-submit-1.png",
+    "final-screen.png"
+  ]
+}

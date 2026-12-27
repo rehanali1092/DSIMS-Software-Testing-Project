@@ -1,0 +1,118 @@
+{
+  "case_id": "TC-32",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "1. Equivalence Partitioning",
+  "function": "getMyAdminFeedback()",
+  "requirements": "FR-F04, NFR-04",
+  "captured_at_utc": "2026-12-27T10:08:59.636756+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "2cc177b0-ca99-42fa-ae10-f1b1d2d749f7",
+  "profile": "core",
+  "reference": "2026-12-27T09:45:00.872Z",
+  "method": "GET",
+  "path": "/feedback/my-admin-feedback",
+  "request_body": {},
+  "query": {},
+  "expected": "Valid — Return own-handled feedback without student identity fields.",
+  "http_status": 200,
+  "actual_response": {
+    "page": 1,
+    "limit": 20,
+    "total": 4,
+    "totalPages": 1,
+    "feedbacks": [
+      {
+        "_id": "a5d501060000000000000001",
+        "issue_id": {
+          "_id": "a5d501050000000000000011",
+          "title": "Synthetic complaint I-F-ALREADY",
+          "primary_category": "internet",
+          "subcategory": "wifi",
+          "status": "resolved"
+        },
+        "admin_id": "a5d501040000000000000001",
+        "issue_final_status": "resolved",
+        "rating": 5,
+        "was_actually_resolved": true,
+        "comment": "Synthetic feedback for the readiness-independent fixture.",
+        "flag_for_review": false,
+        "requires_super_admin_attention": false,
+        "campus_id": "a5d501010000000000000001",
+        "department_id": "a5d501020000000000000001",
+        "createdAt": "2026-12-24T09:45:00.872Z",
+        "updatedAt": "2026-12-24T09:45:00.872Z",
+        "student_id": null
+      },
+      {
+        "_id": "a5d501060000000000000002",
+        "issue_id": {
+          "_id": "a5d501050000000000000012",
+          "title": "Synthetic complaint I-F-ESC-OPEN",
+          "primary_category": "internet",
+          "subcategory": "wifi",
+          "status": "resolved"
+        },
+        "admin_id": "a5d501040000000000000001",
+        "issue_final_status": "resolved",
+        "rating": 2,
+        "was_actually_resolved": true,
+        "comment": "Synthetic feedback for the readiness-independent fixture.",
+        "flag_for_review": false,
+        "requires_super_admin_attention": true,
+        "campus_id": "a5d501010000000000000001",
+        "department_id": "a5d501020000000000000001",
+        "createdAt": "2026-12-24T09:45:00.872Z",
+        "updatedAt": "2026-12-24T09:45:00.872Z",
+        "student_id": null
+      },
+      {
+        "_id": "a5d501060000000000000003",
+        "issue_id": {
+          "_id": "a5d501050000000000000013",
+          "title": "Synthetic complaint I-F-ESC-REVIEWED",
+          "primary_category": "internet",
+          "subcategory": "wifi",
+          "status": "resolved"
+        },
+        "admin_id": "a5d501040000000000000001",
+        "issue_final_status": "resolved",
+        "rating": 4,
+        "was_actually_resolved": false,
+        "comment": "Synthetic feedback for the readiness-independent fixture.",
+        "flag_for_review": false,
+        "requires_super_admin_attention": true,
+        "campus_id": "a5d501010000000000000001",
+        "department_id": "a5d501020000000000000001",
+        "createdAt": "2026-12-24T09:45:00.872Z",
+        "updatedAt": "2026-12-25T09:45:00.872Z",
+        "student_id": null
+      },
+      {
+        "_id": "a5d501060000000000000004",
+        "issue_id": {
+          "_id": "a5d501050000000000000016",
+          "title": "Synthetic complaint I-DEL-CLOSED",
+          "primary_category": "internet",
+          "subcategory": "wifi",
+          "status": "closed"
+        },
+        "admin_id": "a5d501040000000000000001",
+        "issue_final_status": "closed",
+        "rating": 4,
+        "was_actually_resolved": true,
+        "comment": "Synthetic feedback for the readiness-independent fixture.",
+        "flag_for_review": false,
+        "requires_super_admin_attention": false,
+        "campus_id": "a5d501010000000000000001",
+        "department_id": "a5d501020000000000000001",
+        "createdAt": "2026-12-24T09:45:00.872Z",
+        "updatedAt": "2026-12-24T09:45:00.872Z",
+        "student_id": null
+      }
+    ]
+  },
+  "http_precheck": "HTTP precheck matched; needs full oracle review",
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

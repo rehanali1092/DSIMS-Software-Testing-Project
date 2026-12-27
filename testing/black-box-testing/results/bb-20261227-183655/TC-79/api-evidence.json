@@ -1,0 +1,103 @@
+{
+  "case_id": "TC-79",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "2. Boundary Value Analysis",
+  "function": "reopenIssue()",
+  "requirements": "FR-L04",
+  "captured_at_utc": "2026-12-27T13:37:08.112881+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "d5dbf97c-e96f-43a2-b01f-785ef051ec80",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "PATCH",
+  "path": "/issues/a5d50105000000000000001c/reopen",
+  "request_body": {
+    "reason": "xxxxxxxxxxxxxxxxxxxxx"
+  },
+  "query": {},
+  "expected": "Move to In Progress and append one reopen event.",
+  "http_status": 200,
+  "actual_response": {
+    "message": "Issue reopened successfully",
+    "issue": {
+      "_id": "a5d50105000000000000001c",
+      "title": "Synthetic complaint I-REOPEN-0",
+      "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+      "primary_category": "internet",
+      "subcategory": "wifi",
+      "priority": "medium",
+      "status": "in_progress",
+      "campus_id": "a5d501010000000000000001",
+      "student_id": "a5d501030000000000000001",
+      "department_id": "a5d501020000000000000001",
+      "assigned_to_admin_id": "a5d501040000000000000001",
+      "attachments": [],
+      "updates": [
+        {
+          "timestamp": "2026-12-23T08:31:42.515Z",
+          "updated_by": "a5d501030000000000000001",
+          "updater_role": "student",
+          "message": "Synthetic complaint submitted.",
+          "old_status": null,
+          "new_status": "submitted"
+        },
+        {
+          "timestamp": "2026-12-23T09:31:42.515Z",
+          "updated_by": "a5d501040000000000000001",
+          "updater_role": "department_admin",
+          "message": "Synthetic case self-assigned.",
+          "old_status": "submitted",
+          "new_status": "under_review"
+        },
+        {
+          "timestamp": "2026-12-23T10:31:42.515Z",
+          "updated_by": "a5d501040000000000000001",
+          "updater_role": "department_admin",
+          "message": "Synthetic work started.",
+          "old_status": "under_review",
+          "new_status": "in_progress"
+        },
+        {
+          "timestamp": "2026-12-23T11:31:42.515Z",
+          "updated_by": "a5d501040000000000000001",
+          "updater_role": "department_admin",
+          "message": "Synthetic service restored and verified with a second check.",
+          "old_status": "in_progress",
+          "new_status": "resolved"
+        },
+        {
+          "updated_by": "a5d501030000000000000001",
+          "updater_role": "student",
+          "message": "Student reopened issue. Reason: xxxxxxxxxxxxxxxxxxxxx",
+          "old_status": "resolved",
+          "new_status": "in_progress",
+          "timestamp": "2026-12-27T13:37:05.594Z"
+        }
+      ],
+      "is_anonymous": false,
+      "resolution_summary": "Synthetic service restored and verified with a second check.",
+      "createdAt": "2026-12-23T08:31:42.515Z",
+      "updatedAt": "2026-12-27T13:37:05.597Z",
+      "__v": 1
+    }
+  },
+  "http_precheck": "No generic HTTP oracle; full review needed",
+  "state_observation": {
+    "issue_id": "a5d50105000000000000001c",
+    "status_before": "resolved",
+    "status_after": "in_progress",
+    "successful_reopens_before": 0,
+    "history_before": 4,
+    "history_after": 5,
+    "created_issue_ids": [],
+    "created_notification_ids": [
+      "6b311481231110593d48c72e"
+    ],
+    "other_issues_unchanged": true,
+    "existing_records_changed": true,
+    "cleanup_allowlist": "C:\\Users\\rehan\\OneDrive\\Desktop\\Software Testing\\Project\\DSIMS-distributed-student-issue-management\\testing\\.local\\fixtures\\cleanup-bb-20261227-183655-TC-79.json"
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

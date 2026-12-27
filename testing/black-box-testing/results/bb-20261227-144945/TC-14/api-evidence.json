@@ -1,0 +1,65 @@
+{
+  "case_id": "TC-14",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "1. Equivalence Partitioning",
+  "function": "getIssueById()",
+  "requirements": "FR-A07, FR-I03, NFR-04",
+  "captured_at_utc": "2026-12-27T09:50:39.518275+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "2cc177b0-ca99-42fa-ae10-f1b1d2d749f7",
+  "profile": "core",
+  "reference": "2026-12-27T09:45:00.872Z",
+  "method": "GET",
+  "path": "/issues/a5d501050000000000000001",
+  "request_body": {},
+  "query": {},
+  "expected": "Valid — Return the student's own issue with matching status and history.",
+  "http_status": 200,
+  "actual_response": {
+    "_id": "a5d501050000000000000001",
+    "title": "Synthetic complaint I-SUB",
+    "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+    "primary_category": "internet",
+    "subcategory": "wifi",
+    "priority": "medium",
+    "status": "submitted",
+    "campus_id": {
+      "_id": "a5d501010000000000000001",
+      "name": "CCP Synthetic Campus A"
+    },
+    "student_id": {
+      "_id": "a5d501030000000000000001",
+      "student_id": "CCP-SYN-001",
+      "name": "Synthetic Student 01",
+      "email": "test26f980001@namal.edu.pk"
+    },
+    "department_id": {
+      "_id": "a5d501020000000000000001",
+      "name": "Synthetic A Computing"
+    },
+    "assigned_to_admin_id": null,
+    "attachments": [],
+    "updates": [
+      {
+        "timestamp": "2026-12-23T09:45:00.872Z",
+        "updated_by": "a5d501030000000000000001",
+        "updater_role": "student",
+        "message": "Synthetic complaint submitted.",
+        "old_status": null,
+        "new_status": "submitted"
+      }
+    ],
+    "is_anonymous": false,
+    "resolution_summary": null,
+    "createdAt": "2026-12-23T09:45:00.872Z",
+    "updatedAt": "2026-12-23T09:45:00.872Z",
+    "allowed_status_transitions": [
+      "under_review",
+      "rejected"
+    ]
+  },
+  "http_precheck": "HTTP precheck matched; needs full oracle review",
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

@@ -1,0 +1,36 @@
+{
+  "case_id": "TC-49",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "1. Equivalence Partitioning",
+  "function": "forgotPassword()",
+  "requirements": "Test Plan §4 Password recovery",
+  "captured_at_utc": "2026-12-27T12:47:25.444553+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "4195421d-a47c-455a-8547-f0dcb9b3d787",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "POST",
+  "path": "/auth/forgot-password",
+  "request_body": {
+    "email": "test26f980012@namal.edu.pk"
+  },
+  "query": {},
+  "expected": "Valid — Issue an eligible simulated local reset link.",
+  "http_status": 200,
+  "actual_response": {
+    "message": "Password reset link generated. Check console."
+  },
+  "http_precheck": "HTTP precheck matched; needs full oracle review",
+  "state_observation": {
+    "account_kind": "student",
+    "account_id": "a5d50103000000000000000c",
+    "reset_token_rotated": true,
+    "reset_expiry_future": true,
+    "all_accounts_unchanged": false,
+    "other_accounts_unchanged": true,
+    "existing_records_changed": true
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

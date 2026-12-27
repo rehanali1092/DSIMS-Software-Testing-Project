@@ -1,0 +1,47 @@
+{
+  "case_id": "TC-216",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "2. Boundary Value Analysis",
+  "function": "superAdminDeleteIssue()",
+  "requirements": "FR-L06, Test Plan §4 Deletion",
+  "captured_at_utc": "2026-12-27T15:08:05.729763+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "6b9ae4b6-a3f9-4f0b-a7ac-b1c5e6547f64",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "DELETE",
+  "path": "/issues/a5d501050000000000000015/super-delete",
+  "request_body": {
+    "delete_reason": "xxxxxxxxxxxxxxxxxxxxx"
+  },
+  "query": {},
+  "expected": "Delete eligible issue and preserve audit evidence.",
+  "http_status": 200,
+  "actual_response": {
+    "message": "Issue deleted successfully by super admin.",
+    "audit": {
+      "title": "Synthetic complaint I-DEL-RES",
+      "student_id": "a5d501030000000000000001",
+      "department_id": "a5d501020000000000000001",
+      "campus_id": "a5d501010000000000000001",
+      "final_status": "resolved",
+      "deleted_by": "a5d501040000000000000008",
+      "deleted_by_role": "super_admin",
+      "delete_reason": "xxxxxxxxxxxxxxxxxxxxx",
+      "deleted_at": "2026-12-27T15:08:04.492Z"
+    }
+  },
+  "http_precheck": "No generic HTTP oracle; full review needed",
+  "state_observation": {
+    "issue_id": "a5d501050000000000000015",
+    "created_issue_ids": [],
+    "created_notification_ids": [
+      "6b3129d4231110593d48c776"
+    ],
+    "removed_notification_ids": [],
+    "cleanup_allowlist": "C:\\Users\\rehan\\OneDrive\\Desktop\\Software Testing\\Project\\DSIMS-distributed-student-issue-management\\testing\\.local\\fixtures\\cleanup-bb-20261227-200754-TC-216.json"
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

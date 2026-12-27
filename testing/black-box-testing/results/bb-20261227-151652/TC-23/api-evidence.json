@@ -1,0 +1,48 @@
+{
+  "case_id": "TC-23",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "1. Equivalence Partitioning",
+  "function": "getIssueCountByStatus()",
+  "requirements": "FR-M03, NFR-04",
+  "captured_at_utc": "2026-12-27T10:16:56.126927+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "c8c8d5ea-a661-4931-9697-56aa9f052587",
+  "profile": "reporting",
+  "reference": "2026-12-27T09:45:00.872Z",
+  "method": "GET",
+  "path": "/reports/status-count",
+  "request_body": {},
+  "query": {},
+  "expected": "Valid — Return one issue in each of six states, total 6, from C-A.",
+  "http_status": 200,
+  "actual_response": [
+    {
+      "_id": "resolved",
+      "count": 1
+    },
+    {
+      "_id": "under_review",
+      "count": 1
+    },
+    {
+      "_id": "submitted",
+      "count": 1
+    },
+    {
+      "_id": "in_progress",
+      "count": 1
+    },
+    {
+      "_id": "closed",
+      "count": 1
+    },
+    {
+      "_id": "rejected",
+      "count": 1
+    }
+  ],
+  "http_precheck": "HTTP precheck matched; needs full oracle review",
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}

@@ -1,5 +1,10 @@
 # DSIMS CSC-422 Testing Change Log
 
+## Evidence publication correction
+
+- Removed the `results/` exclusions from `testing/.gitignore` after the project owner clarified that all screenshots and measured output must be pushed with the testing package. Included 665 existing black-box, white-box and non-functional evidence files, including real UI screenshots and raw coverage/measurement output. No test was rerun and no verdict changed.
+- Reviewed the evidence files before staging: all 315 JSON files parsed; detected credential/token fields were redacted values or Boolean state flags. Kept `testing/.local/`, runtime credentials, MongoDB files, caches and bytecode ignored. Updated the current handoff, execution log, package indexes and completion report so their Git evidence claims match the repository.
+
 ## Latest documentation handoff
 
 - Created [COMPLETE_PROJECT_HANDOFF.md](COMPLETE_PROJECT_HANDOFF.md) as the single A-to-Z reading guide for group report preparation. It reconciles the current 324-case black-box index, 60-vector white-box run, two measured NFR checks, 48 static findings, 20 Open incident IDs, incomplete work, exact artifact locations and ignored local evidence.

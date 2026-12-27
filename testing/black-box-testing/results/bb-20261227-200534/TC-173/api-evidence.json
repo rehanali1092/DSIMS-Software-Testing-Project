@@ -1,0 +1,80 @@
+{
+  "case_id": "TC-173",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "6. State Transition Testing",
+  "function": "assignIssueToAdmin()",
+  "requirements": "FR-L01, FR-L05, DR-03",
+  "captured_at_utc": "2026-12-27T15:05:49.201331+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "572d1781-236a-4640-88a7-6fcc3a47aac9",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "PATCH",
+  "path": "/issues/a5d501050000000000000005/assign",
+  "request_body": {},
+  "query": {},
+  "expected": "Deny replacement; keep the existing assignee.",
+  "http_status": 200,
+  "actual_response": {
+    "message": "Issue assigned successfully",
+    "issue": {
+      "_id": "a5d501050000000000000005",
+      "title": "Synthetic complaint I-REVIEW",
+      "description": "Synthetic campus Wi-Fi interruption prepared for controlled local verification.",
+      "primary_category": "internet",
+      "subcategory": "wifi",
+      "priority": "medium",
+      "status": "under_review",
+      "campus_id": "a5d501010000000000000001",
+      "student_id": "a5d501030000000000000001",
+      "department_id": "a5d501020000000000000001",
+      "assigned_to_admin_id": "a5d501040000000000000002",
+      "attachments": [],
+      "updates": [
+        {
+          "timestamp": "2026-12-23T10:31:42.515Z",
+          "updated_by": "a5d501030000000000000001",
+          "updater_role": "student",
+          "message": "Synthetic complaint submitted.",
+          "old_status": null,
+          "new_status": "submitted"
+        },
+        {
+          "timestamp": "2026-12-23T11:31:42.515Z",
+          "updated_by": "a5d501040000000000000001",
+          "updater_role": "department_admin",
+          "message": "Synthetic case self-assigned.",
+          "old_status": "submitted",
+          "new_status": "under_review"
+        },
+        {
+          "updated_by": "a5d501040000000000000002",
+          "updater_role": "department_admin",
+          "message": "Issue assigned to department admin",
+          "old_status": "under_review",
+          "new_status": "under_review",
+          "timestamp": "2026-12-27T15:05:47.594Z"
+        }
+      ],
+      "is_anonymous": false,
+      "resolution_summary": null,
+      "createdAt": "2026-12-23T10:31:42.515Z",
+      "updatedAt": "2026-12-27T15:05:47.595Z",
+      "__v": 1
+    }
+  },
+  "http_precheck": "Mismatch",
+  "state_observation": {
+    "issue_id": "a5d501050000000000000005",
+    "created_issue_ids": [],
+    "created_notification_ids": [
+      "6b31294b231110593d48c773"
+    ],
+    "status_before": "under_review",
+    "status_after": "under_review",
+    "cleanup_allowlist": "C:\\Users\\rehan\\OneDrive\\Desktop\\Software Testing\\Project\\DSIMS-distributed-student-issue-management\\testing\\.local\\fixtures\\cleanup-bb-20261227-200534-TC-173.json"
+  },
+  "status": "Fail",
+  "failure_or_block_reason": "Expected denied assignment and unchanged state; HTTP 200, unchanged=False"
+}

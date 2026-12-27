@@ -1,0 +1,39 @@
+{
+  "case_id": "TC-200",
+  "source_specification": "testing/black-box-testing/Black-Box-Test-Cases.md",
+  "technique": "6. State Transition Testing",
+  "function": "deleteOwnIssue()",
+  "requirements": "FR-I04, FR-L06",
+  "captured_at_utc": "2026-12-27T12:57:46.232381+00:00",
+  "source_revision": "22bb9da6d4b90c398989d33385b854019c8e219e",
+  "source_worktree_state": "clean",
+  "fixture_run_id": "0bbbff30-61d0-46a0-960b-f7d48fbbc021",
+  "profile": "core",
+  "reference": "2026-12-27T11:31:42.515Z",
+  "method": "DELETE",
+  "path": "/issues/a5d501050000000000000003",
+  "request_body": {},
+  "query": {},
+  "expected": "Remove own issue.",
+  "http_status": 200,
+  "actual_response": {
+    "message": "Issue deleted successfully",
+    "deleted_issue_id": "a5d501050000000000000003"
+  },
+  "http_precheck": "No generic HTTP oracle; full review needed",
+  "state_observation": {
+    "issue_id": "a5d501050000000000000003",
+    "removed_issue_ids": [
+      "a5d501050000000000000003"
+    ],
+    "removed_notification_ids": [],
+    "created_issue_ids": [],
+    "created_notification_ids": [],
+    "other_issues_unchanged": true,
+    "other_notifications_unchanged": true,
+    "existing_records_changed": true,
+    "cleanup_allowlist": null
+  },
+  "status": "Pass",
+  "failure_or_block_reason": ""
+}
