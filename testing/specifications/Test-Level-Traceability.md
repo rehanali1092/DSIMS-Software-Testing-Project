@@ -1,0 +1,31 @@
+# DSIMS test-level traceability
+
+This is an index of the existing test design and owner-run evidence. It adds **no new test cases or results**. The [case-level CSV](Test-Level-Case-Index.csv) has one row for each of the 324 black-box TC IDs and one separate row for AC-TRACK-01. Each row links its requirement, planned interface/procedure, design source, latest verdict, run ID and actual evidence. Exact inputs and expected results remain in the [black-box case specification](../black-box-testing/Black-Box-Test-Cases.md); requirement-to-case coverage remains in the [consolidated specification](Test-Specification.md#5-requirement-traceability-matrix).
+
+## How levels are classified
+
+| Level or interface | Case/procedure trace | What the evidence can establish | Current position |
+| --- | --- | --- | --- |
+| API | 322 TC rows use `P-API-READ` or `P-API-WRITE` in the [ordered procedures](Test-Specification.md#2-ordered-procedures-for-the-existing-cases). These are the TC IDs other than the two browser operations TC-168 and TC-169. | HTTP method, route, request, response and approved oracle. | 299 have a latest HTTP result: 259 Pass and 40 Fail. The other 22 are Not Executed; TC-170 is Pending. This count describes the interface used, not whole-system coverage. |
+| API–database integration | The same API TC rows; the procedure also calls for fixture comparison or before/after database checks where relevant. `Observed boundary` in the CSV identifies the run evidence type. | 269 latest HTTP case evidence records include a database `state_observation`. Another 30 latest HTTP records show a response without that explicit state record. A read/write response alone is not evidence of every database invariant. | Integration observations are case-specific; their Pass/Fail is the linked TC verdict. Competing-write and fault-injection procedures `QP-L05`, `QP-F05`, `QP-L07` remain unexecuted at this level. |
+| System/browser | `TC-168` uses `P-UI-DBLCLICK`; `TC-169` is a separate two-submission `P-UI` scenario. [Their exact inputs and expected outcomes](../black-box-testing/Black-Box-Test-Cases.md) remain in the 324-case set. | A browser action plus the resulting issue count, when conclusive. | TC-168 Blocked after timeout; TC-169 Not Executed. Neither has a system Pass/Fail. |
+| System plus team-run acceptance observation | `AC-TRACK-01` uses `P-UI-TRACK`, links to `FR-I03` and `TC-14`, and is **outside** the 324 TC IDs. | Real browser My Issues list/detail, authorized API title/status, and unchanged issue/notification state. | Pass in the [acceptance register](../black-box-testing/System-Acceptance-Results.csv), with [real UI screenshots and JSON](../black-box-testing/results/ui-20261227-163146/AC-TRACK-01/). This is a team observation, not representative-user acceptance or usability. |
+| Representative-user acceptance | The [Test Plan](../Test-Plan.md) describes register, submit, handle, track and feedback scenarios. The designed five-user usability procedure is `QP-NFR02` in the [consolidated specification](Test-Specification.md#4-targeted-quality-and-integrity-procedures). | User success and time measurements would be needed. | Not Executed. No representative-user acceptance verdict or evidence is claimed. |
+
+The 322 API rows are a **procedure classification of designed cases**, not 322 executed API tests. The 269/30 split describes the latest case evidence files, not a separate set of test IDs. `TC-14` has an API Pass and a separately recorded linked browser observation; it is counted once in the 324-case status index. All 324 cases have a design row, but designed coverage does not imply execution or requirement satisfaction.
+
+## Follow a trace from requirement to evidence
+
+| Example | Requirement → case → procedure | Latest verdict and evidence |
+| --- | --- | --- |
+| Student's own issue read (API) | `FR-I03` → `TC-14` → `P-API-READ` | Pass in the [result register](../black-box-testing/Black-Box-Test-Results.csv); [HTTP evidence](../black-box-testing/results/bb-20261227-144945/TC-14/api-evidence.json). |
+| Status mutation (API and database observation) | `FR-L02`, `FR-L03`, `FR-L07`, `DR-03` → `TC-174` → `P-API-WRITE` | Fail: HTTP 200 and changed issue/history/notifications where denial was expected. [Request, response and state evidence](../black-box-testing/results/bb-20261227-161123/TC-174/api-evidence.json); [incident](../incidents/INC-002-TC-174.md). |
+| Browser duplicate-submission check | `FR-I05`, `NFR-03` → `TC-168` → `P-UI-DBLCLICK` | Blocked: no conclusive submission outcome. [Latest attempt](../black-box-testing/results/bb-20261227-160329/TC-168/). |
+| Student issue tracking across UI and API | `FR-I03` → `TC-14` → supplemental `AC-TRACK-01` → `P-UI-TRACK` | Pass for this narrow team-run observation. [Actual list/detail screenshots](../black-box-testing/results/ui-20261227-163146/AC-TRACK-01/) and [result row](../black-box-testing/System-Acceptance-Results.csv). |
+
+## Record boundaries and regeneration
+
+- The latest verdict for each TC comes from [Black-Box-Case-Status.csv](../black-box-testing/Black-Box-Case-Status.csv); append-only attempts are in [Black-Box-Test-Results.csv](../black-box-testing/Black-Box-Test-Results.csv). The [execution log](../execution/Execution-Log.md) explains Blocked, Pending, Not Executed and deviations.
+- The CSV distinguishes **planned level** from **observed boundary**. A `state_observation` field shows recorded database state; it does not turn an inconclusive browser attempt into a Pass. API response PNGs are renderings, not browser screenshots.
+- `SX-01`–`SX-15` are separately designed supplemental API observations in [Test Specification, Section 3](Test-Specification.md#3-supplemental-observations-for-selected-functions). They have no executed result and are not among the 324 TC IDs. Planned quality/integrity procedures in Section 4 likewise must not be counted as executed TC cases.
+- After a new **owner-run** result is added to the source registers, run `python -X utf8 testing/specifications/build_test_level_index.py` from the repository root to refresh the CSV. This script only reads documentation and saved evidence; it does not run DSIMS or any test. Update this summary if its counts change.

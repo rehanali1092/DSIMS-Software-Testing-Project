@@ -12,6 +12,7 @@ This directory holds the shared testing work. **Start with the [complete project
 | Optional read-only Word report generator; no generated DOCX is stored in this repository | [generate_final_report.py](generate_final_report.py) |
 | One-file current handoff, findings and Git/evidence map | [COMPLETE_PROJECT_HANDOFF.md](COMPLETE_PROJECT_HANDOFF.md) |
 | Project-level Test Plan | [Test-Plan.md](Test-Plan.md) |
+| API, integration, system and acceptance case-to-evidence trace | [Test-Level-Traceability.md](specifications/Test-Level-Traceability.md) and [325-row case index](specifications/Test-Level-Case-Index.csv) |
 | Completed static review, original evidence, and documented corrections | [Static-Testing-Report.md](static-testing/Static-Testing-Report.md) |
 | Local setup, test data status, and 18 verified readiness checks | [Test-Data-and-Readiness.md](environment/Test-Data-and-Readiness.md) |
 | Installation and readiness outputs | [Environment evidence](evidence/environment/05-readiness-final.txt) |
